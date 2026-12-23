@@ -12,7 +12,7 @@ AIが判定処理から仮説を立て、入力を1更新ずつ変えて試す�
 
 [スロー解説](https://github.com/tmokmss/pj-kahmul/releases/download/only-experiment/Air.mp4) · [出口を先に使う比較動画](https://github.com/tmokmss/pj-kahmul/releases/download/only-experiment/Skip.mp4) · [未改変版の通し再生](https://github.com/tmokmss/pj-kahmul/releases/download/only-experiment/external.mp4)
 
-[実験レポート](reports/only.md)には、出口を操作した後に鍵を取る方法、トゲ壁でダッシュが回復する条件、5経路の計測結果をまとめた。
+[実験レポート](reports/only.md)には、出口を操作した後に鍵を取る方法、トゲ壁でダッシュが回復する条件、5経路の計測結果をまとめた。人が試すなら、入口で一度止まれる第4面の鍵が候補になる。トゲ越えは2回の跳び直しに精密な操作が必要なため、今回の経路ではTAS向けと判断した。
 
 ## 次のゲームで試す
 
