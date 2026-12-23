@@ -17,7 +17,7 @@ unzip -qo engine.zip
 mkdir -p clean measured
 git -C "$PWD/source" archive "$revision" > source.tar
 tar -xf source.tar -C clean
-HOME="$PWD/home" Godot.app/Contents/MacOS/Godot --audio-driver Dummy --path clean --editor --quit
+HOME="$PWD/home" Godot.app/Contents/MacOS/Godot --no-window --audio-driver Dummy --path clean --editor --quit
 tar -xf source.tar -C clean
 diff -qr -x .git -x .import source clean
 cp -R clean/ measured/
