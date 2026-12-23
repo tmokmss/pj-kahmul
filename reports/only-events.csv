@@ -1,0 +1,11 @@
+tick,level,state,vertical,extra,grace,ready,deaths,powers
+280,level2,1,-256,0,0.233333,True,0,[]
+312,level2,2,138.666676,0,0,True,0,[]
+313,level2,1,-247.466666,0,0,True,0,[]
+337,level2,2,138.666676,0,0,True,0,[]
+338,level2,1,-247.466666,0,0,True,0,[]
+370,level2,0,0,0,0,True,0,[]
+394,level2,2,36.26667,0,0,True,0,['dash']
+759,level3,2,17.066681,1,0,True,1,"['dash', 'double_jump']"
+1699,level2,2,8.533334,0,0,False,2,"['dash', 'double_jump']"
+1700,level2,3,0,1,0,False,2,"['dash', 'double_jump']"
