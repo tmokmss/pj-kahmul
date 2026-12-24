@@ -179,6 +179,23 @@ python3 blastpair.py
 python3 triple.py
 python3 doubleblast.py
 python3 earlyblast.py
+python3 quickgate.py
+python3 quickpress.py
+python3 quickexit.py
+python3 quickeyes.py
+python3 quickaim.py
+python3 spare.py
+python3 confirm.py spare.txt
+python3 recenter.py
+python3 confirm.py recenter.txt
+python3 recenter_check.py
+python3 divepair.py
+python3 airturn.py
+python3 divejoin.py
+python3 confirm.py divejoin.txt
+python3 divejoin_check.py
+python3 seam.py
+python3 floordistance.py
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
@@ -226,7 +243,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py charged.txtを使う。録画する場合はmovie-setup.shの後でmovie.py charged.txtを実行する。動画は.local/charged.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py divejoin.txtを使う。録画する場合はmovie-setup.shの後でmovie.py divejoin.txtを実行する。動画は.local/divejoin.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

@@ -1,0 +1,26 @@
+{
+  "Hell1": {
+    "from": 215,
+    "to": 1701,
+    "ticks": 1007,
+    "model_updates": 657,
+    "uncounted_steps": 0,
+    "violations": []
+  },
+  "Hell2": {
+    "from": 1766,
+    "to": 3402,
+    "ticks": 958,
+    "model_updates": 796,
+    "uncounted_steps": 0,
+    "violations": []
+  },
+  "Hell3": {
+    "from": 3469,
+    "to": 6837,
+    "ticks": 2545,
+    "model_updates": 884,
+    "uncounted_steps": 0,
+    "violations": []
+  }
+}
