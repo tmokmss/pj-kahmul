@@ -1,0 +1,106 @@
+{
+  "file": "closefire.txt",
+  "fast": false,
+  "ticks": 7497,
+  "seconds": 149.94,
+  "passed": false,
+  "updates": 11940,
+  "from_entry": 11855,
+  "input_sha256": "3cc93c54afcf2b0c1b28dc006ed74cc06bb2dc4fbc8f16a4d6071a0119e6e6aa",
+  "trace_sha256": "666b1fe13c6b5ca03dc47a9b5d7460718df98d017b51c91f9ff304c772e787a7",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1672,
+      945,
+      50
+    ],
+    "hell3": [
+      3373,
+      1903,
+      40
+    ],
+    "heavy_press": [
+      6500,
+      4186,
+      34
+    ],
+    "press_defeated": [
+      6764,
+      4450,
+      24
+    ],
+    "hell42": [
+      7027,
+      4650,
+      24
+    ],
+    "passage": [
+      7637,
+      4750,
+      24
+    ],
+    "ballos": [
+      8220,
+      5016,
+      24
+    ],
+    "form1_defeated": [
+      9651,
+      5410,
+      18
+    ],
+    "form2_defeated": [
+      10372,
+      6131,
+      18
+    ],
+    "eyes": [
+      10622,
+      6381,
+      18
+    ],
+    "eyes_defeated": [
+      10933,
+      6692,
+      17
+    ],
+    "final": [
+      11577,
+      7336,
+      13
+    ],
+    "defeated": [
+      11739,
+      7497,
+      8
+    ],
+    "saved": [
+      11940,
+      7497,
+      8
+    ]
+  },
+  "wall_seconds": 238.9814,
+  "rec": [
+    7497,
+    7497,
+    7497,
+    7497
+  ],
+  "runs": [
+    [
+      7497,
+      238.9814
+    ]
+  ]
+}

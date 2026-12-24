@@ -128,6 +128,34 @@ python3 shiftboss.py
 python3 shiftshot.py
 python3 shiftaim.py
 python3 shiftalign.py
+python3 opening.py
+python3 shifteyes.py
+python3 eyesplit.py
+python3 shiftfloor.py
+python3 splitfloor.py
+python3 splitend.py
+python3 leftfire.py
+cmp .local/leftwin leftfire.txt
+python3 confirm.py leftfire.txt
+python3 leftfire_check.py
+python3 facing.py
+python3 closefire.py
+cmp .local/closewin closefire.txt
+python3 confirm.py closefire.txt
+python3 closefire_check.py
+python3 lastturn.py
+cmp .local/turnwin lastturn.txt
+python3 confirm.py lastturn.txt
+python3 lastturn_check.py
+python3 westeyes.py
+python3 westfinish.py
+python3 westhit.py
+python3 westleave.py
+python3 westflat.py
+python3 westescape.py
+python3 westjump.py
+python3 bladegate.py
+python3 bladenear.py
 python3 profile.py F
 python3 verify.py cancel.txt
 python3 verify.py cancel.txt realtime
@@ -174,7 +202,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py dropxp.txtを使う。録画する場合はmovie-setup.shの後でmovie.py dropxp.txtを実行する。動画は.local/dropxp.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py lastturn.txtを使う。録画する場合はmovie-setup.shの後でmovie.py lastturn.txtを実行する。動画は.local/lastturn.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 
