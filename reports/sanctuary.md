@@ -1,4 +1,9 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分26.92秒。7,346tickで完走。5,999tickまであと1,347tick（26.94秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態GでHP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/earlyturn.txt)を[新規プロセス3回](../games/sanctuary/earlyturn.json)で再生し、全て7,346tick。撃破時HP7。[通常速度](../games/sanctuary/earlyturn-normal.json)で実測236.1782秒。無音録画を含め全11,802更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
+
+[中段経路の実測](../games/sanctuary/midcheck.json)では下段の爆弾を残したまま横672pxを通過したが106tick遅かった。そこで下段への射撃をライフポット使用前に2回入れ、最後の爆風を避けてHP40でヘヴィプレス戦へ。出現は41tick早く、撃破には32tick多くかかった。[7,348tickの通し](../games/sanctuary/fastfinish.json)から最後のミサイルが当たる2更新前に武器切替を終了してさらに2tick短縮した。[操作時刻と未知シードの検証](../games/sanctuary/earlyturn-check.json)では125件中3件完走、最短と同じ記録は1件。未使用128シードでは125件が地下2階、3件が地下3階で死亡。人力での成功率は測っていない。
+
+[別の区間入力](../games/sanctuary/highcheck.txt)で地下3階のメサの頭上を通して[最初の爆弾2個を32更新早く起動](../games/sanctuary/highcheck.json)。後続をつないだ350件で完走0。次は3個目への接近と下射撃を再探索する。条件Gで `python3 highcheck.py` と `python3 highmerge.py` から再開できる。
 **2分27.14秒。7,357tickで完走。5,999tickまであと1,358tick（27.16秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。条件Gの合成初期状態でHP50、落石あり、スーパーミサイル30発、乱数12345。[入力](../games/sanctuary/divejoin.txt)を[新規プロセス3回](../games/sanctuary/divejoin.json)で再生し、全て7,357tickで記録確定。撃破時HP7。[通常速度](../games/sanctuary/divejoin-normal.json)の実測236.4106秒、無音動画236.26秒。高速・通常速度・録画の全11,813更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
 
 地下3階で小さくジャンプし、同じ高さから2回ミサイルを撃つ。奥の爆弾が3,863tickから3,817tickに早まった。最速起動の3,815tickより2tick遅いが、上に噴射してから右へ退避するとHP35でヘヴィプレス戦を開始できた。[ミサイルを10発残す経路](../games/sanctuary/spare.json)は7,391tick。[8発残す経路](../games/sanctuary/recenter.json)はボロス第二形態で弾が尽きた後、ネメシスで最後の目を撃ち、床で右に移動して7,362tick。地下1階の2個目のカプセル取得後に左ジャンプしてさらに5tick短縮した。

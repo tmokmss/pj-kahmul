@@ -196,6 +196,32 @@ python3 confirm.py divejoin.txt
 python3 divejoin_check.py
 python3 seam.py
 python3 floordistance.py
+python3 midlane.py
+python3 twinmid.py
+python3 midpass.py
+python3 midcheck.py
+python3 fastpair.py
+python3 fastwall.py
+python3 fastjoin.py
+python3 fastsafe.py
+python3 fastswap.py
+python3 fastpress.py
+python3 fastsecond.py
+python3 fastreserve.py
+python3 fastheart.py
+python3 fastjump.py
+python3 fastreturn.py
+python3 fastfinish.py
+python3 fastcycle.py
+python3 earlyturn.py
+python3 confirm.py fastfinish.txt
+python3 confirm.py earlyturn.txt
+python3 earlyturn_check.py
+python3 longpair.py
+python3 highpair.py
+python3 highnext.py
+python3 highcheck.py
+python3 highmerge.py
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
@@ -243,7 +269,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py divejoin.txtを使う。録画する場合はmovie-setup.shの後でmovie.py divejoin.txtを実行する。動画は.local/divejoin.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py earlyturn.txtを使う。録画する場合はmovie-setup.shの後でmovie.py earlyturn.txtを実行する。動画は.local/earlyturn.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 
