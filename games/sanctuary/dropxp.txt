@@ -1,0 +1,24 @@
+l32 f184 l51 lj3 l36 lj10 l31 .42 rj8 r58 rj3 r uj35 r rj2 rjf102 r12 rj3 r rj25 djs28 l77 lj18
+l11 lj20 l34 ds234 rs40 rjs12 ls14 d f121 l15 r17 rj50 r20 rf207 d rf78 d rf97 rjs r rjf50 rf16
+rjs r rjf50 rf8 rjf8 rs rj rjf41 r rjf8 rf17 rj rs rj rjf49 r rf7 rj rs rj rjf49 r rf7 rj rs rj
+rjf49 r rf7 rj rjf2 rs rj rjf49 r rf10 rjf40 rs rj rjf49 r rf2 rjf11 r rjf2 f173 rj f4 rjf3 .
+f57 rj rjf48 rf23 rj rs rj rjf49 r rf21 rj rjf7 r rjf50 rf16 rjs r rjf6 rs rj rs rj rjs r rjs r
+.10 rjf34 rs rj rjf14 rs rj rjf31 r rjf3 rd rdf4 df7 ld ldf493 dj djf12 lf25 lj l ljf50 lf53
+ls10 ljs24 ls ljs40 ls7 ljs25 ls ujs10 ls ljs33 ljp ljf6 lf15 lj ljf5 l lf2 ljf12 lf6 ljf9 rf2
+dq dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs
+d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj lp lf160 rf11 f7 ljf5 l ljf18 q d13 dj d
+df10 djf10 df5 djf9 df6 rp rf144 rjf5 r rjf26 rjsq rj rjf2 djf15 lf7 ljf4 l ljsp lj ljf46 lf47
+ljf9 l ljf48 lf238 ljf27 l ljf20 lf6 ljf6 l ljf43 lf10 ljf5 l ljf36 lf5 ljs l ljf46 lf14 ljf8 l
+ljf37 lp l8 ljf2 lj16 l lj15 l4 lj3 ls lq lf26 i .6 d . l .14 e f90 j f4 e f9 j f85 i rus r rus
+r rus r rus r rus r rus r rus r rus r rus r rus r rus r rf17 f100 lf14 ljf10 l ljf46 rf14 lf29
+ljf6 l ljf46 lf14 ljf22 l ljf50 lf100 f278 lq lf5 ljf22 l ljf14 lf6 ljs lf6 ljs lf6 ljs lf6 ljs
+lf6 ljs lf6 ljs ls rp rjf11 lf13 uf158 u ljf3 l ljf50 lf152 uf34 p us q uf12 p us q uf12 p us q
+uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q
+uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 u uf6 rf43 f69 f29
+l35 f242 rf155 rf180 r rf58 d rf74 rjf13 r rjf50 rf15 rjf24 r rjf50 rf245 rj rjf18 rf26 rjf17 r
+rjf26 r20 d rs119 rjs10 rs rjs50 rs111 r rf931 rf38 rjf17 rf15 lf24 luf16 ujf7 uf9 ruf16 lf16
+ruf32 uf14 rf2 uf16 ruf16 ljf16 .40 r39 .253 f12 lf34 jf30 . ujf19 r rjf6 rf63 rdf10 rf78 ruf17
+p ruf33 q djf15 rdf16 df38 us2 u uf188 rf60 rjs lf19 ufp8 lf12 ujs rf19 df20 ljf20 rjf13 uf7
+ljf20 uf20 rjf10 rf10 jf20 luf12 df8 luf20 rjf10 lf10 ljf5 luf15 ljf20 us ruf173 uf270 luf77
+ruf35 uf36 luf24 jf3 jq jf20 luf3 ujf21 rjf24 lf3 lf4 f52 lf5 f21 rf16 lf4 f50 rjf6 rf31 ljf10
+df72 .105
