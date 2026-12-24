@@ -19,7 +19,7 @@ def position(k):
     )
 
 
-def evaluate(b, fine):
+def evaluate(b, fine, reserve=0):
     r = next(rows(run(b, False)))
     if not r[7] or r[16] not in (311, 312, 313, 400, 401):
         return
@@ -39,6 +39,7 @@ def evaluate(b, fine):
         score = (
             hp + dist * 0.57 - min(15, r[7]) * 4 + int(r[11] == 12 and r[12] > 1) * 20
         )
+    score += max(0, reserve - r[7]) * 19
     return score, hp, len(eyes), x, y, r[7], r[16], b
 
 
@@ -55,7 +56,7 @@ def search(n, limit, seed, fine):
     advance(n, limit, seed, fine, beam, stride, steps, width, output)
 
 
-def advance(n, limit, seed, fine, beam, stride, steps, width, output):
+def advance(n, limit, seed, fine, beam, stride, steps, width, output, reserve=0):
     start = time.monotonic()
     g = random.Random(seed)
     with ThreadPoolExecutor(7) as pool:
@@ -103,7 +104,9 @@ def advance(n, limit, seed, fine, beam, stride, steps, width, output):
                     )
             batch = sorted(cases)[: n - count]
             count += len(batch)
-            results = sorted(filter(None, pool.map(lambda b: evaluate(b, fine), batch)))
+            results = sorted(
+                filter(None, pool.map(lambda b: evaluate(b, fine, reserve), batch))
+            )
             if not results:
                 break
             best = results[0]

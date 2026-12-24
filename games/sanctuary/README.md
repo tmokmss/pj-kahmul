@@ -80,6 +80,31 @@ python3 ring_check.py
 python3 farshot.py 384 20 829
 python3 overlap.py 2304 60 197
 python3 overlap_check.py
+python3 meetup.py 4352 85 835
+python3 paired.py 5100 112 914
+python3 floatgate.py 1600 52 936
+python3 floorwait.py 2816 85 165
+python3 delayjump.py 2816 70 128
+python3 reserve.py 4850 110 268
+python3 returnfire.py .local/reserve14 2400 68 342
+python3 crossfire.py
+python3 closeeye.py
+python3 quiet.py
+python3 secondshot.py 1536 50 204
+python3 -c 'from secondshot import Path,compact,test; Path(".local/late").write_text(compact(test((12032,16,4,59,10))[-1]))'
+python3 finalrush.py .local/late 11878 1680 48 912
+cp .local/win7716 overlap.txt
+python3 confirm.py overlap.txt
+python3 paired_check.py
+python3 summit.py 1344 50 622
+python3 rearm.py 896 40 655
+cp .local/rearm rearm.txt
+python3 confirm.py rearm.txt
+python3 rearm_check.py
+python3 lastpair.py 448 20 338
+python3 burst.py 1536 50 773
+python3 pulse.py 2048 55 934
+python3 retreat_check.py
 python3 profile.py F
 python3 verify.py cancel.txt
 python3 verify.py cancel.txt realtime
@@ -126,7 +151,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py ring.txtを使う。録画する場合はmovie-setup.shの後でmovie.py ring.txtを実行する。動画は.local/ring.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py rearm.txtを使う。録画する場合はmovie-setup.shの後でmovie.py rearm.txtを実行する。動画は.local/rearm.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

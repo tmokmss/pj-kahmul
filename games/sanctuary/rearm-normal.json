@@ -1,0 +1,106 @@
+{
+  "file": "rearm.txt",
+  "fast": false,
+  "ticks": 7654,
+  "seconds": 153.08,
+  "passed": false,
+  "updates": 12102,
+  "from_entry": 12017,
+  "input_sha256": "ccacc48552cc8a40fbb361359b7e2fddb320cc63a072c050add6d7f2936c8b18",
+  "trace_sha256": "6efbda1db5823a45d31e722a138c8ab1476e2069e6c180ab641dcfc8e8d441fd",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1672,
+      945,
+      50
+    ],
+    "hell3": [
+      3373,
+      1903,
+      40
+    ],
+    "heavy_press": [
+      6611,
+      4297,
+      32
+    ],
+    "press_defeated": [
+      6877,
+      4563,
+      22
+    ],
+    "hell42": [
+      7137,
+      4760,
+      22
+    ],
+    "passage": [
+      7750,
+      4860,
+      22
+    ],
+    "ballos": [
+      8333,
+      5126,
+      22
+    ],
+    "form1_defeated": [
+      9764,
+      5520,
+      16
+    ],
+    "form2_defeated": [
+      10485,
+      6241,
+      16
+    ],
+    "eyes": [
+      10735,
+      6491,
+      16
+    ],
+    "eyes_defeated": [
+      11076,
+      6832,
+      9
+    ],
+    "final": [
+      11720,
+      7476,
+      1
+    ],
+    "defeated": [
+      11899,
+      7654,
+      1
+    ],
+    "saved": [
+      12102,
+      7654,
+      1
+    ]
+  },
+  "wall_seconds": 242.2124,
+  "rec": [
+    7654,
+    7654,
+    7654,
+    7654
+  ],
+  "runs": [
+    [
+      7654,
+      242.2124
+    ]
+  ]
+}
