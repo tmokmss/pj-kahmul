@@ -62,6 +62,24 @@ python3 bounce.py 128 12 667
 python3 bounce.py 1280 60 667
 python3 descent.py 2048 65 891
 python3 takeoff.py 1280 55 983
+python3 landing.py 2560 75 373
+python3 landing_check.py
+python3 single.py 4480 100 273
+python3 align.py 2750 70
+python3 -c 'from align import Path,compact,test; Path(".local/basejump").write_text(compact(test((2,102))[-1]))'
+python3 finalrush.py .local/basejump 11944 2700 68 177
+cp .local/win7978 grounded.txt
+python3 confirm.py grounded.txt
+python3 perch.py 1920 65 903
+python3 contact.py 1792 54 837
+python3 preserve.py 2560 75 819
+python3 orbitshot.py 1664 50 117
+cp .local/eye-win ring.txt
+python3 confirm.py ring.txt
+python3 ring_check.py
+python3 farshot.py 384 20 829
+python3 overlap.py 2304 60 197
+python3 overlap_check.py
 python3 profile.py F
 python3 verify.py cancel.txt
 python3 verify.py cancel.txt realtime
@@ -108,7 +126,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py slope.txtを使う。録画する場合はmovie-setup.shの後でmovie.py slope.txtを実行する。動画は.local/slope.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py ring.txtを使う。録画する場合はmovie-setup.shの後でmovie.py ring.txtを実行する。動画は.local/ring.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

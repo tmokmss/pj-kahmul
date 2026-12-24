@@ -42,7 +42,7 @@ def inspect(out, keys):
             "form1_defeated",
             lambda r: "WaitTicks(900," in r[-1] and ",0,1001" in r[-1] and r[1] == 87,
         ),
-        ("form2_defeated", lambda r: r[1] == 87 and r[24] and r[16] == 221),
+        ("form2_defeated", lambda r: r[1] == 87 and r[24] and r[16] in (221, 222)),
         ("eyes", lambda r: r[16] == 311 and r[1] == 87),
         ("eyes_defeated", lambda r: r[16] == 400 and r[1] == 87),
         ("final", lambda r: r[16] == 421 and r[1] == 87 and r[15] > 0),

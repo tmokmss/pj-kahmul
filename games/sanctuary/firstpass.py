@@ -52,6 +52,10 @@ def search(n, limit, seed, fine):
     else:
         beam = [position(k) for k in (39, 51, 87)]
         stride, steps, width, output = 20, 19, 13, "eye"
+    advance(n, limit, seed, fine, beam, stride, steps, width, output)
+
+
+def advance(n, limit, seed, fine, beam, stride, steps, width, output):
     start = time.monotonic()
     g = random.Random(seed)
     with ThreadPoolExecutor(7) as pool:
