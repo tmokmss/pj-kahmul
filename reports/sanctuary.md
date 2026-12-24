@@ -1,4 +1,11 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分28.50秒。7,425tickで完走。5,999tickまであと1,426tick（28.52秒）。** 条件G、乱数12345、50Hz、落石あり。地下1階で経験値カプセル6個を取り、地下3階の1個でスーパーミサイルをレベル3にした。回収で72tickを使い、ヘヴィプレス戦で無敵時間に上へ噴射して武器を切り替え、撃破までを264tickから166tickに短縮。床が抜けたところに戻る動きでさらに44tick短縮した。ボロス戦は射撃を2区間止め、回転する目が出る時点でHP18を確保し、HP5で撃破した。
+
+[通し入力](../games/sanctuary/charged.txt)と[新規プロセス3回の検証](../games/sanctuary/charged.json)に加え、[通常速度](../games/sanctuary/charged-normal.json)で実測237.5145秒。高速再生と通常速度、無音録画で全11,868更新（入口から11,783更新）が一致した。[射撃停止の開始と長さを各±2更新ずらす検証](../games/sanctuary/charged-check.json)は625件中225件完走、全て7,425tick。未使用128シードでは地下2階で125件、地下3階で3件死亡。固定シードに依存し、人力での成功率は測っていない。通常進行からの開始状態の再現と未改変版での完走は実証していない。
+
+[強化せず落下中の移動だけを変えた通し入力](../games/sanctuary/pressfall.txt)は[7,449tick](../games/sanctuary/pressfall.json)。[通常速度](../games/sanctuary/pressfall-normal.json)の実測238.0005秒、無音録画を含め全11,892更新が一致。[移動時刻をずらした125件中4件](../games/sanctuary/pressfall-check.json)が完走した。
+
+[地下3階最後の爆弾2個の追加検証](../games/sanctuary/earlyblast.py)ではレベル3の射撃2回で奥の起動を3,863tickから3,815tickに早めた。この48tickは通し記録に含めていない。
 
 **2分29.90秒。7,495tickで完走。5,999tickまであと1,496tick（29.92秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。条件Gの合成初期状態で小屋から開始し、HP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/lastturn.txt)を[新規プロセス3回](../games/sanctuary/lastturn.json)で再生し、すべて7,495tick。撃破時HP3。[通常速度](../games/sanctuary/lastturn-normal.json)の実測238.9163秒、動画238.76秒。高速・通常速度・無音録画で全11,938更新（入口から11,853更新）が一致した。通常進行による開始条件の再現、未改変エンジンと原作Windows版での完走は実証していない。
 
