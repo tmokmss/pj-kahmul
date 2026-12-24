@@ -156,6 +156,7 @@ python3 westescape.py
 python3 westjump.py
 python3 bladegate.py
 python3 bladenear.py
+python3 carry.py
 python3 profile.py F
 python3 verify.py cancel.txt
 python3 verify.py cancel.txt realtime
