@@ -1,0 +1,11 @@
+--- a/src/framework/backend_sdl2.rs
++++ b/src/framework/backend_sdl2.rs
+@@ -803,6 +803,4 @@
+     fn new_audio(&self) -> GameResult<Box<dyn BackendAudio>> {
+-        #[cfg(target_os = "haiku")]
+-        { crate::framework::sound::sdl_impl::new_audio() }
+-        #[cfg(not(target_os = "haiku"))]
+-        { crate::framework::sound::cpal_impl::new_audio() }
++        log::info!("Recording with NullAudio");
++        Ok(Box::new(crate::framework::sound::null_impl::NullAudio))
+     }

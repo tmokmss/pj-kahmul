@@ -1,0 +1,25 @@
+{
+  "tests": 1440,
+  "seconds": 16.827035542111844,
+  "seed": 754,
+  "best": {
+    "l": [
+      8,
+      668,
+      -14,
+      "l ljf35 luf35 ruf35 uf35 luf35 ujf35"
+    ],
+    "lp": [
+      8,
+      660,
+      -14,
+      "lp jf35 luf35 uf35 uf35 uf35 uf35"
+    ],
+    "lq": [
+      8,
+      696,
+      -14,
+      "lq lf35 ujf35 uf35 ruf35 ruf35 uf35"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+--- a/src/game/mod.rs
++++ b/src/game/mod.rs
+@@ -318,7 +318,7 @@
+         }
+ 
+         if self.state.get_mut().settings.timing_mode != TimingMode::FrameSynchronized {
+-            let alpha = self.pacer.interpolation_alpha();
++            let alpha = 1.0;
+             self.state.get_mut().frame_time =
+                 if self.state.get_mut().settings.motion_interpolation { alpha } else { 1.0 };
+         }
+--- a/src/scene/loading_scene.rs
++++ b/src/scene/loading_scene.rs
+@@ -16,7 +16,7 @@
+     fn load_stuff(&mut self, state: &mut SharedGameState, ctx: &mut Context) -> GameResult {
+         state.reload_resources(ctx)?;
+ 
+-        if ctx.headless {
++        if ctx.headless || std::env::var_os("MOVIE").is_some() {
+             log::info!("Headless mode detected, skipping intro and loading last saved game.");
+             state.load_or_start_game(ctx)?;
+         } else {
+--- a/src/framework/backend_sdl2.rs
++++ b/src/framework/backend_sdl2.rs
+@@ -178,6 +178,7 @@
+         let mut win_builder =
+             video.window("Cave Story (doukutsu-rs)", ctx.window.size_hint.0 as _, ctx.window.size_hint.1 as _);
+         win_builder.position_centered();
++        win_builder.hidden();
+         win_builder.allow_highdpi();
+         #[cfg(not(target_os = "android"))]
+         win_builder.resizable();
+--- a/src/framework/render/sdl2_impl.rs
++++ b/src/framework/render/sdl2_impl.rs
+@@ -79,6 +79,7 @@
+         let mut refs = self.refs.borrow_mut();
+         let canvas = refs.window.canvas();
+ 
++        if let Ok(path)=std::env::var("MOVIE") {use std::io::Write;let pixels=canvas.read_pixels(None,sdl2::pixels::PixelFormatEnum::RGB24).unwrap(); std::fs::OpenOptions::new().append(true).open(path).unwrap().write_all(&pixels).unwrap();}
+         canvas.present();
+ 
+         Ok(())
+@@ -96,12 +97,13 @@
+     fn create_texture_mutable(&mut self, width: u16, height: u16) -> GameResult<Box<dyn BackendTexture>> {
+         let mut refs = self.refs.borrow_mut();
+ 
+-        let texture = refs
++        let mut texture = refs
+             .window
+             .texture_creator()
+             .create_texture_target(PixelFormatEnum::RGBA32, width as u32, height as u32)
+             .map_err(|e| GameError::RenderError(e.to_string()))?;
+ 
++        texture.set_blend_mode(sdl2::render::BlendMode::Blend);
+         Ok(Box::new(SDL2Texture { refs: self.refs.clone(), texture: Some(texture), width, height }))
+     }
+ 
+@@ -131,6 +133,7 @@
+             })
+             .map_err(|e| GameError::RenderError(e.to_string()))?;
+ 
++        texture.set_blend_mode(sdl2::render::BlendMode::Blend);
+         Ok(Box::new(SDL2Texture { refs: self.refs.clone(), texture: Some(texture), width, height }))
+     }
+ 
+--- a/src/framework/render/sprite_batch.rs
++++ b/src/framework/render/sprite_batch.rs
+@@ -24,7 +24,6 @@
+ pub struct SpriteBatch {
+     texture: Box<dyn BackendTexture>,
+     vertices: Vec<VertexData>,
+-    vb: Box<dyn BackendVertexBuffer>,
+     vb_capacity: usize,
+     decl: VertexDeclaration,
+ }
+@@ -38,12 +37,10 @@
+             )
+         })?;
+ 
+-        let vb = renderer.create_vertex_buffer(decl.clone(), INITIAL_CAPACITY, BufferUsage::Stream)?;
+ 
+         Ok(SpriteBatch {
+             texture,
+             vertices: Vec::with_capacity(INITIAL_CAPACITY),
+-            vb,
+             vb_capacity: INITIAL_CAPACITY,
+             decl,
+         })
+@@ -152,20 +149,6 @@
+             )
+         })?;
+ 
+-        // Grow VB if needed
+-        if self.vertices.len() > self.vb_capacity {
+-            self.vb_capacity = self.vertices.len().next_power_of_two();
+-            self.vb = renderer.create_vertex_buffer(self.decl.clone(), self.vb_capacity, BufferUsage::Stream)?;
+-        }
+-
+-        // Upload vertex data
+-        let data = unsafe {
+-            std::slice::from_raw_parts(
+-                self.vertices.as_ptr() as *const u8,
+-                self.vertices.len() * mem::size_of::<VertexData>(),
+-            )
+-        };
+-        self.vb.set_data_raw(data, 0)?;
+ 
+         // Draw using the old draw_triangles path for now (compatibility)
+         // TODO: switch to draw_primitives with BasicEffect once ready

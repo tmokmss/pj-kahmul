@@ -1,0 +1,22 @@
+l32 f184 l52 lj7 l29 lj6 l28 lj5 l26 .34 rj8 r58 rj3 r uj35 r rj2 rjf102 r12 rj3 r rj25 djs28
+l77 lj18 l14 lj20 l34 ds234 rs40 rjs12 ls24 rs16 rj50 r20 rf212 d rf78 d rf97 rjs r rjf50 rf16
+rjs r rjf50 rf8 rjf8 rs rj rjf41 r rjf8 rf17 rj rs rj rjf49 r rf7 rj rs rj rjf49 r rf7 rj rs rj
+rjf49 r rf7 rj rjs rj rs rj rjf49 r rf10 rjf40 rs rj rjf49 r rs r rjf11 r rjs rj f173 rj f4 rjf3
+. f57 rj rjf48 rf23 rj rs rj rjf49 r rf21 rj rjf7 r rjf50 rf16 rjs r rjf6 rs rj rs rj rjs r rjs
+r rjf25 r rjf23 r rjf17 r rjf16 rs rj rjf35 rd rdf3 d df6 ldf493 dj djf12 lf25 lj l ljf50 lf53
+ls10 ljs24 ls ljs40 ls7 ljs25 ls ujs10 ls ljs40 ls15 ljs7 ls ljf4 lf38 d20 dj d djs d5 dj d djs
+d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 lp ljf12 l ljf49 lf34
+rf45 f158 ljf3 l ljf35 q d45 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d
+djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 rp rf144 rjf5 r rjf30 djf15 lf7 ljf4 l
+ljf48 lf47 ljf9 l ljf48 lf238 ljf27 l ljf50 lf12 ljf7 l lujf36 l ljf49 lf202 i .6 d . l .14 e
+f90 j f4 e f9 j f85 i ljf18 l lujf40 l ljf12 lf140 rus r rus r rus r rus r rus r rus r rus r rus
+r rus r rus r rus r rf19 f154 lf13 ljf10 l ljf49 ls rf21 uf241 ljf6 l ljf46 lf14 ljf22 l ljf50
+lf100 f284 rf7 ls l f480 ljf3 l ljf50 lf153 uf24 ruf22 uf19 luf22 uf300 rf43 f135 l35 f240 rf155
+rf248 d rf92 rjf24 r rjf50 rf15 rjf24 r rjf50 rf245 rj rjf18 rf26 rjf18 r rjf26 r20 d rs119
+rjs10 rs rjs50 rs111 r rf931 rf38 rjf17 rf15 lf32 rf32 jf21 lf11 ljf25 lf7 luf32 ruf32 jf18 uf14
+ljf3 lf29 uf32 luf32 rjs lf31 luf32 rf22 lf10 f352 lf34 jf30 . ujf19 r rjf6 rf151 ruf32 sp p sp
+p sp p sp p sp p sp p sp p sp p f16 ruf32 uf32 ruf32 q f118 rjf25 r rjf50 lf50 ljf18 f14 lf3
+rf29 uf32 ruf32 luf32 ruf32 uf105 rf23 sp p sp p sp p rf26 jf10 f22 jf5 lf27 luf32 lf32 luf32 sq
+q sq q sq q sq q sq q sq q sq q sq q sq q lf14 rjf22 f10 luf32 ruf32 uf32 ruf32 uf320 jf25 lf7
+ljf20 f12 luf22 rf17 uf60 rf178 lf49 uf565 ruf32 luf32 uf32 luf32 uf32 ruf32 luf32 uf32 rjf8
+rf24 luf32 uf32 luf32 ruf32 luf32 ruf32 luf32 uf22 rf10 ruf32 .209

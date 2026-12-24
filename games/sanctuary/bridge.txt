@@ -1,0 +1,24 @@
+l32 f184 l52 lj7 l29 lj6 l28 lj5 l26 .34 rj8 r58 rj3 r uj35 r rj2 rjf102 r12 rj3 r rj25 djs28
+l77 lj18 l11 lj20 l34 ds234 rs40 rjs12 ls14 d f121 l15 r17 rj50 r20 rf207 d rf78 d rf97 rjs r
+rjf50 rf16 rjs r rjf50 rf8 rjf8 rs rj rjf41 r rjf8 rf17 rj rs rj rjf49 r rf7 rj rs rj rjf49 r
+rf7 rj rs rj rjf49 r rf7 rj rjf2 rs rj rjf49 r rf10 rjf40 rs rj rjf49 r rf2 rjf11 r rjf2 f173 rj
+f4 rjf3 . f57 rj rjf48 rf23 rj rs rj rjf49 r rf21 rj rjf7 r rjf50 rf16 rjs r rjf6 rs rj rs rj
+rjs r rjs r .10 rjf34 rs rj rjf14 rs rj rjf31 r rjf3 rd rdf4 df7 ld ldf493 dj djf12 lf25 lj l
+ljf50 lf53 ls10 ljs24 ls ljs40 ls7 ljs25 ls ujs10 ls ljs40 ls15 ljs7 ls ljf4 lf38 lp ljf19 f17
+dq dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs
+d5 dj d djs d5 dj d djs d5 lp lf160 rf11 f7 ljf5 l ljf18 q d13 dj d djs d5 dj d djs d5 dj d djs
+d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 dj d djs d5 rp rf144
+rjf5 r rjf30 djf15 lf7 ljf4 l ljf48 lf47 ljf9 l ljf48 lf238 ljf27 l ljf50 lf12 ljf5 luf48 l21
+ljf11 ljf32 l lf15 ljf34 lf23 lf19 ljf85 lf65 i .6 d . l .14 e f90 j f4 e f9 j f85 i rus r rus r
+rus r rus r rus r rus r rus r rus r rus r rus r rus r rf17 f100 lf14 ljf10 l ljf46 rf20 uf59
+uf187 ljf6 l ljf46 lf14 ljf22 l ljf50 lf100 f284 rs lq lf12 ljf23 l ljf17 lf10 ljf2 lf6 ljf2 lf6
+ljf2 lf6 ljf2 lf6 ljf2 lf6 ljf2 lf6 ljf2 lf6 ljf2 lf6 ljf2 lf6 rp rjf24 r rjf19 lf4 uf10 f33
+uf102 ljf3 l ljf50 lf152 uf34 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q
+uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q uf12 p us q
+uf12 p us q uf12 p us q uf12 p us q uf12 u uf6 rf43 f69 f29 l35 f242 rf155 rf180 r rf58 d rf74
+rjf13 r rjf50 rf15 rjf24 r rjf50 rf245 rj rjf18 rf26 rjf17 r rjf26 r20 d rs119 rjs10 rs rjs50
+rs111 r rf931 rf38 rjf17 rf15 lf24 luf16 ujf7 uf9 ruf16 lf16 ruf32 uf14 rf2 uf16 ruf16 ljf16 .40
+l117 .175 f12 lf34 jf30 . ujf19 r rjf6 rf151 ruf32 fp16 f16 ruf32 uf32 ruf32 q f118 rjf25 r
+rjf50 lf48 fp21 uf11 ljf19 rf13 jf24 f40 fq6 uf26 ruf128 uf64 ljf16 lf16 luf32 lf32 df2 lf30
+fq21 uf11 fp10 lf22 df23 lf9 rf32 uf708 luf24 jf24 luf3 ujf21 rjf24 lf3 f21 df24 jf2 f16 df240
+.67

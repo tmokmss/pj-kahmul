@@ -1,0 +1,8 @@
+l32 f184 l52 lj7 l29 lj6 l28 lj5 l26 .34 rj8 r58 rj3 r uj35 r rj2 rjf102 r12 rj3 r rj25 djs28
+l77 lj18 l14 lj20 l34 ds234 rs40 rjs12 ls24 rs16 rj50 r20 rf212 d rf78 d rf66 rj r rjf50 rf16 rj
+r rjf50 rf8 rj r rjf50 rf8 rj r rjf50 rf8 rj r rjf50 rf8 rj r rjf50 rf8 rj r rjf50 rf8 rjf30 r
+rjf40 r rjf10 r rjf50 rf261 rjf28 r rjf11 r rjf7 r rjf50 rf20 rj3 r rjf50 rf22 rj8 r rjf50 rf20
+rjf22 r rjf45 d djf220 lf25 lj l ljf50 lf53 ls10 ljs24 ls ljs40 ls7 ljs25 ls ujs10 ls ljs40 ls15
+ljs7 ls ljf4 lf215 rf45 ljf11 ls ljf32 l djf46 rf85 rf20 rjf12 r rjf8 rf22 ls42 s190 rjs12 rs
+rjs42 ds23 ls26 ljs10 ls ljs31 lj ljf18 lf25 rs36 s175 ljs10 ls ljf199 ls27 ljs50 ls7 ljs22 ls
+ujs35 ls ljs13 lf90

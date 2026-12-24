@@ -1,0 +1,14 @@
+{
+  "first": {
+    "trace_sha256_fast_realtime_movie": "c1eecd15b41453952f0010ff30f9a0a65add7cb53e9d0681c3e3797ec0b38479",
+    "realtime_seconds": 308.16417550016195,
+    "video_frames": 15401,
+    "video_sha256": "daeb21d540aac9b40a8dad1b8383952cb5f532733bd0fc7d083e387c412c6b60"
+  },
+  "best": {
+    "trace_sha256_fast_realtime_movie": "5045c63c3a7b8c6785c95c3678eb24e26fcb85f1f3a34c101d07893bb69c8d30",
+    "realtime_seconds": 294.72923154197633,
+    "video_frames": 14729,
+    "video_sha256": "e4c32ccc65536f7f822ffd2b5f87d6265aa214a47bfe30132a1481687749f443"
+  }
+}

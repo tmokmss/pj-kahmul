@@ -1,0 +1,152 @@
+# 血塗られた聖域の入力探索
+
+このディレクトリで実行する。macOSのarm64、Rust、Python 3.13、Git、curl、unzipを使用。取得物、生成セーブ、記録、動画はGit対象外の`.local/`に置く。実験結果は[レポート](../../reports/sanctuary.md)を参照。
+
+```sh
+sh setup.sh
+python3 profile.py F
+python3 verify.py close.txt
+python3 verify.py close.txt realtime
+python3 lower.py 3600 65 120
+python3 rush.py 2700 65 91
+python3 reconnect.py
+python3 prefire.py 1920 45 251
+python3 reverse.py 2048 55 124
+python3 -c 'from reverse import reproduce; reproduce()'
+python3 verify.py reverse.txt
+python3 press.py 288 65 393
+python3 verify.py press.txt
+python3 verify.py press.txt realtime
+python3 profile.py G
+python3 verify.py press.txt
+python3 volley.py 432 65 941
+python3 verify.py volley.txt
+python3 verify.py volley.txt realtime
+python3 lastshot.py
+python3 verify.py downward.txt
+python3 verify.py downward.txt realtime
+python3 approach.py 1536 65 29
+python3 verify.py bridge.txt
+python3 verify.py bridge.txt realtime
+python3 tandem.py 1600 65 930
+python3 retreat.py 1300 65 142
+python3 -c 'from tandem import reproduce; reproduce()'
+python3 verify.py retreat.txt
+python3 verify.py retreat.txt realtime
+python3 firstpass.py 4200 115 129
+python3 aim.py 6300 96 776
+python3 eyeaim.py 2400 65 77
+python3 finalrush.py .local/onepass 11944 4400 90 737
+python3 verify.py lap.txt
+python3 verify.py lap.txt realtime
+python3 tolerance.py
+python3 alternate.py 1440 2 712
+python3 alternate.py 1440 60 712
+python3 finalrush.py .local/finishlow-712 12172 2900 60 833
+sh movie-setup.sh
+python3 confirm.py sidestep.txt
+python3 overhead.py 2160 65 538
+python3 glide.py 4800 70 199
+python3 join_glide.py
+cmp .local/glide-win glide.txt
+python3 confirm.py glide.txt
+python3 glide_tolerance.py
+python3 glide_adaptive.py
+python3 approach.py 1536 45 632 glide.txt
+python3 bounds.py 384 10 775
+python3 slope.py 1920 35 671
+cmp .local/slope-win slope.txt
+python3 slope_check.py
+python3 confirm.py slope.txt
+python3 bounce.py 128 12 667
+python3 bounce.py 1280 60 667
+python3 descent.py 2048 65 891
+python3 takeoff.py 1280 55 983
+python3 profile.py F
+python3 verify.py cancel.txt
+python3 verify.py cancel.txt realtime
+python3 capsule.py
+python3 cancel.py
+python3 items.py
+python3 warp.py 1440 65 772
+python3 boost.py
+python3 tracking.py 12345
+python3 evaluate.py
+python3 robustness.py
+python3 verify.py finish.txt
+python3 verify.py finish.txt realtime
+python3 verify.py recovered.txt
+python3 verify.py recovered.txt realtime
+python3 gates.py 400 90 456
+python3 -c 'from gates import reproduce; reproduce()'
+python3 combat.py 3 2440 65 121
+python3 window.py 1440 55 754
+python3 check.py
+python3 controls.py
+python3 evidence.py
+python3 verify.py sanctuary.txt
+python3 verify.py sanctuary.txt realtime
+python3 adaptive.py 12345
+python3 benchmark.py
+python3 routes.py 240 40 5
+python3 combat.py 3 3000 90 9
+sh movie-setup.sh
+python3 movie.py close.txt
+python3 movie.py lower.txt
+python3 movie.py reverse.txt
+python3 movie.py press.txt
+python3 profile.py G
+python3 movie.py volley.txt
+python3 movie.py downward.txt
+python3 movie.py bridge.txt
+python3 movie.py retreat.txt
+python3 movie.py lap.txt
+python3 profile.py F
+python3 movie.py cancel.txt
+python3 movie.py finish.txt
+python3 movie.py recovered.txt
+python3 movie.py sanctuary.txt
+```
+
+30発の入力の再生にはsetup.sh、profile.py G、verify.py slope.txtを使う。録画する場合はmovie-setup.shの後でmovie.py slope.txtを実行する。動画は.local/slope.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+
+lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
+
+capsule.pyはfinish.txtからライフカプセルを取る経路を探し、.local/capsuleに保存する。cancel.pyは取得後のcapsule.txtにメニュー操作を挟み、cancel.txtの全入力と照合する。items.pyはマップと宝箱、warp.pyは地下3階の壁内イベントを調べる。boost.pyは地下2階での使用位置を先読みし、比較結果をforecast.jsonに記録する。
+
+tracking.pyはdual.txtを基準に全区間で状態を観測し、引数のゲーム乱数で走った入力を.local/trackに乱数を付けたファイルへ保存する。evaluate.pyは3更新の入力欠落と異なる初期乱数での成否をresponse.jsonに記録する。最終戦の入力欠落から生成された.local/recovered9547がrecovered.txtに対応する。robustness.pyは操作可能な更新から別の欠落位置を抽選する。生成された.local/recovered9546がfinish.txtに対応する。window.pyはボロスの最初の天井中央通過までを武器3種で探索する。gates.pyはスネークで2個目の爆弾を起動する入力を探す。reproduce()は退避と再合流を含めてdual.txtを復元し、爆弾の作動期間を比較する。
+
+条件Fはスネークとネメシス。条件Gは同じ構成でスーパーミサイル30発を持ち込む。先頭武器を変えて地下2階を比較するときはprofile.pyにC（スパー）またはE（ネメシス）を渡してroutes.pyを実行し、通し検証前にFに戻す。条件AとBは落石がないため採点対象外。
+
+controls.pyで落石フラグの有無を比較し、evidence.pyで適応操作から通し入力を再生成して全キーを照合する。adaptive.pyは乱数を指定して地下2階だけ走行し、benchmark.pyは未使用の64シードで固定入力と適応操作を比較する。routes.pyの引数は試行数、秒上限、探索シード。combat.pyは先頭にボロスの形態番号を指定し、通し入力の対応する区間までを再生してから探索する。移動探索の出力は.local/cross、戦闘探索の出力は.local/fightに形態番号を付けたファイル。録画にはuv、CMake、ffmpegが必要。音声デバイスは開かず、仮想画面だけを.local/sanctuary.txt.mp4に保存する。
+
+上記は実行済み。初回は固定コミットのソースを取得する。初期化のたびに専用のProfile.datを生成する。check.pyは初期区間4,888更新を3回照合する。verify.pyは新規の記録ディレクトリを毎回作り、既定で高速3回、realtimeでは通常の時間制御で1回再生する。出力のsplitsは更新番号、累積tick、残HPの順。詳細ログは.local/内のtraceファイルに出力する。
+
+入力は空白区切り。lrudが左右上下、jがジャンプ、sが射撃、pとqが次と前の武器、iが持ち物、eがEnter、ピリオドは入力なし。数字は保持更新数で省略時は1。fは先頭から1更新おきに射撃する。たとえばrjf4は右とジャンプを4更新保持し、1・3更新目に撃つ。各更新の全キーを指定するので、記載のないキーは解放される。
+
+旧実験の再現専用。落石なしの入力を調べる場合だけ以下を実行する。
+
+```sh
+python3 profile.py B
+python3 data.py Prefa2 Hell1 Hell2 Hell3 Hell42 Ostep Ballo1
+python3 map.py Hell1 Hell2 Hell3
+python3 run.py + 13040 100
+python3 orbit.py 2100 65 112
+python3 final.py 1250 40 20
+python3 trim.py 400 50 7
+python3 select_run.py
+```
+
+上記も実行済み。探索の3引数は試行上限、秒上限、探索乱数シード。時間はバッチ境界で判定し、進行中の試行は完了させる。trim.pyは3区間それぞれに試行上限を適用する。ゲーム乱数は12345で固定し、別条件の探索では環境変数GAME_SEEDで指定できる。
+
+- orbit.pyはstart-orbit.txtの続きから目を破壊する入力を探し、.local/orbitに追加入力を保存する。右端から中央に戻る操作を含む到達例がfinal-start.txt。
+- final.pyはfinal-start.txtに続く攻撃を探し、.local/endに追加入力を保存する。撃破後も保存まで入力が必要。探索は毎回先頭から再生する。
+- trim.pyは2本目の完走例second.txtで区間を切り詰める。select_run.pyは最終戦を改善したorbit-fast.txtに採用した3か所の削除を順に適用し、best.txtと照合する。
+- 録画にはuv、CMake、ffmpegを使用。以下も実行済み。SDLの仮想画面を50fpsで収録し、起動直後の3フレームを除く。音声なし。出力先は.local/best.txt.mp4と.local/first.txt.mp4。
+
+```sh
+sh movie-setup.sh
+python3 movie.py close.txt
+python3 movie.py best.txt
+python3 movie.py first.txt
+```

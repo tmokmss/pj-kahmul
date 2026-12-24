@@ -1,0 +1,111 @@
+import hashlib
+import json
+import subprocess
+
+from run import Path, encode
+
+labels = {
+    "first": "落石なしの初完走",
+    "best": "落石なしの短縮",
+    "sanctuary": "落石ありの初完走",
+    "route": "ボロスの目を1周早く破壊",
+    "fastest": "地下1階と地下2階の移動を短縮",
+    "dual": "スネークで爆弾2個を連続起動",
+    "recovered": "最終戦で入力を3更新中断して復帰",
+    "finish": "最終戦の射撃タイミングを変更",
+    "capsule": "地下1階でライフカプセルを取得",
+    "cancel": "インベントリを挟んで噴射",
+    "lower": "地下3階の下段を突破",
+    "close": "ボロスの弱点に接近して連射",
+    "reverse": "地下3階の爆弾の起動順を逆転",
+    "press": "ヘヴィプレスでミサイルを1発使用",
+    "volley": "ミサイル30発持ち込みで連射",
+    "downward": "ボロス最終形態で下向きに連射",
+    "bridge": "地下3階の爆弾を撃ってから早めに退避",
+    "retreat": "最後の爆弾を短い噴射で早期起動",
+    "lap": "ボロスの目を最初の周回で全て破壊",
+    "sidestep": "最終形態で左側から頭上へジャンプ",
+    "glide": "地下3階の爆弾起動と回復を早める",
+    "slope": "地下1階の斜面で左噴射を2回に減らす",
+}
+
+
+def build():
+    folder = Path(".local/録画")
+    folder.mkdir(exist_ok=True)
+    playlist = ["#EXTM3U"]
+    table = [
+        "# 血塗られた聖域の通し録画",
+        "",
+        "記録は290カウンターの値。動画には会話や演出も含む。すべて無音、50fps。下の時刻は動画内の開始位置。",
+        "",
+    ]
+    for i, (name, title) in enumerate(labels.items(), 1):
+        if i in (1, 3, 15):
+            table.extend(
+                [
+                    "## "
+                    + {
+                        1: "落石なし・参考用",
+                        3: "落石あり・ミサイル10発",
+                        15: "落石あり・ミサイル30発",
+                    }[i],
+                    "",
+                    "|録画|記録|地下2階|地下3階|ヘヴィプレス|ボロス|最終形態|撃破時HP|",
+                    "|---|---:|---:|---:|---:|---:|---:|---:|",
+                ]
+            )
+        data = json.loads(Path(name + ".json").read_text())
+        file = data["file"]
+        movie = Path(".local", file + ".mp4")
+        keys = encode(Path(file).read_text())
+        assert hashlib.sha256(keys).hexdigest() == data["input_sha256"], name
+        assert (
+            hashlib.sha256(movie.with_suffix(".movie.trace").read_bytes()).hexdigest()
+            == data["trace_sha256"]
+        ), name
+        meta = json.loads(
+            subprocess.check_output(
+                ["ffprobe", "-v", "error", "-show_streams", "-of", "json", movie]
+            )
+        )
+        (stream,) = meta["streams"]
+        assert stream["codec_type"] == "video" and stream["avg_frame_rate"] == "50/1"
+        assert int(stream["nb_frames"]) == len(keys) // 2, (
+            name,
+            stream["nb_frames"],
+            len(keys) // 2,
+        )
+        mins, rest = divmod(data["ticks"], 3000)
+        score = f"{mins}分{rest / 50:05.2f}秒"
+        label = f"{i:02d}_{score}_{title}"
+        out = folder / (label + ".mp4")
+        if not out.exists():
+            out.hardlink_to(movie)
+        assert out.samefile(movie)
+        playlist.extend([f"#EXTINF:{stream['duration']},{label}", out.name])
+        marks = []
+        for split in ["hell2", "hell3", "heavy_press", "ballos", "final"]:
+            m, s = divmod(data["splits"][split][0] // 50, 60)
+            marks.append(f"{m}:{s:02d}")
+        table.append(
+            "|".join(
+                [
+                    "",
+                    f"[{i:02d} {title}]({out.name})",
+                    score,
+                    *marks,
+                    str(data["splits"]["defeated"][2]),
+                    "",
+                ]
+            )
+        )
+        print(label, stream["nb_frames"])
+        if i in (2, 14):
+            table.append("")
+    (folder / "一覧.md").write_text("\n".join(table) + "\n")
+    (folder / "連続再生.m3u8").write_text("\n".join(playlist) + "\n")
+
+
+if __name__ == "__main__":
+    build()
