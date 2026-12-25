@@ -405,6 +405,24 @@ python3 aftereye.py
 python3 afterstock.py
 python3 afterbat.py
 python3 hillcheck.py
+python3 seamforce.py
+python3 snackdash.py
+python3 snackturn.py
+python3 snackjoin.py
+python3 snackheal.py
+python3 snackroute.py
+python3 snackalign.py
+python3 snackbomb.py
+python3 snackexit.py
+python3 snackpress.py
+python3 snackfall.py
+python3 snackcheck.py
+python3 leftorbit.py
+python3 lefttrack.py
+python3 leftfinish.py
+python3 leftclimb.py
+python3 leftcurly.py
+python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
