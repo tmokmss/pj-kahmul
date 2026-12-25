@@ -627,6 +627,7 @@ python3 blastcause.py
 python3 blastreview.py
 python3 blastvideo.py
 python3 blastrock.py
+python3 blastcarry.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
