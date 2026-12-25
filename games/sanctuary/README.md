@@ -535,6 +535,14 @@ python3 sprinttrim.py
 python3 sprintair.py
 python3 confirm.py sprinttrim.txt
 python3 sprintcheck.py
+python3 shelfjet.py
+python3 shelfpass.py
+python3 shelfarm.py
+python3 confirm.py shelfarm.txt
+python3 shelfcheck.py
+python3 shelfroom.py
+python3 shelfpilot.py
+python3 shelfcontrol.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
