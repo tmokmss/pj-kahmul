@@ -2,6 +2,8 @@
 
 **観測が同じでも、次の入力の結果は同じとは限らない。** また、部屋の通過順と、入室までの最短時間だけで候補を切ると、通常操作で到達できる状態を捨てる。今後は入力履歴を残し、速度・資源・イベントなどの集計は次に試す順番の決定に使う。計測版doukutsu-rsの結果であり、原作Windows版への適用は未実証。
 
+[移動速度を制限する処理と例外](sanctuary-speed.md)を調べた。ボロス戦の回転足場で横速度1,535のまま横9,710移動したため、移動後の到達範囲を速度だけで制限しない。
+
 ## 実測で見つけた反例
 
 - **向きがログから欠けていた。** 地下1階の更新613で右を1更新押す場合と、左向きのまま向き固定と右を同時に押す場合で、直後のログは全列が一致する。次に射撃1更新、無入力12更新を共通にすると、後者だけ横272pxの経験値カプセルを破壊する。方向4種、ジャンプ、射撃、武器送りと戻し、向き固定の9ビットを独立に変えた512通りでは、直後の60種類の観測のうち23種類で後続の観測が分岐した。同じ続きで到達したログは向き固定なし58種類、ありを含めると65種類。乱数12345、218001、218002で同じ集計だった。ログの差には演出用乱数の差も含む。[入力と結果](../games/sanctuary/inputspace.json)
@@ -69,7 +71,7 @@
 
 ## 監査の根拠と限界
 
-- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く562本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが504本、数値との比較が481本、スライスが551本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
+- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く566本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが507本、数値との比較が485本、スライスが555本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
 - 一覧の各項目はファイル内の行番号。domainは範囲・列挙・乱択、conditionは分岐と表明、thresholdは数値比較、sliceは切り出し、selectionは選択・集約、writeは添字への代入、exitは早期終了を含む制御移動、encodingは入力生成など、replayは実行・検証呼び出し、artifactは保存データ名、timeは時間参照を示す。外部の実行時設定、引数経由の間接呼び出し、履歴にない人の選択は検出範囲外。
 - [転送一覧](../games/sanctuary/transitions.json)の各行は出発マップ、イベント、到着マップ、到着イベント、横・縦、出発イベント番号を持つ配置数、現行通しでの部屋間移動の有無。[解析対象](../games/sanctuary/transitions.py)の外の共有イベント、動的配置や呼び出し条件は別に確認が要る。
 - 判定根拠は固定したdoukutsu-rsの[入力](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/input/replay_player_controller.rs)、[既定キー](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/settings.rs)、[移動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs)、[インベントリ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/inventory.rs)、[時計](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/nikumaru.rs)と日本語版1.0.0.6のローカルデータ。通常キーの試験も計測版のコントローラで実行した。OSのキー送信やハードウェアでの同時押しは測っていない。
