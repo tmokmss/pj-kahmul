@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分07.56秒。6,378tickで正規記録確定。5,999tickまであと379tick（7.58秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/arcpass.txt)を`python3 confirm.py arcpass.txt`で[新規プロセス3回](../games/sanctuary/arcpass.json)再生し、全て6,378tick、撃破時HP1。[通常速度](../games/sanctuary/arcpass-normal.json)は実測217.2575秒。無音録画も含め、入口前から10,856更新、入口から10,771更新で記録確定まで一致した。
+**2分07.36秒。6,368tickで正規記録確定。5,999tickまであと369tick（7.38秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/lidtrim.txt)を`python3 confirm.py lidtrim.txt`で[新規プロセス3回](../games/sanctuary/lidtrim.json)再生し、全て6,368tick、撃破時HP1。[通常速度](../games/sanctuary/lidtrim-normal.json)の実測218.6921秒。無音録画を含め、入口前から10,926更新、入口から10,841更新で記録確定まで一致した。
+
+[従来の6,378tick](../games/sanctuary/arcpass.json)からヘヴィプレスで2tick、ボロス最終形態で8tick短縮。射撃と同時に持ち物を開き、無入力、決定で閉じ、次の物理更新でも射撃する。メニュー中に射撃を離せるため、[カーリーの射撃判定](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/ai/curly.rs#L926)で連続して新規押下が成立する。[観測専用ログ](../games/sanctuary/lidtrace.json)では6,336tickから撃破直前までのカーリー弾は21→30発、ミサイル消費は9→8発。プレス戦は3,767〜3,918tickでカーリー弾30発のまま。途中の発射タイミングも探索対象にする。
+
+[開閉64回の入力](../games/sanctuary/lidpress.json)から不要な組を外し、追加の開閉は38回。従来より総更新数は70多く、50Hzの全編は1.40秒長い。短縮版はメニュー表示ごと開く更新もカットするので、連射の確認には全編を使う。[対照と別乱数](../games/sanctuary/lidcheck.json)では開閉だけの短縮なし。19組を1組ずつ外すと5件が地下3階で死亡、6件が6,369、8件が6,373tick。別乱数230001〜230064の新旧固定入力は地下2階60件、地下3階4件で終了した。現時点ではTAS向け。[無敵解除の検証](sanctuary-speed.md)では被弾後に開閉を続けると再被弾した。
+
+第二形態でも[開閉、向き、追加射撃の比較](../games/sanctuary/lidproof.json)で1tick短縮し、移行後のHPは同じ1,184。ただし緑の悪魔の位置と回復・弾薬が変わり、[その経路での完走](../games/sanctuary/lidlast.json)は6,380tick。次は`python3 lidpress.py`の被弾前の開始時刻と発射間隔を、ボロス第一形態の突進方向と合わせて検証する。
 
 [従来の6,389tick](../games/sanctuary/relaypress.json)と[同じ初期状態での比較](../games/sanctuary/arcproof.json)。地下3階の更新5,212でジャンプを離してミサイルを撃ち、上噴射3更新、5,216で再度離して射撃、次に左噴射。横368の爆弾は3,422→3,419tick、奥の横336は3,452→3,429tick。奥を先に起動する例は得られず、両者の起動差を30から10tickに短縮した。宝箱を回収後、横320を同じ位置、速度、HP31、燃料40で15tick早く通過。ヘヴィプレス撃破は3,930→3,919tick。解放と射撃2回を各±2更新で振ると、同記録は125件中1件。現状はTAS向け。
 

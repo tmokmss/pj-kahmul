@@ -20,6 +20,8 @@
 
 [別乱数64件](../games/sanctuary/arcproof.json)で右から左への切り返しは毎回1tick早い。メニュー操作により総更新数は1増える。通し入力の[解放直後に再噴射する13か所](../games/sanctuary/boostreplace.json)で個別に置換すると12か所で計時が2更新止まり、ボロス戦の更新9,354では止まらなかった。後続固定では全て未完走。1更新早く離す場合と押したままの場合も各13件で完走なし。メニューで置換したときに射撃や武器変更を省く例もあるので、失敗原因を速度だけには絞れない。
 
+[無敵終了の観測](../games/sanctuary/lidtrace.json)では、被弾と同じ更新で持ち物を開くと、[スクリプトの開始](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/scripting/tsc/text_script.rs#L413)で無敵解除が予約される。[次の主人公更新](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs#L944)で残り128が消えた。ヘヴィプレスに接触中は3,841〜3,844tickでHP31→21→11→1→0。開かなければ21のまま。[地下2階の別乱数64件](../games/sanctuary/lidshock.json)で初回被弾の次の入力で開くと再開後に53件で無敵0、11件で再被弾して128。10更新待って開くと64件とも0。20更新後に開いた乱数231032では、追加の被弾により同じ計時の12更新後に縦座標が320単位小さく、HPが10減った。位置を変える代償としてのHP消費も評価する。
+
 ## 処理順と分岐
 
 [世界の更新](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/scene/game_scene.rs#L599)ではスクリプト処理後に時計、主人公、NPC、ボス、地形判定、NPC・ボス接触、武器の順。下記は主人公だけを対象にした一覧。速度上限以外に、速度の代入、座標補正、移動を止める分岐も含む。

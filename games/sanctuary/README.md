@@ -707,6 +707,32 @@ python3 confirm.py arcpass.txt
 python3 arcproof.py
 python3 boostexit.py
 python3 boostreplace.py
+python3 lid.py
+python3 lidmenu.py
+python3 lidproof.py
+python3 lidbat.py
+python3 lidfinish.py
+python3 verify.py lidfinish.txt >lidfinish.json
+python3 movie.py lidfinish.txt
+python3 lidrest.py
+python3 verify.py lidrest.txt >lidrest.json
+python3 movie.py lidrest.txt
+python3 liddrop.py
+python3 verify.py liddrop.txt >liddrop.json
+python3 movie.py liddrop.txt
+python3 lidlast.py
+python3 verify.py lidlast.txt >lidlast.json
+python3 movie.py lidlast.txt
+python3 lidburst.py
+python3 confirm.py lidburst.txt
+python3 lidpress.py
+python3 verify.py lidpress.txt >lidpress.json
+python3 movie.py lidpress.txt
+python3 lidtrim.py
+python3 confirm.py lidtrim.txt
+python3 lidcheck.py
+python3 lidtrace.py
+python3 lidshock.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
