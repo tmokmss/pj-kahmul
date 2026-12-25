@@ -1,0 +1,106 @@
+{
+  "file": "detachshaft.txt",
+  "fast": false,
+  "ticks": 6173,
+  "seconds": 123.46,
+  "passed": false,
+  "updates": 14181,
+  "from_entry": 14096,
+  "input_sha256": "40750560ac0b3e7cfd99746180634f89d50ee84d94acdbbd21aaa1340e9425cb",
+  "trace_sha256": "a2592db6bea0dede037bef08cb27c479ea1d25a51beba0e7a77f9428af66ece8",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2075,
+      821,
+      50
+    ],
+    "hell3": [
+      6439,
+      1640,
+      40
+    ],
+    "heavy_press": [
+      9273,
+      3572,
+      31
+    ],
+    "press_defeated": [
+      9443,
+      3722,
+      21
+    ],
+    "hell42": [
+      9660,
+      3876,
+      21
+    ],
+    "passage": [
+      10224,
+      3925,
+      21
+    ],
+    "ballos": [
+      10787,
+      4116,
+      21
+    ],
+    "form1_defeated": [
+      12186,
+      4439,
+      18
+    ],
+    "form2_defeated": [
+      12775,
+      5028,
+      18
+    ],
+    "eyes": [
+      13025,
+      5278,
+      18
+    ],
+    "eyes_defeated": [
+      13246,
+      5499,
+      3
+    ],
+    "final": [
+      13892,
+      6143,
+      1
+    ],
+    "defeated": [
+      13977,
+      6173,
+      1
+    ],
+    "saved": [
+      14181,
+      6173,
+      1
+    ]
+  },
+  "wall_seconds": 283.7882,
+  "rec": [
+    6173,
+    6173,
+    6173,
+    6173
+  ],
+  "runs": [
+    [
+      6173,
+      283.7882
+    ]
+  ]
+}

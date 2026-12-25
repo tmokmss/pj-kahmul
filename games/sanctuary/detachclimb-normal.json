@@ -1,0 +1,106 @@
+{
+  "file": "detachclimb.txt",
+  "fast": false,
+  "ticks": 6213,
+  "seconds": 124.26,
+  "passed": false,
+  "updates": 14005,
+  "from_entry": 13920,
+  "input_sha256": "c7a6c4db727edd1b595ac05fbb451686dd823f6c8e4915fe020ad0bcd8c34a48",
+  "trace_sha256": "2bd41aaa29b5330ec7bf90f39bc82bce4ae662a7f77248ec1a6b258ad5691c86",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1899,
+      861,
+      50
+    ],
+    "hell3": [
+      6263,
+      1680,
+      40
+    ],
+    "heavy_press": [
+      9097,
+      3612,
+      31
+    ],
+    "press_defeated": [
+      9267,
+      3762,
+      21
+    ],
+    "hell42": [
+      9484,
+      3916,
+      21
+    ],
+    "passage": [
+      10048,
+      3965,
+      21
+    ],
+    "ballos": [
+      10611,
+      4156,
+      21
+    ],
+    "form1_defeated": [
+      12010,
+      4479,
+      18
+    ],
+    "form2_defeated": [
+      12599,
+      5068,
+      18
+    ],
+    "eyes": [
+      12849,
+      5318,
+      18
+    ],
+    "eyes_defeated": [
+      13070,
+      5539,
+      3
+    ],
+    "final": [
+      13716,
+      6183,
+      1
+    ],
+    "defeated": [
+      13801,
+      6213,
+      1
+    ],
+    "saved": [
+      14005,
+      6213,
+      1
+    ]
+  },
+  "wall_seconds": 280.2662,
+  "rec": [
+    6213,
+    6213,
+    6213,
+    6213
+  ],
+  "runs": [
+    [
+      6213,
+      280.2662
+    ]
+  ]
+}
