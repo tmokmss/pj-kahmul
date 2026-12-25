@@ -394,6 +394,17 @@ python3 confirm.py ceilingmenu.txt
 python3 ceilingcheck.py
 python3 ceilingseed.py
 python3 ceilingchain.py
+python3 secondmenu.py
+python3 hillmenu.py
+python3 hilldrop.py
+python3 hillrelease.py
+python3 hilltight.py
+python3 confirm.py hillrelease.txt
+python3 confirm.py hilltight.txt
+python3 aftereye.py
+python3 afterstock.py
+python3 afterbat.py
+python3 hillcheck.py
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
@@ -441,7 +452,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py ceilingmenu.txtを使う。録画する場合はmovie-setup.shの後でmovie.py ceilingmenu.txtを実行する。動画は.local/ceilingmenu.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py hilltight.txtを使う。録画する場合はmovie-setup.shの後でmovie.py hilltight.txtを実行する。動画は.local/hilltight.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

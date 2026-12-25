@@ -1,5 +1,13 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
+**2分14.64秒。6,732tickで正規記録確定。5,999tickまであと733tick（14.66秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/hilltight.txt)を`python3 verify.py hilltight.txt`で[新規プロセス3回](../games/sanctuary/hilltight.json)再生し、全て6,732tick、撃破時HP3。[通常速度](../games/sanctuary/hilltight-normal.json)の実測226.7644秒。無音録画を含め、入口前から11,330更新、入口から11,245更新で記録確定まで一致した。
+
+地下2階の横2,200px付近で着地後の歩行を短縮し、横速度が落ちる前にジャンプを押し直した。地下3階入室時はHP40で、従来1,912tickから[1,900tick](../games/sanctuary/hillrelease.json)、さらに1,899tickまで短縮した。以降の全区間で13tick差を維持した。インベントリを併用した区間では追加の短縮を確認できなかった。
+
+[跳び直し、ジャンプ解放、噴射終了の各時刻を前後2更新ずらした125件](../games/sanctuary/hillcheck.json)では29件完走、9件で同記録。未使用の乱数165001〜165128では3本とも地下2階119件、地下3階9件死亡した。人間の成功率は測っていない。
+
+ボロス第二形態でミサイルを1発余分に残すと撃破が1更新遅れ、回転中の被弾が3から12に増えた。次はミサイルを温存したまま撃破時刻を維持するため、目が開く直前から射撃方向を変える。`python3 afterstock.py`で9発を残した入力の再探索を行える。
+
 **2分14.90秒。6,745tickで正規記録確定。5,999tickまであと746tick（14.92秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/ceilingmenu.txt)を`python3 verify.py ceilingmenu.txt`で[新規プロセス3回](../games/sanctuary/ceilingmenu.json)再生し、全て6,745tick、撃破時HP3。[通常速度](../games/sanctuary/ceilingmenu-normal.json)の実測227.0094秒。録画を含め入口前から11,343更新、入口から11,258更新で正規記録確定まで一致した。
 
 地下3階の折り返しを早め、ヘヴィプレスの手前では一時的にスネークを装備してネメシスのレベルを1に維持した。[6,811tick](../games/sanctuary/backclear.json)から、宝箱手前で射撃を14更新止めてミサイルを1発残し[6,799tick](../games/sanctuary/backsave.json)。さらに噴射と退避を早めて[6,796tick](../games/sanctuary/backearly.json)。従来の6,820tickからここまで24tick短縮した。
