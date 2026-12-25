@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分02.10秒。6,105tickで正規記録確定。5,999tickまであと106tick（2.12秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/slopeblastpress.txt)を`python3 confirm.py slopeblastpress.txt`で[新規プロセス3回](../games/sanctuary/slopeblastpress.json)再生し、全て6,105tick、撃破時HP4。[通常速度](../games/sanctuary/slopeblastpress-normal.json)の実測299.6976秒。無音録画を含め、入口前から14,977更新、入口から14,892更新で記録確定まで一致した。
+**2分01.36秒。6,068tickで正規記録確定。5,999tickまであと69tick（1.38秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/elbowshelf.txt)を`python3 confirm.py elbowshelf.txt`で[新規プロセス3回](../games/sanctuary/elbowshelf.json)再生し、全て6,068tick、撃破時HP4。[通常速度](../games/sanctuary/elbowshelf-normal.json)の実測298.9617秒。無音録画を含め、入口前から14,940更新、入口から14,855更新で記録確定まで一致した。
+
+[6,105tickの入力](../games/sanctuary/slopeblastpress.txt)から37tick短縮。地下3階の爆弾前の待機を10更新削り[6,095tick](../games/sanctuary/delaygate.json)。地下1階で下噴射を入れてから左の経験値カプセルを撃つと、右の足場に同じ位置・速度・経験値で9更新早く着地して[6,086tick](../games/sanctuary/capslink.json)。その後の曲がり角で下、左、下と噴射して18更新短縮。縦穴の出口に残る燃料が4なので、右噴射を3更新で切り上げて下噴射に1更新分を残した。地下2階への入室は821→794tick。
+
+各変更で3操作の時刻や長さを±2更新ずらした125通りの完走数は、[待機短縮](../games/sanctuary/delaygatecheck.json)が1、[カプセル](../games/sanctuary/capslinkcheck.json)が14、[曲がり角と縦穴出口](../games/sanctuary/elbowshelfcheck.json)が1。未使用乱数243001〜243064、244001〜244064、245001〜245064でそれぞれ直前の入力と比較すると全て地下2階で終了した。固定乱数の自動操作向けで、人力の成功率は不明。
 
 [6,116tickの入力](../games/sanctuary/mesawait.txt)から地下3階で11tick短縮。横1,648pxの爆発直前にジャンプし、被弾後すぐ左へ噴射。斜面に11更新早く着地し、横1,584pxの爆弾が2,233→2,222tickで起動した。棘前のジャンプを早めて下段へ進み、ヘヴィプレス前の射撃休止を18更新から10更新に変えると、撃破は3,672→3,661tick。[操作時刻の比較](../games/sanctuary/slopeblastcheck.json)はジャンプ、武器切替、下噴射を各±2更新ずらして125通り中4完走。別乱数242001〜242064では新旧とも全て地下2階で終了した。人力での成功率は不明。
 
