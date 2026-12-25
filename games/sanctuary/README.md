@@ -450,6 +450,15 @@ python3 slitchest.py
 python3 slitsalvo.py
 python3 slitcheck.py
 python3 confirm.py slitsalvo.txt
+python3 arcgate.py
+python3 arclane.py
+python3 arctrace.py
+python3 arcverify.py
+python3 seamgrid.py
+python3 gatecontact.py
+python3 pressorder.py
+python3 formcarry.py
+python3 carryjoin.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
