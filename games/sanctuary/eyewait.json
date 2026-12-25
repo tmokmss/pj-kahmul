@@ -1,0 +1,27 @@
+{
+  "normal": {
+    "updates": 420,
+    "ticks": 420,
+    "confirmation": 0,
+    "positions": 0,
+    "actions": []
+  },
+  "idle": {
+    "updates": 1168,
+    "ticks": 420,
+    "confirmation": 665,
+    "positions": 1,
+    "actions": [
+      411
+    ]
+  },
+  "inventory": {
+    "updates": 1168,
+    "ticks": 420,
+    "confirmation": 665,
+    "positions": 1,
+    "actions": [
+      411
+    ]
+  }
+}
