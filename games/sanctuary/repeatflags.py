@@ -1,5 +1,6 @@
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -41,8 +42,9 @@ if __name__ == "__main__":
             check=True,
         )
         run.exe = folder / "target/release/doukutsu-rs"
-        keys = run.encode(Path("gatefour.txt").read_text())
-        original = list(run.rows(Path(".local/gatefour.txt.movie.trace").read_text()))
+        file = sys.argv[1] if len(sys.argv) > 1 else "gatefour.txt"
+        keys = run.encode(Path(file).read_text())
+        original = list(run.rows(Path(".local", file + ".movie.trace").read_text()))
         spans = []
         for i, r in enumerate(original):
             if r[1] in (80, 81, 82, 85) and r[-1].startswith(
@@ -76,8 +78,8 @@ if __name__ == "__main__":
                     and r[-1].startswith(("Msg(900,", "Msg(901,"))
                     for r in a
                 )
-                Path(".local/repeat-input.txt").write_text(compact(v))
-                Path(".local/repeat.trace").write_text(log)
+                Path(".local", file + ".repeat-input.txt").write_text(compact(v))
+                Path(".local", file + ".repeat.trace").write_text(log)
                 break
         else:
             raise RuntimeError("Replay did not reach the ending")

@@ -1,0 +1,106 @@
+{
+  "file": "seamfall.txt",
+  "fast": false,
+  "ticks": 6452,
+  "seconds": 129.04,
+  "passed": false,
+  "updates": 10929,
+  "from_entry": 10844,
+  "input_sha256": "2011cb32bad32cd648d68758654df4984d2b2718e2dedce9ebe6a7434c1d8fab",
+  "trace_sha256": "393f6ee25fdc34cad57aea7415a3f689cea1c106160d295137b72987e45e4c1c",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1504,
+      898,
+      50
+    ],
+    "hell3": [
+      3179,
+      1830,
+      40
+    ],
+    "heavy_press": [
+      6071,
+      3822,
+      31
+    ],
+    "press_defeated": [
+      6225,
+      3976,
+      21
+    ],
+    "hell42": [
+      6442,
+      4130,
+      21
+    ],
+    "passage": [
+      7006,
+      4179,
+      21
+    ],
+    "ballos": [
+      7575,
+      4376,
+      21
+    ],
+    "form1_defeated": [
+      8980,
+      4705,
+      18
+    ],
+    "form2_defeated": [
+      9569,
+      5294,
+      18
+    ],
+    "eyes": [
+      9819,
+      5544,
+      18
+    ],
+    "eyes_defeated": [
+      10040,
+      5765,
+      5
+    ],
+    "final": [
+      10684,
+      6409,
+      3
+    ],
+    "defeated": [
+      10728,
+      6452,
+      3
+    ],
+    "saved": [
+      10929,
+      6452,
+      3
+    ]
+  },
+  "wall_seconds": 218.7363,
+  "rec": [
+    6452,
+    6452,
+    6452,
+    6452
+  ],
+  "runs": [
+    [
+      6452,
+      218.7363
+    ]
+  ]
+}
