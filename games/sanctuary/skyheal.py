@@ -1,0 +1,44 @@
+from skyeyes import Path, ThreadPoolExecutor, ast, compact, random, rows, run, shoot
+
+choices = [
+    z[-1]
+    for z in ast.literal_eval(Path(".local/skyeyes").read_text())
+    if z[0] == 0 and z[2] <= -13
+]
+
+
+def alter(c):
+    s, i, j = c
+    b = shoot(s)
+    for n in range(i, i + j):
+        b[n * 2] &= 127
+    return b
+
+
+def test(c):
+    b = alter(c)
+    r = next(rows(run(b[: 2 * 10758], False)))
+    if r[16] >= 400 and r[7] >= 13:
+        z = next(rows(run(b, False)))
+        return -int(z[1] == 91), z[2] if z[1] == 91 else -z[2], -r[7], c
+
+
+if __name__ == "__main__":
+    g = random.Random(756)
+    cases = [
+        (g.choice(choices), g.randint(10428, 10766), g.randint(1, 25))
+        for _ in range(1150)
+    ]
+    with ThreadPoolExecutor(6) as pool:
+        out = sorted(filter(None, pool.map(test, cases)))
+    print(
+        len(out),
+        sum(z[0] < 0 for z in out),
+        min((z[2] for z in out), default=0),
+        out[:2],
+    )
+    Path(".local/skyheal").write_text(repr(out))
+    if out and out[0][0] < 0:
+        b = alter(out[0][-1])
+        t = next(r[0] for r in rows(run(b)) if r[1] == 91)
+        Path("skyheal.txt").write_text(compact(b[: 2 * t]))

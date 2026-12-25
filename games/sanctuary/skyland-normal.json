@@ -1,0 +1,106 @@
+{
+  "file": "skyland.txt",
+  "fast": false,
+  "ticks": 7232,
+  "seconds": 144.64,
+  "passed": false,
+  "updates": 11731,
+  "from_entry": 11646,
+  "input_sha256": "489438a7e02cbaa6d74566eb18b29d0c8a7360d35cd274fd9ddba48eec54de79",
+  "trace_sha256": "7106fbc563b1b168745db0426d38b223b7c01b4be2cfa83a156934cebcd92b0e",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1734,
+      1007,
+      50
+    ],
+    "hell3": [
+      3435,
+      1965,
+      40
+    ],
+    "heavy_press": [
+      6478,
+      4108,
+      35
+    ],
+    "press_defeated": [
+      6626,
+      4256,
+      25
+    ],
+    "hell42": [
+      6845,
+      4412,
+      25
+    ],
+    "passage": [
+      7455,
+      4512,
+      25
+    ],
+    "ballos": [
+      8038,
+      4778,
+      25
+    ],
+    "form1_defeated": [
+      9449,
+      5152,
+      22
+    ],
+    "form2_defeated": [
+      10165,
+      5868,
+      22
+    ],
+    "eyes": [
+      10415,
+      6118,
+      22
+    ],
+    "eyes_defeated": [
+      10726,
+      6429,
+      22
+    ],
+    "final": [
+      11370,
+      7073,
+      18
+    ],
+    "defeated": [
+      11530,
+      7232,
+      8
+    ],
+    "saved": [
+      11731,
+      7232,
+      8
+    ]
+  },
+  "wall_seconds": 234.7659,
+  "rec": [
+    7232,
+    7232,
+    7232,
+    7232
+  ],
+  "runs": [
+    [
+      7232,
+      234.7659
+    ]
+  ]
+}

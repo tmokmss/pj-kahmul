@@ -1,4 +1,16 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分23.92秒。7,196tickで完走。5,999tickまであと1,197tick（23.94秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/risefree.txt)を[新規プロセス3回](../games/sanctuary/risefree.json)で再生し全て7,196tick。撃破時HP8。[通常速度](../games/sanctuary/risefree-normal.json)で実測234.0603秒。無音録画を含め全11,695更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
+
+地下1階の被弾後、底まで降りずに上噴射し、縦穴でジャンプを離して経験値を回収。2,400件中189件完走。[操作時間をずらした125件](../games/sanctuary/risefree-check.json)は24完走、同記録2件。未使用149001〜149128では124件が地下2階、4件が地下3階で死亡。人力での成功率は測っていない。
+
+| 採用した変更 | 新規プロセス3回の記録 | 通常速度の実測 | 直前からの短縮 |
+|---|---:|---:|---:|
+| [爆発待ちで24発補給して目を破壊](../games/sanctuary/skyheal.txt) | [7,255tick](../games/sanctuary/skyheal.json) | [235.2439秒](../games/sanctuary/skyheal-normal.json) | 64tick |
+| [第一形態からミサイルを交互に射撃](../games/sanctuary/skyland.txt) | [7,232tick](../games/sanctuary/skyland.json) | [234.7659秒](../games/sanctuary/skyland-normal.json) | 23tick |
+| [地下2階で上噴射後に右噴射](../games/sanctuary/rocklink.txt) | [7,222tick](../games/sanctuary/rocklink.json) | [234.5652秒](../games/sanctuary/rocklink-normal.json) | 10tick |
+
+[地下3階の到達時刻モデル](../games/sanctuary/gateclock.json)では、爆弾が開くまで250更新待ち、射撃を上下左右に限定し、重力や射線の遮蔽を無視すると、入口からヘヴィプレス出現位置まで1,335更新。実測2,143tickをこの値に置き換えても通しで6,388tick。現入力はモデルの予想より早くどの爆弾も起動できなかった。近似なので2分切りの可否は決まらない。条件Gで `python3 confirm.py risefree.txt` と `python3 gateclock.py` から再開し、次は地下3階で横1,584pxの爆弾への往復を減らす経路と、ボロス戦への通路の短縮を独立に試す。
+
 **2分26.38秒。7,319tickで完走。5,999tickまであと1,320tick（26.40秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/preweapon.txt)を[新規プロセス3回](../games/sanctuary/preweapon.json)で再生し全て7,319tick。撃破時HP1。[通常速度](../games/sanctuary/preweapon-normal.json)の実測234.5083秒、無音録画を含め全11,717更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
 
 地下3階の会話前に最後の爆弾2個に命中させ、再開直後に追撃。奥の起動は3,786から3,736tickへ、退避して横369pxを通過する時点では4,033から4,016tickへ短縮。スネークで経験値を拾いネメシスの威力を維持する操作を含め1,396件で4完走。[合流と持ち替えを各±2更新ずらした125件](../games/sanctuary/preweapon-check.json)は15完走、同記録6件。未使用128シードは126件が地下2階、2件が地下3階で死亡。人力での成功率は測っていない。
