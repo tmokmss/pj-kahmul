@@ -459,6 +459,10 @@ python3 gatecontact.py
 python3 pressorder.py
 python3 formcarry.py
 python3 carryjoin.py
+python3 carryfinal.py
+python3 carrycheck.py
+python3 ballosseed.py
+python3 confirm.py carryfinal.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
