@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分08.00秒。6,400tickで正規記録確定。5,999tickまであと401tick（8.02秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/keyboard.txt)を`python3 verify.py keyboard.txt`で[新規プロセス3回](../games/sanctuary/keyboard.json)再生し、全て6,400tick、撃破時HP3。[通常速度](../games/sanctuary/keyboard-normal.json)の実測217.6551秒。無音録画を含め、入口前から10,876更新、入口から10,791更新で記録確定まで一致した。
+**2分07.88秒。6,394tickで正規記録確定。5,999tickまであと395tick（7.90秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/dashcarry.txt)を`python3 confirm.py dashcarry.txt`で[新規プロセス3回](../games/sanctuary/dashcarry.json)再生し、全て6,394tick、撃破時HP1。[通常速度](../games/sanctuary/dashcarry-normal.json)の実測217.5501秒。無音録画を含め、入口前から10,870更新、入口から10,785更新で記録確定まで一致した。
+
+[6,400tickの入力](../games/sanctuary/keyboard.txt)と比べ、ボロス第一形態撃破は4,658から4,652tick。右突進を誘い、移動と射撃の向き、持ち替えを8更新ごとに選び直した。撃破後のジャンプで第二形態の出現座標を合わせ、最終形態の射撃を調整して[6,396tick](../games/sanctuary/dashfinal.json)。別の試行では第一形態撃破後の更新8,940に上射撃を1回入れ、最終形態は従来の操作で倒せた。[別の64シード](../games/sanctuary/dashcarrycheck.json)では新旧とも57件が地下2階、7件が地下3階で終了。追加射撃の区間に届いていない。
+
+[HP3を残した別の通し入力](../games/sanctuary/dashbridge.txt)も[3回とも6,394tick](../games/sanctuary/dashbridge.json)。第一形態はさらに2tick早く、最終形態で2tick余分にかかった。比較した中で最も早く第一形態を倒した操作は残弾24で、通しでは6,400tick。次は第一形態の終了時刻、弾数と第二形態での消費量を組み合わせて比較する。探索の再開はゲーム別READMEの`python3 dashside.py`以降。
 
 [探索空間の監査と再定義](sanctuary-space.md)で、向き固定を表現できないこと、現在の観測だけでは次の挙動を決められないこと、既定キーに連動があること、部屋を逆走できることを確認した。回復時のメニュー連打を調整した既定キー版と[従来形式の入力](../games/sanctuary/rockrise.txt)は同じ全更新ログになった。
 

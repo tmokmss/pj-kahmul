@@ -646,6 +646,20 @@ python3 supplypush.py
 python3 needlepress.py
 python3 fullpress.py
 python3 plungeshot.py
+python3 dashside.py
+python3 dashbeam.py
+python3 dashjoin.py
+python3 dashfinal.py
+python3 confirm.py dashfinal.txt
+python3 dashverify.py
+python3 dashcarry.py
+python3 confirm.py dashcarry.txt
+python3 dashcarrycheck.py
+python3 dashearly.py
+python3 dashbridge.py
+python3 verify.py dashbridge.txt
+python3 movie.py dashbridge.txt
+python3 dashclip.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
