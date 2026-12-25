@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分07.78秒。6,389tickで正規記録確定。5,999tickまであと390tick（7.80秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/relaypress.txt)を`python3 confirm.py relaypress.txt`で[新規プロセス3回](../games/sanctuary/relaypress.json)再生し、全て6,389tick、撃破時HP1。[通常速度](../games/sanctuary/relaypress-normal.json)の実測217.4643秒。無音録画を含め、入口前から10,865更新、入口から10,780更新で記録確定まで一致した。
+**2分07.56秒。6,378tickで正規記録確定。5,999tickまであと379tick（7.58秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/arcpass.txt)を`python3 confirm.py arcpass.txt`で[新規プロセス3回](../games/sanctuary/arcpass.json)再生し、全て6,378tick、撃破時HP1。[通常速度](../games/sanctuary/arcpass-normal.json)は実測217.2575秒。無音録画も含め、入口前から10,856更新、入口から10,771更新で記録確定まで一致した。
+
+[従来の6,389tick](../games/sanctuary/relaypress.json)と[同じ初期状態での比較](../games/sanctuary/arcproof.json)。地下3階の更新5,212でジャンプを離してミサイルを撃ち、上噴射3更新、5,216で再度離して射撃、次に左噴射。横368の爆弾は3,422→3,419tick、奥の横336は3,452→3,429tick。奥を先に起動する例は得られず、両者の起動差を30から10tickに短縮した。宝箱を回収後、横320を同じ位置、速度、HP31、燃料40で15tick早く通過。ヘヴィプレス撃破は3,930→3,919tick。解放と射撃2回を各±2更新で振ると、同記録は125件中1件。現状はTAS向け。
+
+[武器の更新](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/inventory.rs#L269)は選択中の武器だけを対象にし、[再発射待ち](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/weapon/mod.rs#L176)もそのときだけ減る。更新7,431に通路でミサイルを撃ち、翌更新にネメシスへ戻す。[観測ログ](../games/sanctuary/boostexit.json)では次の部屋の更新8,829で再発射待ちが3残っていて不発、8,833で発射。3更新後に戻すと8,829で待ちが1から0になり発射され、第一形態の攻撃がずれる。通路の82時刻で発射から1、2更新後に戻すと各82完走、3〜5更新後は各0完走。別乱数229001〜229064の固定入力は新旧とも地下2階61件、地下3階3件で終了した。[噴射終了時の状態変化](sanctuary-speed.md)も別に調べた。
 
 [従来の6,394tick](../games/sanctuary/dashcarry.json)から、地下3階で落下中の更新4,780に上射撃を入れた。ミサイルのレベル3到達が4,803から4,786に、横864と672の爆弾の起動が各2tick早まった。[上方向だけを外す対照](../games/sanctuary/relaycheck.json)では横672の起動が3,041から3,287tickに遅れ、地下3階で死亡。更新5,950でスネークに持ち替え、6,220で1更新待ち、[6,393tickで完走](../games/sanctuary/relaywait.json)。
 

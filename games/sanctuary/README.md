@@ -690,6 +690,23 @@ python3 confirm.py relaypress.txt
 python3 relayproof.py
 python3 relaylive.py
 python3 relayholdout.py
+python3 arcfire.py
+python3 arcturn.py
+python3 arcafter.py
+python3 arcchest.py
+python3 arcjoin.py
+python3 arcpress.py
+python3 arcearly.py
+python3 arcphase.py
+python3 arcskip.py
+python3 arcstore.py
+python3 verify.py arcstore.txt
+python3 movie.py arcstore.txt
+python3 arcpass.py
+python3 confirm.py arcpass.txt
+python3 arcproof.py
+python3 boostexit.py
+python3 boostreplace.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

@@ -41,6 +41,8 @@
 
 ヘヴィプレスからの退避を固定時刻に限定すると、ジャンプを変えた[未使用100条件](../games/sanctuary/relayholdout.json)の全てを捨てる。更新6,179以降も未撃破なら上射撃を続け、撃破状態を観測して退避すると50件が完走した。撃破まで無入力で待つ場合は22件。乱数12345の結果で、次の部屋へ進めてもボロス戦で死亡する例がある。
 
+[噴射中の状態遷移](sanctuary-speed.md)ではメニューや会話の前後のジャンプ押下履歴が、半減と再噴射を分ける。武器については選択中の武器、弾数とレベルが等しくても、非選択中に進まない再発射待ちが異なると次の発射結果が変わる。[通路で撃ってから武器を戻す対照](../games/sanctuary/boostexit.json)は再選択時の待ちが3、2、1で、最後だけ最初の射撃入力が発射になる。部屋移動や会話を境にこの履歴を消さない。
+
 ## 除外条件の再評価
 
 |領域|従来の仮定と失う候補|今後の扱い|
@@ -73,7 +75,7 @@
 
 ## 監査の根拠と限界
 
-- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く586本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが526本、数値との比較が503本、スライスが575本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
+- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く600本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが537本、数値との比較が517本、スライスが589本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
 - 一覧の各項目はファイル内の行番号。domainは範囲・列挙・乱択、conditionは分岐と表明、thresholdは数値比較、sliceは切り出し、selectionは選択・集約、writeは添字への代入、exitは早期終了を含む制御移動、encodingは入力生成など、replayは実行・検証呼び出し、artifactは保存データ名、timeは時間参照を示す。外部の実行時設定、引数経由の間接呼び出し、履歴にない人の選択は検出範囲外。
 - [転送一覧](../games/sanctuary/transitions.json)の各行は出発マップ、イベント、到着マップ、到着イベント、横・縦、出発イベント番号を持つ配置数、現行通しでの部屋間移動の有無。[解析対象](../games/sanctuary/transitions.py)の外の共有イベント、動的配置や呼び出し条件は別に確認が要る。
 - 判定根拠は固定したdoukutsu-rsの[入力](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/input/replay_player_controller.rs)、[既定キー](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/settings.rs)、[移動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs)、[インベントリ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/inventory.rs)、[時計](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/nikumaru.rs)と日本語版1.0.0.6のローカルデータ。通常キーの試験も計測版のコントローラで実行した。OSのキー送信やハードウェアでの同時押しは測っていない。
