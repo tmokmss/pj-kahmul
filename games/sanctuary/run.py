@@ -27,14 +27,17 @@ def run(keys, trace=True, fast=True, seed=12345, base=None):
     ).decode()
 
 
+KEYS = "lrudmijspqxektob"
+
+
 def encode(s):
     a = []
     for token in s.split():
         k = token.rstrip("0123456789")
         n = int(token[len(k) :] or 1)
-        if not k or not set(k) <= set("lrudmijspqef.") or n < 1:
+        if not k or not set(k) <= set(KEYS + "f.") or n < 1:
             raise ValueError(token)
-        b = sum(1 << "lrudmijspq_e".index(c) for c in k if c in "lrudmijspqe")
+        b = sum(1 << KEYS.index(c) for c in k if c in KEYS)
         a.extend(b + (128 if "f" in k and z % 2 == 0 else 0) for z in range(n))
     return struct.pack(f"<{len(a)}H", *a)
 

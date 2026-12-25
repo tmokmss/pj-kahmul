@@ -1,0 +1,120 @@
+[
+  {
+    "mode": "bytes",
+    "start": 0,
+    "deaths": 1,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 0,
+    "furthest_update": 517,
+    "histories": 2479,
+    "groups": [
+      52,
+      268,
+      18,
+      52
+    ],
+    "stages": [
+      79,
+      80
+    ]
+  },
+  {
+    "mode": "bytes",
+    "start": 613,
+    "deaths": 19,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 0,
+    "furthest_update": 1041,
+    "histories": 2139,
+    "groups": [
+      59,
+      291,
+      47,
+      44
+    ],
+    "stages": [
+      80
+    ]
+  },
+  {
+    "mode": "bytes",
+    "start": 3177,
+    "deaths": 5,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 0,
+    "furthest_update": 3557,
+    "histories": 2566,
+    "groups": [
+      183,
+      405,
+      201,
+      125
+    ],
+    "stages": [
+      81,
+      82
+    ]
+  },
+  {
+    "mode": "keyboard",
+    "start": 0,
+    "deaths": 10,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 12,
+    "furthest_update": 494,
+    "histories": 2410,
+    "groups": [
+      64,
+      362,
+      24,
+      56
+    ],
+    "stages": [
+      79,
+      80
+    ]
+  },
+  {
+    "mode": "keyboard",
+    "start": 613,
+    "deaths": 17,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 0,
+    "furthest_update": 1069,
+    "histories": 2184,
+    "groups": [
+      69,
+      316,
+      63,
+      34
+    ],
+    "stages": [
+      80
+    ]
+  },
+  {
+    "mode": "keyboard",
+    "start": 3177,
+    "deaths": 1,
+    "saves": 0,
+    "trials": 768,
+    "profile_writes": 0,
+    "furthest_update": 3572,
+    "histories": 2799,
+    "groups": [
+      212,
+      433,
+      177,
+      118
+    ],
+    "stages": [
+      81,
+      82
+    ]
+  }
+]

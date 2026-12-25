@@ -8,13 +8,18 @@ from blastrock import move
 from run import rows, run
 
 
-def test(c):
+def carry(c):
     start, end, again = c
     v = move((2349, 2398))
     for i in range(2407, 2523):
         v[2 * i] = (v[2 * i] & ~64) + 64 * (
             start <= i < end or again <= i < again + 3 or again + 4 <= i < again + 54
         )
+    return v
+
+
+def test(c):
+    v = carry(c)
     r = next(rows(run(v[:4984], False)))
     if r[7] < 40 or r[3] <= 1886 * 512:
         return

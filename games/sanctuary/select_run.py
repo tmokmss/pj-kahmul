@@ -1,6 +1,6 @@
 import textwrap
 
-from run import Path, encode, rows, run, struct
+from run import KEYS, Path, encode, rows, run, struct
 
 
 def compact(keys):
@@ -13,7 +13,7 @@ def compact(keys):
         alt = j < len(a) and k & 128 and a[j] == k - 128
         while j < len(a) and a[j] == k - (128 if alt and (j - i) % 2 else 0):
             j += 1
-        mask = "".join(c for n, c in enumerate("lrudmijspq_e") if k & (1 << n)) or "."
+        mask = "".join(c for n, c in enumerate(KEYS) if k & (1 << n)) or "."
         if alt:
             mask = mask.replace("s", "f")
         tokens.append(mask + ("" if j - i == 1 else str(j - i)))

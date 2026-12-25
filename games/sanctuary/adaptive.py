@@ -2,7 +2,7 @@ import itertools
 import re
 import struct
 
-from run import Path, encode, exe, os, root, rows, subprocess, sys
+from run import KEYS, Path, encode, exe, os, root, rows, subprocess, sys
 
 
 def pack(keys):
@@ -15,7 +15,7 @@ def pack(keys):
 
 def unpack(data):
     return [
-        "".join(c for j, c in enumerate("lrudmijspq_e") if mask & (1 << j)) or "."
+        "".join(c for j, c in enumerate(KEYS) if mask & (1 << j)) or "."
         for (mask,) in struct.iter_unpack("<H", data)
     ]
 

@@ -1,6 +1,6 @@
 # 血塗られた聖域の入力探索
 
-このディレクトリで実行する。macOSのarm64、Rust、Python 3.13、Git、curl、unzipを使用。取得物、生成セーブ、記録、動画はGit対象外の`.local/`に置く。実験結果は[レポート](../../reports/sanctuary.md)を参照。
+このディレクトリで実行する。macOSのarm64、Rust、Python 3.13、Git、curl、unzipを使用。取得物、生成セーブ、記録、動画はGit対象外の`.local/`に置く。実験結果は[レポート](../../reports/sanctuary.md)、入力・経路の除外条件は[探索空間の監査](../../reports/sanctuary-space.md)を参照。
 
 ```sh
 sh setup.sh
@@ -628,6 +628,17 @@ python3 blastreview.py
 python3 blastvideo.py
 python3 blastrock.py
 python3 blastcarry.py
+python3 rockdoor.py
+python3 rockrise.py
+python3 confirm.py rockrise.txt
+python3 inputspace.py
+python3 keymap.py
+python3 confirm.py keyboard.txt
+python3 keyspace.py
+python3 histories.py 16
+python3 revisit.py
+python3 transitions.py
+python3 constraints.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
