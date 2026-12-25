@@ -660,6 +660,21 @@ python3 dashbridge.py
 python3 verify.py dashbridge.txt
 python3 movie.py dashbridge.txt
 python3 dashclip.py
+python3 dashexchange.py
+python3 speedlimits.py
+python3 speedplatform.py
+python3 speedcontact.py
+python3 speedattack.py
+python3 speedcoast.py
+python3 speedlift.py
+python3 speedburst.py
+python3 speedempty.py
+python3 speedalign.py
+python3 speedtransfer.py
+python3 verify.py speedburst.txt
+python3 movie.py speedburst.txt
+python3 verify.py speedempty.txt
+python3 movie.py speedempty.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

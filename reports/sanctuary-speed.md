@@ -51,3 +51,14 @@
 [地形判定](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/physics.rs#L149)・[NPC接触](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/player_hit.rs#L105)・[回転足場](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/boss/ballos.rs#L1113)・[イベント](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/scripting/tsc/text_script.rs#L871)・[反動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/weapon/machine_gun.rs#L46)・[送風機とカメラ目標](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/ai/misc.rs#L769)
 
 [静止地形の検査](../games/sanctuary/seamgrid.py)は補正前の侵入量だけを1,535まで列挙する。動く足場、判定復帰、複数回の補正を含む到達不能の証拠には使えない。[地上の位置合わせ](../games/sanctuary/dashjoin.py)も摩擦ありの平地だけのモデル。今後の探索では接触前の相対位置、上昇の終了、接触の順、噴射の残量と接地を区別し、接触後の座標を実エンジンで評価する。
+
+## 押し出しを使った完走
+
+[回転足場で横3,124移動する通し入力](../games/sanctuary/speedburst.txt)で[新規プロセス3回とも6,406tick](../games/sanctuary/speedburst.json)。更新10,563で横噴射し、1更新離して上に再噴射する。横205,226から208,350に進み、左へ切り返す。開眼時は横188,542、縦65,506、HP1。移動量最大の例とは違う接触を使っている。
+
+- [接触後の比較](../games/sanctuary/speedattack.json)は635対。開眼時の生存は噴射継続47、解除21。全ての接触が速さに有利とはいえない。解除すると速度と燃料も変わるので、座標補正だけの効果ではない。
+- [ジャンプ保持](../games/sanctuary/speedcoast.json)3,162条件で504件が開眼時に生存。従来の攻撃位置から各軸16px未満が3件。[上昇開始と切り返し](../games/sanctuary/speedlift.json)2,100条件では1,674件でボスHPを削った。[射撃と持ち替え](../games/sanctuary/speedburst.py)1,890条件で13完走。条件数には重複する入力を含む。
+- [同じ通しの対照](../games/sanctuary/speedempty-check.json)で横噴射1更新を無入力にすると、開眼時に横199,562、足場に接地できずボスHP1,016で死亡。上昇中にXを押し続ける区間を元の連打に戻すと、開眼位置は同じでボスHP28を残し死亡。未使用の乱数227001〜227064では6,406tickの固定入力は地下2階60件、地下3階4件で終了。
+- [武器を戻す時刻などの変更](../games/sanctuary/speedempty.py)1,680条件で48完走。この試験で最速の6,396tickは左入力開始を再噴射から13更新後、追加の射撃入力を偶数更新12個、持ち替えを10,631と10,665にした。乱数12345の探索結果で、6,394tickの最速経路は更新していない。最後の目の破壊後に行動400へ入ると、[ボロスの処理](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/boss/ballos.rs#L1768)は51、51、541更新で開眼へ進む。足場の位置ではこの待ち時間は変わらない。
+- [6,396tickの入力](../games/sanctuary/speedempty.txt)を[新規プロセスで3回再生](../games/sanctuary/speedempty.json)して一致。射撃入力の追加は元の連打と重なり、更新10,582から14更新のX長押しになる。追加回数と発射数は異なる。[横移動834条件から選んだ12件で射撃972条件](../games/sanctuary/speedalign.json)は239完走で同タイム。
+- [タイミングの比較](../games/sanctuary/speedtransfer.json)では右噴射と左移動の開始を個別に±2更新動かすと各5件中元の1件だけ完走。ミサイルへの切替は2件、戻しは5件が完走。固定入力の別乱数227101〜227164は地下2階63件、地下3階1件で終了。現状はTAS向け。さらに[開眼73更新前から同じ動きを使う試験](../games/sanctuary/speedtransfer.py)は1,620件中531完走。第一形態の撃破を2更新早めた経路で6,395tickまで届いたが、最速には1tick及ばなかった。
