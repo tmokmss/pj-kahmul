@@ -463,6 +463,12 @@ python3 carryfinal.py
 python3 carrycheck.py
 python3 ballosseed.py
 python3 confirm.py carryfinal.txt
+python3 risegate.py
+python3 risejump.py
+python3 risedrop.py
+python3 risejoin.py
+python3 risecheck.py
+python3 risemovie.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

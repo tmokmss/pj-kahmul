@@ -18,10 +18,11 @@ cmd = [
     "--window-height",
     "480",
 ]
-if __name__ == "__main__":
+
+
+def record(file):
     import tempfile
 
-    file = sys.argv[1]
     if b"Recording with NullAudio" not in Path(cmd[0]).read_bytes():
         raise SystemExit("Run sh movie-setup.sh to rebuild the silent recorder")
     keys = encode(Path(file).read_text())
@@ -85,6 +86,11 @@ if __name__ == "__main__":
             finally:
                 os.close(keep)
                 assert enc.wait(timeout=12) == 0
-    out = Path(".local/" + file + ".movie.trace").read_text()
+    return keys, Path(".local/" + file + ".movie.trace").read_text()
+
+
+if __name__ == "__main__":
+    file = sys.argv[1]
+    keys, out = record(file)
     assert inspect(out, keys)["trace_sha256"] == verify(file, True)["trace_sha256"]
     print(file, len(keys) // 2, "updates match")
