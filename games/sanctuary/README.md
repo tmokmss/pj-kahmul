@@ -441,6 +441,15 @@ python3 confirm.py lefteight.txt
 python3 slitshot.py
 python3 slitlate.py
 python3 slitdrop.py
+python3 slitpair.py
+python3 slitdouble.py
+python3 slitrelease.py
+python3 slitlink.py
+python3 slitjump.py
+python3 slitchest.py
+python3 slitsalvo.py
+python3 slitcheck.py
+python3 confirm.py slitsalvo.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
