@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分01.36秒。6,068tickで正規記録確定。5,999tickまであと69tick（1.38秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/elbowshelf.txt)を`python3 confirm.py elbowshelf.txt`で[新規プロセス3回](../games/sanctuary/elbowshelf.json)再生し、全て6,068tick、撃破時HP4。[通常速度](../games/sanctuary/elbowshelf-normal.json)の実測298.9617秒。無音録画を含め、入口前から14,940更新、入口から14,855更新で記録確定まで一致した。
+**2分01.24秒。6,062tickで正規記録確定。5,999tickまであと63tick（1.26秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/firstfinish.txt)を`python3 confirm.py firstfinish.txt`で[新規プロセス3回](../games/sanctuary/firstfinish.json)再生し、全て6,062tick、撃破時HP4。[通常速度](../games/sanctuary/firstfinish-normal.json)の実測298.8622秒。無音録画を含め、入口前から14,935更新、入口から14,850更新で記録確定まで一致した。
+
+[6,068tickの入力](../games/sanctuary/elbowshelf.txt)からボロス第一形態でミサイルとネメシスの交互射撃を28更新早く始め、ジャンプを7更新から5更新に短縮。第一形態の撃破が4,334→4,328tick。撃破後の上撃ち、回転する目への下撃ち、最終形態前の上撃ちを合わせて6tickの先行を維持した。[3操作の時刻を各±2更新変えた結果](../games/sanctuary/firstfinishcheck.json)は125件中50完走、同記録10件。未使用乱数246001〜246064では新旧とも全て地下2階で終了。固定乱数の自動操作向けで、人力の再現率は不明。
+
+5秒短縮を狙い、地下3階の上段から下段の爆弾を先に撃つ経路を検討した。[スネークの射程と実測位置の照合](../games/sanctuary/snakeangle.json)では、最大レベルでも最初の発射候補が2,132tick。起動目標の1,945tickを187tick超える。現行の位置を通る限り、経験値の配分変更だけでは成立しない。
 
 [6,105tickの入力](../games/sanctuary/slopeblastpress.txt)から37tick短縮。地下3階の爆弾前の待機を10更新削り[6,095tick](../games/sanctuary/delaygate.json)。地下1階で下噴射を入れてから左の経験値カプセルを撃つと、右の足場に同じ位置・速度・経験値で9更新早く着地して[6,086tick](../games/sanctuary/capslink.json)。その後の曲がり角で下、左、下と噴射して18更新短縮。縦穴の出口に残る燃料が4なので、右噴射を3更新で切り上げて下噴射に1更新分を残した。地下2階への入室は821→794tick。
 
