@@ -543,6 +543,19 @@ python3 shelfcheck.py
 python3 shelfroom.py
 python3 shelfpilot.py
 python3 shelfcontrol.py
+python3 bypasslife.py
+python3 bypassledge.py
+python3 bypassfine.py
+python3 bypassrope.py
+python3 confirm.py bypassrope.txt
+python3 bypasscheck.py
+python3 bypassdive.py
+python3 bypassdouble.py
+python3 confirm.py bypassdouble.txt
+python3 bypassproof.py
+python3 bypasspilot.py
+python3 slopekick.py
+python3 slopejoin.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

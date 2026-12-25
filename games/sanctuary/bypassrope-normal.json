@@ -1,0 +1,106 @@
+{
+  "file": "bypassrope.txt",
+  "fast": false,
+  "ticks": 6506,
+  "seconds": 130.12,
+  "passed": false,
+  "updates": 10983,
+  "from_entry": 10898,
+  "input_sha256": "73105265e33aba03ca657bf00c4062f46d0e8d4c0ed74976edf1b484480a3c79",
+  "trace_sha256": "52bf8edf9cb5f8f48bd6bdaf8fec1877b6429cfb32b16118daed63b704663a94",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1520,
+      914,
+      50
+    ],
+    "hell3": [
+      3195,
+      1846,
+      40
+    ],
+    "heavy_press": [
+      6123,
+      3874,
+      31
+    ],
+    "press_defeated": [
+      6277,
+      4028,
+      21
+    ],
+    "hell42": [
+      6494,
+      4182,
+      21
+    ],
+    "passage": [
+      7058,
+      4231,
+      21
+    ],
+    "ballos": [
+      7627,
+      4428,
+      21
+    ],
+    "form1_defeated": [
+      9032,
+      4757,
+      18
+    ],
+    "form2_defeated": [
+      9623,
+      5348,
+      18
+    ],
+    "eyes": [
+      9873,
+      5598,
+      18
+    ],
+    "eyes_defeated": [
+      10094,
+      5819,
+      5
+    ],
+    "final": [
+      10738,
+      6463,
+      3
+    ],
+    "defeated": [
+      10782,
+      6506,
+      3
+    ],
+    "saved": [
+      10983,
+      6506,
+      3
+    ]
+  },
+  "wall_seconds": 219.8316,
+  "rec": [
+    6506,
+    6506,
+    6506,
+    6506
+  ],
+  "runs": [
+    [
+      6506,
+      219.8316
+    ]
+  ]
+}
