@@ -639,6 +639,9 @@ python3 histories.py 16
 python3 revisit.py
 python3 transitions.py
 python3 constraints.py
+python3 markerroute.py
+python3 snakesupply.py
+python3 supplycross.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
