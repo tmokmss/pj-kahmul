@@ -455,6 +455,7 @@ python3 arclane.py
 python3 arctrace.py
 python3 arcverify.py
 python3 seamgrid.py
+python3 seamreach.py
 python3 gatecontact.py
 python3 pressorder.py
 python3 formcarry.py
