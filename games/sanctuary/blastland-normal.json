@@ -1,0 +1,106 @@
+{
+  "file": "blastland.txt",
+  "fast": false,
+  "ticks": 6441,
+  "seconds": 128.82,
+  "passed": false,
+  "updates": 10917,
+  "from_entry": 10832,
+  "input_sha256": "f7cc67d45ad8b34d7c80c6fb3b7315c2fb70aae83f22aded8c0acbed157454ea",
+  "trace_sha256": "424c4385e8b98800a044091ad5e047a9f50374d8a67745d7affcbdd3cc011d05",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1504,
+      898,
+      50
+    ],
+    "hell3": [
+      3179,
+      1830,
+      40
+    ],
+    "heavy_press": [
+      6071,
+      3822,
+      31
+    ],
+    "press_defeated": [
+      6225,
+      3976,
+      21
+    ],
+    "hell42": [
+      6442,
+      4130,
+      21
+    ],
+    "passage": [
+      7006,
+      4179,
+      21
+    ],
+    "ballos": [
+      7569,
+      4370,
+      21
+    ],
+    "form1_defeated": [
+      8974,
+      4699,
+      18
+    ],
+    "form2_defeated": [
+      9563,
+      5288,
+      18
+    ],
+    "eyes": [
+      9813,
+      5538,
+      18
+    ],
+    "eyes_defeated": [
+      10034,
+      5759,
+      5
+    ],
+    "final": [
+      10678,
+      6403,
+      3
+    ],
+    "defeated": [
+      10717,
+      6441,
+      3
+    ],
+    "saved": [
+      10917,
+      6441,
+      3
+    ]
+  },
+  "wall_seconds": 218.4984,
+  "rec": [
+    6441,
+    6441,
+    6441,
+    6441
+  ],
+  "runs": [
+    [
+      6441,
+      218.4984
+    ]
+  ]
+}

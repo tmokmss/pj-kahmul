@@ -603,6 +603,30 @@ python3 seamdoor.py
 python3 confirm.py seamdoor.txt
 python3 seamdoorcheck.py
 python3 seamroom.py
+python3 blastfirst.py
+python3 blastturn.py
+python3 blastland.py
+python3 confirm.py blastland.txt
+python3 blastseed.py
+python3 blastcheck.py
+python3 blastpress.py
+python3 confirm.py blastpress.txt
+python3 blastjump.py
+python3 confirm.py blastjump.txt
+python3 blastproof.py
+python3 blastroom.py
+python3 blastwall.py
+python3 confirm.py blastwall.txt
+python3 blastpilot.py
+python3 blastmargin.py
+python3 blastalign.py
+python3 blastshot.py
+python3 confirm.py blastshot.txt
+python3 blastverify.py
+python3 blastcause.py
+python3 blastreview.py
+python3 blastvideo.py
+python3 blastrock.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

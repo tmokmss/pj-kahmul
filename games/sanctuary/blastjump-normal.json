@@ -1,0 +1,106 @@
+{
+  "file": "blastjump.txt",
+  "fast": false,
+  "ticks": 6409,
+  "seconds": 128.18,
+  "passed": false,
+  "updates": 10885,
+  "from_entry": 10800,
+  "input_sha256": "819d02dcf009ca082b1c0bfb93f8b177c47e92c5a9a6c5afb467f2043162a469",
+  "trace_sha256": "1bee7f1013aadc89af4feef08d4e3330d67bf239e618a1ee960f1fcfcf582305",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1504,
+      898,
+      50
+    ],
+    "hell3": [
+      3179,
+      1830,
+      40
+    ],
+    "heavy_press": [
+      6039,
+      3790,
+      31
+    ],
+    "press_defeated": [
+      6193,
+      3944,
+      21
+    ],
+    "hell42": [
+      6410,
+      4098,
+      21
+    ],
+    "passage": [
+      6974,
+      4147,
+      21
+    ],
+    "ballos": [
+      7537,
+      4338,
+      21
+    ],
+    "form1_defeated": [
+      8942,
+      4667,
+      18
+    ],
+    "form2_defeated": [
+      9531,
+      5256,
+      18
+    ],
+    "eyes": [
+      9781,
+      5506,
+      18
+    ],
+    "eyes_defeated": [
+      10002,
+      5727,
+      5
+    ],
+    "final": [
+      10646,
+      6371,
+      3
+    ],
+    "defeated": [
+      10685,
+      6409,
+      3
+    ],
+    "saved": [
+      10885,
+      6409,
+      3
+    ]
+  },
+  "wall_seconds": 217.8439,
+  "rec": [
+    6409,
+    6409,
+    6409,
+    6409
+  ],
+  "runs": [
+    [
+      6409,
+      217.8439
+    ]
+  ]
+}
