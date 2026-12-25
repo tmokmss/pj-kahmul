@@ -570,6 +570,24 @@ python3 phasedrop.py
 python3 confirm.py phaseshot.txt
 python3 verify.py phasecontrol.txt
 python3 movie.py phasecontrol.txt
+python3 gatevertical.py
+python3 gatestair.py
+python3 gateland.py
+python3 gatesync.py
+python3 gatepath.py
+python3 gatefoe.py
+python3 gatearch.py
+python3 gatechest.py
+python3 gatepress.py
+python3 gatehold.py
+python3 gatefinal.py
+python3 gatefour.py
+python3 gateproof.py
+python3 gatepilot.py
+python3 gateheal.py
+python3 verify.py gatefinal.txt
+python3 movie.py gatefinal.txt
+python3 confirm.py gatefour.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
