@@ -530,6 +530,11 @@ python3 highmargin.py
 python3 highheal.py
 python3 highxp.py
 python3 highmissile.py
+python3 sprintgate.py
+python3 sprinttrim.py
+python3 sprintair.py
+python3 confirm.py sprinttrim.txt
+python3 sprintcheck.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
