@@ -496,6 +496,32 @@ python3 reserveextend.py
 python3 reservewarm.py
 python3 reservefour.py
 python3 confirm.py reservelast.txt
+python3 stockphase.py
+python3 stockhit.py
+python3 stocklift.py
+python3 stockaim.py
+python3 stockfinish.py
+python3 stockcheck.py
+python3 stockroom.py
+python3 confirm.py stockfinish.txt
+python3 driftfall.py
+python3 driftjoin.py
+python3 driftcap.py
+python3 driftcheck.py
+python3 confirm.py driftcap.txt
+python3 driftboost.py
+python3 confirm.py driftboost.txt
+python3 driftsync.py
+python3 confirm.py driftsync.txt
+python3 driftverify.py
+python3 driftearly.py
+python3 confirm.py driftearly.txt
+python3 driftpilot.py
+python3 driftlate.py
+python3 confirm.py driftlate.txt
+python3 driftexit.py
+python3 driftheal.py
+python3 driftmovie.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

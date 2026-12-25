@@ -1,0 +1,106 @@
+{
+  "file": "driftlate.txt",
+  "fast": false,
+  "ticks": 6577,
+  "seconds": 131.54,
+  "passed": false,
+  "updates": 11172,
+  "from_entry": 11087,
+  "input_sha256": "5a24227bf11d396649342dfb654b2a27aefdb6c58e1b1126ed73fc5fedaf5c98",
+  "trace_sha256": "b6de9b3f1962af12e63255daaf5285932df62aa7cc7ba154f033426ab02ac157",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1669,
+      942,
+      55
+    ],
+    "hell3": [
+      3344,
+      1874,
+      45
+    ],
+    "heavy_press": [
+      6305,
+      3935,
+      36
+    ],
+    "press_defeated": [
+      6458,
+      4088,
+      26
+    ],
+    "hell42": [
+      6676,
+      4243,
+      26
+    ],
+    "passage": [
+      7239,
+      4294,
+      26
+    ],
+    "ballos": [
+      7808,
+      4491,
+      26
+    ],
+    "form1_defeated": [
+      9221,
+      4828,
+      23
+    ],
+    "form2_defeated": [
+      9812,
+      5419,
+      23
+    ],
+    "eyes": [
+      10062,
+      5669,
+      23
+    ],
+    "eyes_defeated": [
+      10283,
+      5890,
+      10
+    ],
+    "final": [
+      10927,
+      6534,
+      8
+    ],
+    "defeated": [
+      10971,
+      6577,
+      8
+    ],
+    "saved": [
+      11172,
+      6577,
+      8
+    ]
+  },
+  "wall_seconds": 223.6005,
+  "rec": [
+    6577,
+    6577,
+    6577,
+    6577
+  ],
+  "runs": [
+    [
+      6577,
+      223.6005
+    ]
+  ]
+}
