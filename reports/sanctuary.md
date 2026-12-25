@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分01.24秒。6,062tickで正規記録確定。5,999tickまであと63tick（1.26秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/firstfinish.txt)を`python3 confirm.py firstfinish.txt`で[新規プロセス3回](../games/sanctuary/firstfinish.json)再生し、全て6,062tick、撃破時HP4。[通常速度](../games/sanctuary/firstfinish-normal.json)の実測298.8622秒。無音録画を含め、入口前から14,935更新、入口から14,850更新で記録確定まで一致した。
+**2分00.80秒。6,040tickで正規記録確定。5,999tickまであと41tick（0.82秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/balloslast.txt)を`python3 confirm.py balloslast.txt`で[新規プロセス3回](../games/sanctuary/balloslast.json)再生し、全て6,040tick、撃破時HP2。[通常速度](../games/sanctuary/balloslast-normal.json)の実測298.4066秒。無音録画を含め、入口前から14,913更新、入口から14,828更新で記録確定まで一致した。
+
+[6,062tick](../games/sanctuary/firstfinish.json)から22tick短縮。地下1階で落下中に経験値カプセルを下撃ちし、右へ噴射して11tick短縮した。[6,051tickの入力](../games/sanctuary/plungefast.txt)では地下2階の入室が794→783tick。次にヘヴィプレスの真下で空中から下を向き、背中のカーリーに上撃ちさせて[6,046tick](../games/sanctuary/pressreverse.json)。最後にボロス第一形態で2回の下撃ちを加え、撃破後と最終形態前の上撃ちを調整した。第一形態撃破は4,312→4,306tick、最終形態開始は6,015→6,009tick。
+
+ヘヴィプレス戦で下を向く2操作は、片方ずつ試すとどちらも2tick遅くなり、組み合わせると5tick速くなった。[命中記録](../games/sanctuary/pressreversedamage.json)では3,543〜3,607tickのミサイル爆風が片方だけのときは180ダメージ、両方で208。カーリーの攻撃も32から44に増えた。単独で遅くなる操作も組み合わせて検査する。
+
+3操作の時刻を各±2更新ずらした125件の完走数は[地下1階](../games/sanctuary/plungecheck.json)が7件、[ヘヴィプレス](../games/sanctuary/pressreversecheck.json)が3件、[ボロス](../games/sanctuary/balloslastcheck.json)が10件。6,040tickと同記録は6件。各変更で別々の未使用乱数64件を直前の入力と比較し、全て地下2階または地下3階で停止した。固定乱数での自動操作向けで、人力での成功率は不明。
 
 [6,068tickの入力](../games/sanctuary/elbowshelf.txt)からボロス第一形態でミサイルとネメシスの交互射撃を28更新早く始め、ジャンプを7更新から5更新に短縮。第一形態の撃破が4,334→4,328tick。撃破後の上撃ち、回転する目への下撃ち、最終形態前の上撃ちを合わせて6tickの先行を維持した。[3操作の時刻を各±2更新変えた結果](../games/sanctuary/firstfinishcheck.json)は125件中50完走、同記録10件。未使用乱数246001〜246064では新旧とも全て地下2階で終了。固定乱数の自動操作向けで、人力の再現率は不明。
 

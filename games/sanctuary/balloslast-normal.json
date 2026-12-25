@@ -1,0 +1,106 @@
+{
+  "file": "balloslast.txt",
+  "fast": false,
+  "ticks": 6040,
+  "seconds": 120.8,
+  "passed": false,
+  "updates": 14913,
+  "from_entry": 14828,
+  "input_sha256": "d569ceca2da8f13e2a9924847131a393808fed39dfc9f8efcb3216eed1b80f3f",
+  "trace_sha256": "447e0f86bac9bb7f74f8737ce60f9e53939874e4ab76ec1f0c0df04a7451d0d6",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2037,
+      783,
+      50
+    ],
+    "hell3": [
+      6401,
+      1602,
+      40
+    ],
+    "heavy_press": [
+      9814,
+      3465,
+      34
+    ],
+    "press_defeated": [
+      9977,
+      3608,
+      24
+    ],
+    "hell42": [
+      10194,
+      3762,
+      24
+    ],
+    "passage": [
+      10758,
+      3811,
+      24
+    ],
+    "ballos": [
+      11321,
+      4002,
+      24
+    ],
+    "form1_defeated": [
+      12917,
+      4306,
+      21
+    ],
+    "form2_defeated": [
+      13506,
+      4895,
+      21
+    ],
+    "eyes": [
+      13756,
+      5145,
+      21
+    ],
+    "eyes_defeated": [
+      13976,
+      5365,
+      4
+    ],
+    "final": [
+      14620,
+      6009,
+      2
+    ],
+    "defeated": [
+      14708,
+      6040,
+      2
+    ],
+    "saved": [
+      14913,
+      6040,
+      2
+    ]
+  },
+  "wall_seconds": 298.4066,
+  "rec": [
+    6040,
+    6040,
+    6040,
+    6040
+  ],
+  "runs": [
+    [
+      6040,
+      298.4066
+    ]
+  ]
+}

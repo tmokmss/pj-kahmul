@@ -3,6 +3,7 @@ import shutil
 import subprocess
 import tempfile
 from collections import Counter
+from contextlib import contextmanager
 from pathlib import Path
 
 import run
@@ -21,8 +22,8 @@ def measure(keys):
     return clean, sorted([i, k, d] for (i, k), d in seen.items())
 
 
-if __name__ == "__main__":
-    result = []
+@contextmanager
+def observation_engine():
     with tempfile.TemporaryDirectory(dir=".local") as tmp:
         folder = Path(tmp).resolve() / "engine"
         shutil.copytree(
@@ -53,11 +54,17 @@ if __name__ == "__main__":
             cwd=folder,
             check=True,
         )
+        yield folder / "target/release/doukutsu-rs"
+
+
+if __name__ == "__main__":
+    result = []
+    with observation_engine() as observer:
         original = run.exe
         for left in (0, 1, 2):
             keys = place((11179, 11200, 11251, 11229, 37, left))
             expected = run.run(keys)
-            run.exe = folder / "target/release/doukutsu-rs"
+            run.exe = observer
             try:
                 actual, hits = measure(keys)
             finally:
