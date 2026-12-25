@@ -1,4 +1,8 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分26.70秒。7,335tickで完走。5,999tickまであと1,336tick（26.72秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/higheyes.txt)を[新規プロセス3回](../games/sanctuary/higheyes.json)で再生し全て7,335tick。[通常速度](../games/sanctuary/higheyes-normal.json)の実測235.9898秒、無音録画を含め全11,791更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
+
+地下3階のメサの頭上を通してミサイル2発を遠射。ヘヴィプレスの出現は前回より12tick遅いが、撃破にかかる時間は196から171tickになった。撃破後30更新は射撃を止めてHP25を維持。ボロス第二形態で8発使い、ネメシスに戻す時刻と射撃中断を調整してHP1で撃破。1,152件で2完走。[操作のずれと未知シードの比較](../games/sanctuary/higheyes-check.json)では125件中8件完走、未使用128シードは地下2階で125件、地下3階で3件死亡。人力での成功率は測っていない。条件Gで `python3 confirm.py higheyes.txt` を実行して再生できる。
+
 **2分26.92秒。7,346tickで完走。5,999tickまであと1,347tick（26.94秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態GでHP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/earlyturn.txt)を[新規プロセス3回](../games/sanctuary/earlyturn.json)で再生し、全て7,346tick。撃破時HP7。[通常速度](../games/sanctuary/earlyturn-normal.json)で実測236.1782秒。無音録画を含め全11,802更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
 
 [中段経路の実測](../games/sanctuary/midcheck.json)では下段の爆弾を残したまま横672pxを通過したが106tick遅かった。そこで下段への射撃をライフポット使用前に2回入れ、最後の爆風を避けてHP40でヘヴィプレス戦へ。出現は41tick早く、撃破には32tick多くかかった。[7,348tickの通し](../games/sanctuary/fastfinish.json)から最後のミサイルが当たる2更新前に武器切替を終了してさらに2tick短縮した。[操作時刻と未知シードの検証](../games/sanctuary/earlyturn-check.json)では125件中3件完走、最短と同じ記録は1件。未使用128シードでは125件が地下2階、3件が地下3階で死亡。人力での成功率は測っていない。
