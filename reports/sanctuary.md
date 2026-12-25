@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分09.80秒。6,490tickで正規記録確定。5,999tickまであと491tick（9.82秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/bypassdouble.txt)を`python3 verify.py bypassdouble.txt`で[新規プロセス3回](../games/sanctuary/bypassdouble.json)再生し、全て6,490tick、撃破時HP3。[通常速度](../games/sanctuary/bypassdouble-normal.json)の実測219.5098秒。無音録画を含め、入口前から10,967更新、入口から10,882更新で記録確定まで一致した。
+**2分09.76秒。6,488tickで正規記録確定。5,999tickまであと489tick（9.78秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/phaseshot.txt)を`python3 verify.py phaseshot.txt`で[新規プロセス3回](../games/sanctuary/phaseshot.json)再生し、全て6,488tick、撃破時HP3。[通常速度](../games/sanctuary/phaseshot-normal.json)の実測219.4374秒。無音録画を含め、入口前から10,965更新、入口から10,880更新で記録確定まで一致した。
+
+[6,490tickの入力](../games/sanctuary/bypassdouble.txt)と比較して、ボロス第二形態の撃破を5,332tickから5,330tickへ早めた。変身中の射撃を調整し、回転する目の5個目を上撃ちで破壊した。最終形態の開始まで2tick先行したが、[追加射撃なし](../games/sanctuary/phasecontrol.json)では最後のミサイル発射間隔が一度8更新に延び、通し6,505tickだった。待機中の更新10,100、10,106、10,112でスネークを上向きに撃つと、残弾9から4更新間隔で8発撃てた。追加射撃なしとの差は17tick、従来最速との差は2tick。
+
+[上向き射撃の対照実験](../games/sanctuary/phaseproof.json)では0〜4回の順に6,505、6,504、6,489、6,488、6,505tick。3回の入力時刻をそれぞれ±2更新動かすと95/125件で同じ記録になった。初期乱数198001〜198128では新旧とも118件が地下2階、10件が地下3階で終了した。
+
+弾の初期乱数は計測版の`BulletManager::new`が固定する。[診断用コピー](../games/sanctuary/phasebullet.py)で更新10,090に弾用乱数だけを変更し、未使用の64通りを試した。[全320件](../games/sanctuary/phasebullet.json)が完走し、上向き3回で6,488tickは22件。0〜4回から事後に最速を選ぶと56件だった。診断用コピーの結果は記録から除外した。
 
 [6,534tickの入力](../games/sanctuary/shelfarm.txt)から地下1階のライフカプセルを省いた。直接右に飛ぶ3,321件は全て失敗。カプセルを取らず足場の端に着地して燃料を回復すると[6,506tick](../games/sanctuary/bypassrope.json)で完走した。さらに着地前と足場を離れる瞬間に1更新ずつ下向きに噴射した。離しても落下速度が維持されるため、燃料49で右に噴射できた。地下2階到着は942tickから898tickに短縮。取得時の計時停止も121更新減り、入口前からの総更新数は165減った。最大HPは55から50に下がった。
 

@@ -556,6 +556,20 @@ python3 bypassproof.py
 python3 bypasspilot.py
 python3 slopekick.py
 python3 slopejoin.py
+python3 phaseammo.py
+python3 phaselead.py
+python3 phasebat.py
+python3 phaseaim.py
+python3 phasefinish.py
+python3 phaseturn.py
+python3 phaseshot.py
+python3 phaseproof.py
+python3 phasebullet.py
+python3 phasejump.py
+python3 phasedrop.py
+python3 confirm.py phaseshot.txt
+python3 verify.py phasecontrol.txt
+python3 movie.py phasecontrol.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
