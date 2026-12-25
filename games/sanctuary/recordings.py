@@ -153,11 +153,15 @@ def build():
         for split in ["hell2", "hell3", "heavy_press", "ballos", "final"]:
             m, s = divmod(data["splits"][split][0] // 50, 60)
             marks.append(f"{m}:{s:02d}")
+        short = movie.with_suffix(".short.mp4")
+        link = f"[{i:02d} {title}]({out.name})"
+        if short.exists():
+            link += f" [会話カット](../{short.name})"
         table.append(
             "|".join(
                 [
                     "",
-                    f"[{i:02d} {title}]({out.name})",
+                    link,
                     score,
                     *marks,
                     str(data["splits"]["defeated"][2]),

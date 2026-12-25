@@ -1,3 +1,4 @@
+from dialogue import cut
 from run import Path, encode, exe, os, root, subprocess, sys
 from verify import inspect, verify
 
@@ -94,3 +95,4 @@ if __name__ == "__main__":
     keys, out = record(file)
     assert inspect(out, keys)["trace_sha256"] == verify(file, True)["trace_sha256"]
     print(file, len(keys) // 2, "updates match")
+    cut(file)
