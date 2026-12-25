@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分11.54秒。6,577tickで正規記録確定。5,999tickまであと578tick（11.56秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/driftlate.txt)を`python3 verify.py driftlate.txt`で[新規プロセス3回](../games/sanctuary/driftlate.json)再生し、全て6,577tick、撃破時HP8。[通常速度](../games/sanctuary/driftlate-normal.json)の実測223.6005秒。無音録画を含め、入口前から11,172更新、入口から11,087更新で記録確定まで一致した。
+**2分11.12秒。6,556tickで正規記録確定。5,999tickまであと557tick（11.14秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/highjoin.txt)を`python3 verify.py highjoin.txt`で[新規プロセス3回](../games/sanctuary/highjoin.json)再生し、全て6,556tick、撃破時HP8。[通常速度](../games/sanctuary/highjoin-normal.json)の実測223.1739秒。無音録画を含め、入口前から11,151更新、入口から11,066更新で記録確定まで一致した。
+
+[6,577tickの入力](../games/sanctuary/driftlate.txt)から地下3階で21tick短縮。横2,224pxの小さな足場に着地し、左へ歩いて落ちてから噴射すると、横2,064pxの足場で再び燃料が満タンになる。最初の爆弾を2,182tickから2,161tickへ前倒しし、ヘヴィプレス到達まで差を保った。通常の足場と噴射を利用した経路。3,600件中、予定時刻までに起動した762件を最後まで再生し1件完走。噴射2回の長さと間隔を各±2更新ずらした[125件](../games/sanctuary/highmargin.json)では3件完走。人間の成功率は未測定。
+
+乱数185001〜185128で地下2階まで適応操作を用いると128件全てで新経路が従来より21tick早い検査時点までに最初の爆弾を起動した。地下3階のHPが12以下で未使用のライフポットを使うと、終了位置が横800px未満のケースは[26件](../games/sanctuary/highmargin.json)から[83件](../games/sanctuary/highheal.json)へ増えた。[別の128件](../games/sanctuary/highrepeat.json)でも80件。いずれも地下3階で停止。地下1階でミサイル経験値を補うため、縦穴での[移動](../games/sanctuary/highxp.json)と[射撃武器](../games/sanctuary/highmissile.json)を変えたが、選定用の乱数ではレベル2の経験値40に届かなかった。
 
 [6,612tickの入力](../games/sanctuary/reservelast.txt)から35tick短縮。まず地下1階のミサイル温存を2発から3発に増やし、ボロス第二形態の集中攻撃と最終形態での持ち替えを合わせて[6,602tick](../games/sanctuary/stockfinish.json)。次に地下1階の落下中から右へ加速し、横噴射25更新、上噴射12更新で会話を262tickから237tickへ早めた。会話後の入力も25更新早め、経験値を回収して地下2階へHP55で入った。以降、記録確定まで25tickの差を維持した。
 

@@ -522,6 +522,14 @@ python3 confirm.py driftlate.txt
 python3 driftexit.py
 python3 driftheal.py
 python3 driftmovie.py
+python3 highstep.py
+python3 highjoin.py
+python3 highswap.py
+python3 confirm.py highjoin.txt
+python3 highmargin.py
+python3 highheal.py
+python3 highxp.py
+python3 highmissile.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

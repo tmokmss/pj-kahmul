@@ -83,6 +83,7 @@ labels = {
     "driftsync": "会話開始に後続の入力を合わせ、さらに8tick短縮",
     "driftearly": "上噴射を短くして会話を6tick早く開始",
     "driftlate": "横噴射25更新の後に上噴射12更新で会話を4tick短縮",
+    "highjoin": "地下3階の小さな足場で燃料を回復し、最初の爆弾を21tick早く起動",
 }
 
 
