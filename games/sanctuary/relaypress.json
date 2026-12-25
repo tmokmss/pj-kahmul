@@ -1,0 +1,114 @@
+{
+  "file": "relaypress.txt",
+  "fast": true,
+  "ticks": 6389,
+  "seconds": 127.78,
+  "passed": false,
+  "updates": 10865,
+  "from_entry": 10780,
+  "input_sha256": "e49a37b0c79fe3c40c152370b50b35c9c73920b93d3e4448b7bf3fec5da538e9",
+  "trace_sha256": "40dedda8ff822ffaa6ae6d59d05809ebfe4dac9e2ff6bf34d3a8f6f4d53f4f89",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1504,
+      898,
+      50
+    ],
+    "hell3": [
+      3177,
+      1828,
+      40
+    ],
+    "heavy_press": [
+      6031,
+      3782,
+      31
+    ],
+    "press_defeated": [
+      6179,
+      3930,
+      21
+    ],
+    "hell42": [
+      6396,
+      4084,
+      21
+    ],
+    "passage": [
+      6960,
+      4133,
+      21
+    ],
+    "ballos": [
+      7523,
+      4324,
+      21
+    ],
+    "form1_defeated": [
+      8922,
+      4647,
+      18
+    ],
+    "form2_defeated": [
+      9511,
+      5236,
+      18
+    ],
+    "eyes": [
+      9761,
+      5486,
+      18
+    ],
+    "eyes_defeated": [
+      9982,
+      5707,
+      3
+    ],
+    "final": [
+      10626,
+      6351,
+      1
+    ],
+    "defeated": [
+      10665,
+      6389,
+      1
+    ],
+    "saved": [
+      10865,
+      6389,
+      1
+    ]
+  },
+  "wall_seconds": 0.0849,
+  "rec": [
+    6389,
+    6389,
+    6389,
+    6389
+  ],
+  "runs": [
+    [
+      6389,
+      0.0849
+    ],
+    [
+      6389,
+      0.0868
+    ],
+    [
+      6389,
+      0.0877
+    ]
+  ]
+}

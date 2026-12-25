@@ -675,6 +675,21 @@ python3 verify.py speedburst.txt
 python3 movie.py speedburst.txt
 python3 verify.py speedempty.txt
 python3 movie.py speedempty.txt
+python3 relayxp.py
+python3 relayfall.py
+python3 relayjump.py
+python3 relaygap.py
+python3 relayjoin.py
+python3 relaysnake.py
+python3 relaywait.py
+python3 confirm.py relaywait.txt
+python3 relaycheck.py
+python3 relayfire.py
+python3 relaypress.py
+python3 confirm.py relaypress.txt
+python3 relayproof.py
+python3 relaylive.py
+python3 relayholdout.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

@@ -39,6 +39,8 @@
 
 [撃破後の上射撃](../games/sanctuary/dashcarry.py)を1回加えると、最終形態でミサイルの残弾が8から1になるまでの発射間隔が4更新でそろい、HP1で完走。上射撃を抜いた対照はボロスのHPが112残って死亡。[射撃時刻を変えた結果](../games/sanctuary/dashcarrycheck.json)では更新8,928〜9,247のうち上方向55件、水平28件が6,394tick。射撃の向きは固定する必要がない。後の弾道が変わる原因までは特定していない。武器の持ち替えと移動の同期を含めた人力実用性は未実証で、現状はTAS向け。
 
+ヘヴィプレスからの退避を固定時刻に限定すると、ジャンプを変えた[未使用100条件](../games/sanctuary/relayholdout.json)の全てを捨てる。更新6,179以降も未撃破なら上射撃を続け、撃破状態を観測して退避すると50件が完走した。撃破まで無入力で待つ場合は22件。乱数12345の結果で、次の部屋へ進めてもボロス戦で死亡する例がある。
+
 ## 除外条件の再評価
 
 |領域|従来の仮定と失う候補|今後の扱い|
@@ -71,7 +73,7 @@
 
 ## 監査の根拠と限界
 
-- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く573本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが514本、数値との比較が492本、スライスが562本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
+- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く586本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが526本、数値との比較が503本、スライスが575本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
 - 一覧の各項目はファイル内の行番号。domainは範囲・列挙・乱択、conditionは分岐と表明、thresholdは数値比較、sliceは切り出し、selectionは選択・集約、writeは添字への代入、exitは早期終了を含む制御移動、encodingは入力生成など、replayは実行・検証呼び出し、artifactは保存データ名、timeは時間参照を示す。外部の実行時設定、引数経由の間接呼び出し、履歴にない人の選択は検出範囲外。
 - [転送一覧](../games/sanctuary/transitions.json)の各行は出発マップ、イベント、到着マップ、到着イベント、横・縦、出発イベント番号を持つ配置数、現行通しでの部屋間移動の有無。[解析対象](../games/sanctuary/transitions.py)の外の共有イベント、動的配置や呼び出し条件は別に確認が要る。
 - 判定根拠は固定したdoukutsu-rsの[入力](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/input/replay_player_controller.rs)、[既定キー](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/settings.rs)、[移動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs)、[インベントリ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/inventory.rs)、[時計](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/nikumaru.rs)と日本語版1.0.0.6のローカルデータ。通常キーの試験も計測版のコントローラで実行した。OSのキー送信やハードウェアでの同時押しは測っていない。
