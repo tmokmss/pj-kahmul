@@ -470,6 +470,20 @@ python3 risedrop.py
 python3 risejoin.py
 python3 risecheck.py
 python3 risemovie.py
+python3 openburst.py
+python3 headalign.py
+python3 headjump.py
+python3 headshot.py
+python3 headjoin.py
+python3 headexact.py
+python3 headgreen.py
+python3 headxp.py
+python3 headeye.py
+python3 headfinal.py
+python3 headclimb.py
+python3 headsave.py
+python3 headhop.py
+python3 headcheck.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
