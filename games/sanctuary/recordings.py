@@ -119,6 +119,7 @@ labels = {
     "lidburst": "最終形態に持ち物の開閉を挟んで連続射撃",
     "lidpress": "ヘヴィプレスと最終形態で連続射撃",
     "lidtrim": "同じ記録で持ち物の開閉を64回から38回に削減",
+    "ledgekeep": "地下3階のブロックに横噴射で着地し速度を維持",
 }
 
 
@@ -129,7 +130,7 @@ def build():
     table = [
         "# 血塗られた聖域の通し録画",
         "",
-        "記録は290カウンターの値。動画には会話や演出も含む。すべて無音、50fps。下の時刻は動画内の開始位置。",
+        "記録は290カウンターの値。動画には会話や演出も含む。すべて無音、50fps。下の時刻は全編動画内の開始位置。",
         "",
     ]
     for i, (name, title) in enumerate(labels.items(), 1):
@@ -180,10 +181,10 @@ def build():
         for split in ["hell2", "hell3", "heavy_press", "ballos", "final"]:
             m, s = divmod(data["splits"][split][0] // 50, 60)
             marks.append(f"{m}:{s:02d}")
-        short = movie.with_suffix(".short.mp4")
+        short = movie.with_suffix(".repeat.mp4")
         link = f"[{i:02d} {title}]({out.name})"
         if short.exists():
-            link += f" [会話カット](../{short.name})"
+            link += f" [再挑戦時の語りのみ省略](../{short.name})"
         table.append(
             "|".join(
                 [

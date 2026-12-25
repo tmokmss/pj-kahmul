@@ -7,32 +7,29 @@ from pathlib import Path
 from run import encode, rows
 
 
+def story_spans(trace):
+    # Hell1〜3とHell42でSKJ0020〜0026を持つイベントだけを対象にする。
+    spans = []
+    for _, group in groupby(trace, key=lambda r: r[2]):
+        block = list(group)
+        first = block[0]
+        if first[1] not in (80, 81, 82, 85):
+            continue
+        for event in (900,) if first[1] == 85 else (900, 901):
+            if first[-1].startswith(f"Running({event}, 0)") and any(
+                r[-1].startswith(f"Msg({event},") for r in block
+            ):
+                spans.append((first[0], block[-1][0]))
+    return spans
+
+
 def cut(file):
     movie = Path(".local", file + ".mp4")
     trace = list(rows(movie.with_suffix(".movie.trace").read_text()))
     keys = encode(Path(file).read_text())
     assert len(keys) == 2 * trace[-1][0]
-    spans = []
-    for tick, group in groupby(trace, key=lambda r: r[2]):
-        block = list(group)
-        msg = next(
-            (
-                r
-                for r in block
-                if r[-1].startswith(("Msg(", "WaitInput(", "WaitConfirmation("))
-            ),
-            None,
-        )
-        if msg is None:
-            continue
-        # 画像は更新後、トレースは入力前。入口の移動は計時開始前にも残す。
-        start = msg[0] - 1 if tick == 0 else block[0][0]
-        if start > 0 and keys[2 * (start - 1)] & 32:
-            start -= 1
-        end = block[-1][0]
-        if start < end:
-            spans.append((start, end))
-    out = movie.with_suffix(".short.mp4")
+    spans = story_spans(trace)
+    out = movie.with_suffix(".repeat.mp4")
     remove = "+".join(f"between(n,{a},{b - 1})" for a, b in spans) or "0"
     subprocess.run(
         [
