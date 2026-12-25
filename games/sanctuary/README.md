@@ -2,6 +2,32 @@
 
 このディレクトリで実行する。macOSのarm64、Rust、Python 3.13、Git、curl、unzipを使用。取得物、生成セーブ、記録、動画はGit対象外の`.local/`に置く。実験結果は[レポート](../../reports/sanctuary.md)、入力・経路の除外条件は[探索空間の監査](../../reports/sanctuary-space.md)を参照。
 
+入口前から記録確定までの通し検証には、この順に実行する。実験用セーブは条件Gを使う。初回セットアップ後は最後のコマンドで高速3回、通常速度1回、描画ログの一致を確認できる。既存の録画は再利用する。
+
+```sh
+sh setup.sh
+sh movie-setup.sh
+python3 profile.py G
+python3 confirm.py exitjump.txt
+```
+
+全編は`.local/exitjump.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/exitjump.txt.repeat.mp4`。計時値と区間ごとの更新数は`exitjump.json`、通常速度の実測値は`exitjump-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
+
+```sh
+python3 orbitturn.py
+python3 orbitbreed.py
+python3 orbitwindow.py
+python3 orbitphase.py
+python3 orbitfloor.py
+python3 orbitreturn.py
+python3 orbitreturncheck.py
+python3 exitfall.py
+python3 exitjump.py
+python3 exitjumpcheck.py
+```
+
+以下は実験ごとの実行例。
+
 ```sh
 sh setup.sh
 python3 profile.py F
@@ -789,7 +815,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py hilltight.txtを使う。録画する場合はmovie-setup.shの後でmovie.py hilltight.txtを実行する。動画は.local/hilltight.txt.mp4。新規録画では再挑戦で消える道中の語り7か所だけを省いた動画も生成する。持ち物の開閉、宝箱、通路とボロス前の会話は残す。既存動画は`python3 dialogue.py lidtrim.txt`で`.local/lidtrim.txt.repeat.mp4`を生成する。既読フラグの別試験は`python3 repeatflags.py seamdoor.txt`で再生する。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+新規録画では再挑戦で消える道中の語り7か所だけを省いた動画も生成する。持ち物の開閉、宝箱、通路とボロス前の会話は残す。既存動画は`python3 dialogue.py lidtrim.txt`で`.local/lidtrim.txt.repeat.mp4`を生成する。既読フラグの別試験は`python3 repeatflags.py seamdoor.txt`で再生する。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

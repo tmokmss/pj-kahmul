@@ -1,0 +1,106 @@
+{
+  "file": "orbitreturn.txt",
+  "fast": false,
+  "ticks": 6009,
+  "seconds": 120.18,
+  "passed": false,
+  "updates": 14882,
+  "from_entry": 14797,
+  "input_sha256": "da36d4946046ee3288bf888a93da85285cc3c2910e64d71c7ac18793cc95da8a",
+  "trace_sha256": "0bc6df957ca2efdefbbfe7b7b683c3556107b176e65b1bc45f71c9744cf31b5d",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2037,
+      783,
+      50
+    ],
+    "hell3": [
+      6401,
+      1602,
+      40
+    ],
+    "heavy_press": [
+      9814,
+      3465,
+      34
+    ],
+    "press_defeated": [
+      9977,
+      3608,
+      24
+    ],
+    "hell42": [
+      10194,
+      3762,
+      24
+    ],
+    "passage": [
+      10758,
+      3811,
+      24
+    ],
+    "ballos": [
+      11321,
+      4002,
+      24
+    ],
+    "form1_defeated": [
+      12917,
+      4306,
+      21
+    ],
+    "form2_defeated": [
+      13506,
+      4895,
+      21
+    ],
+    "eyes": [
+      13756,
+      5145,
+      21
+    ],
+    "eyes_defeated": [
+      13945,
+      5334,
+      4
+    ],
+    "final": [
+      14589,
+      5978,
+      2
+    ],
+    "defeated": [
+      14677,
+      6009,
+      2
+    ],
+    "saved": [
+      14882,
+      6009,
+      2
+    ]
+  },
+  "wall_seconds": 297.8093,
+  "rec": [
+    6009,
+    6009,
+    6009,
+    6009
+  ],
+  "runs": [
+    [
+      6009,
+      297.8093
+    ]
+  ]
+}
