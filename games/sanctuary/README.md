@@ -422,6 +422,25 @@ python3 lefttrack.py
 python3 leftfinish.py
 python3 leftclimb.py
 python3 leftcurly.py
+python3 leftreserve.py
+python3 leftsave.py 4
+python3 leftsave.py 6
+python3 leftsave.py 8
+python3 leftbudget.py
+python3 leftperch.py 4
+python3 leftjoin.py
+python3 leftheal.py
+python3 leftmirror.py
+python3 leftburst.py
+python3 leftlast.py
+python3 leftpivot.py
+python3 leftskip.py
+python3 lefteight.py
+python3 leftcheck.py
+python3 confirm.py lefteight.txt
+python3 slitshot.py
+python3 slitlate.py
+python3 slitdrop.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

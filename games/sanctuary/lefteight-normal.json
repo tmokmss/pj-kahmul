@@ -1,0 +1,106 @@
+{
+  "file": "lefteight.txt",
+  "fast": false,
+  "ticks": 6635,
+  "seconds": 132.7,
+  "passed": false,
+  "updates": 11232,
+  "from_entry": 11147,
+  "input_sha256": "a0135fccc16ef6fb19d4f6c3f4103fbd6f291bfa1a4343e3bee79b181f363169",
+  "trace_sha256": "ff3503de77fee5e331ddc729b174c0c8665f35928af45a26ef01f489d063243b",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1694,
+      967,
+      50
+    ],
+    "hell3": [
+      3369,
+      1899,
+      40
+    ],
+    "heavy_press": [
+      6345,
+      3975,
+      36
+    ],
+    "press_defeated": [
+      6499,
+      4129,
+      26
+    ],
+    "hell42": [
+      6716,
+      4283,
+      26
+    ],
+    "passage": [
+      7280,
+      4332,
+      26
+    ],
+    "ballos": [
+      7849,
+      4529,
+      26
+    ],
+    "form1_defeated": [
+      9265,
+      4869,
+      23
+    ],
+    "form2_defeated": [
+      9863,
+      5467,
+      23
+    ],
+    "eyes": [
+      10113,
+      5717,
+      23
+    ],
+    "eyes_defeated": [
+      10332,
+      5936,
+      6
+    ],
+    "final": [
+      10976,
+      6580,
+      4
+    ],
+    "defeated": [
+      11032,
+      6635,
+      4
+    ],
+    "saved": [
+      11232,
+      6635,
+      4
+    ]
+  },
+  "wall_seconds": 224.7862,
+  "rec": [
+    6635,
+    6635,
+    6635,
+    6635
+  ],
+  "runs": [
+    [
+      6635,
+      224.7862
+    ]
+  ]
+}
