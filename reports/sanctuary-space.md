@@ -31,6 +31,8 @@
 
 [最速経路に合わせた探索](../games/sanctuary/fullpress.py)でも2,467件を比較し、HP31を維持して3,975tickで撃破。従来の3,935tickより40tick遅い。撃破後に5ダメージを受け、ボロス入室は4,369tick、HP26。従来は4,329tick、HP21。[この入力](../games/sanctuary/fullpress.txt)はボロス戦で死亡した。[探索ログ](../games/sanctuary/fullpress.json)の各段は候補数、生存条件を満たした数、採用状態。位置と速度を区切って上位12履歴を残すため、最速性の証明には使えない。被弾を強制せず、回避後のHP・弾数と時間の異なる候補を後続区間でも比較する。
 
+[ボロス第一形態の照準と持ち替え](../games/sanctuary/plungeshot.json)は更新8,932で比較。空中で上を向くとカーリーは下へ撃つ。カーリーの位置は目標との距離の半分ずつ変わるため、発射しない更新の照準も変えた。[2,568件](../games/sanctuary/plungeshot.py)で45件が従来と同時に撃破し、先行は0件。出発位置・左右操作と射撃の周期は固定している。[カーリーの移動と発射](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/ai/curly.rs)
+
 ## 除外条件の再評価
 
 |領域|従来の仮定と失う候補|今後の扱い|
@@ -63,7 +65,7 @@
 
 ## 監査の根拠と限界
 
-- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く551本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが493本、数値との比較が470本、スライスが540本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
+- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く552本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが494本、数値との比較が471本、スライスが541本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
 - 一覧の各項目はファイル内の行番号。domainは範囲・列挙・乱択、conditionは分岐と表明、thresholdは数値比較、sliceは切り出し、selectionは選択・集約、writeは添字への代入、exitは早期終了を含む制御移動、encodingは入力生成など、replayは実行・検証呼び出し、artifactは保存データ名、timeは時間参照を示す。外部の実行時設定、引数経由の間接呼び出し、履歴にない人の選択は検出範囲外。
 - [転送一覧](../games/sanctuary/transitions.json)の各行は出発マップ、イベント、到着マップ、到着イベント、横・縦、出発イベント番号を持つ配置数、現行通しでの部屋間移動の有無。[解析対象](../games/sanctuary/transitions.py)の外の共有イベント、動的配置や呼び出し条件は別に確認が要る。
 - 判定根拠は固定したdoukutsu-rsの[入力](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/input/replay_player_controller.rs)、[既定キー](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/settings.rs)、[移動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs)、[インベントリ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/inventory.rs)、[時計](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/nikumaru.rs)と日本語版1.0.0.6のローカルデータ。通常キーの試験も計測版のコントローラで実行した。OSのキー送信やハードウェアでの同時押しは測っていない。

@@ -645,6 +645,7 @@ python3 supplycross.py
 python3 supplypush.py
 python3 needlepress.py
 python3 fullpress.py
+python3 plungeshot.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
