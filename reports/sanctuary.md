@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**2分02.92秒。6,146tickで正規記録確定。5,999tickまであと147tick（2.94秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/pressfine.txt)を`python3 confirm.py pressfine.txt`で[新規プロセス3回](../games/sanctuary/pressfine.json)再生し、全て6,146tick、撃破時HP1。[通常速度](../games/sanctuary/pressfine-normal.json)の実測296.1874秒。無音録画を含め、入口前から14,802更新、入口から14,717更新で記録確定まで一致した。
+**2分02.32秒。6,116tickで正規記録確定。5,999tickまであと117tick（2.34秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。合成初期状態G、HP50、スーパーミサイル30発、乱数12345。通常進行で同じ初期状態に到達できるかは未実証のため暫定。[通し入力](../games/sanctuary/mesawait.txt)を`python3 confirm.py mesawait.txt`で[新規プロセス3回](../games/sanctuary/mesawait.json)再生し、全て6,116tick、撃破時HP4。[通常速度](../games/sanctuary/mesawait-normal.json)の実測299.8993秒。無音録画を含め、入口前から14,988更新、入口から14,903更新で記録確定まで一致した。
+
+[6,146tickの入力](../games/sanctuary/pressfine.txt)から地下3階で30tick短縮した。斜面で早くジャンプを離し、左噴射中にブースターを着脱して横速度を保つ。3ダメージの無敵時間で敵の列を横断し、投石の合間にミサイルを2発撃つと、横864pxの爆弾の起動が2,765→2,724tick。次の爆弾は2,840→2,809tick。ヘヴィプレス到達は3,554→3,524tickでHP31→34。撃破に6tick余分にかかった[6,122tickの記録](../games/sanctuary/mesadelay.json)から、戦闘直前の射撃を18更新休むとその差も消えた。着脱でメニューが増え、入口前からの総更新数は186増加した。
+
+[入力と乱数の比較](../games/sanctuary/mesacheck.json)では、再噴射前のジャンプ開始、初弾、発射間隔を各±2更新動かすと125通り中8通りが完走し全て6,116tick。未使用の乱数241001〜241064では、新旧とも地下2階で63件、地下3階で1件終了。固定乱数での自動操作向けで、人力での成功率は測定していない。
 
 [6,155tickの入力](../games/sanctuary/detachshots.txt)からボロスの部屋で7tick、ヘヴィプレスで2tick短縮。ボロスの会話前の右噴射中に装備を外すと、第三形態で無敵時間に入れず死亡する。第一形態撃破後に上へ70更新連射すると、回転する目より先に緑の悪魔に接触しHP18→15。14ダメージを回避して[6,148tickで完走](../games/sanctuary/batwalk.json)。[上射撃の比較](../games/sanctuary/batcheck.json)では開始と長さ各±2更新で7/25完走。メニュー操作を含めた全編は従来より207更新長くなった。
 
