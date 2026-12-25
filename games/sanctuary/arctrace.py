@@ -21,7 +21,7 @@ hit = """if npc.npc_type == 322 && npc.x == 368*512 && self.stage_id == 82 {
                     """
 
 
-def main():
+def trace(src, code_log, hit):
     ref = run.run(src)
     with tempfile.TemporaryDirectory(dir=".local") as temp:
         folder = Path(temp).resolve() / "engine"
@@ -32,9 +32,12 @@ def main():
         code = file.read_text()
         for pos, extra in [
             ("self.tick_npc_bullet_collissions(state);", code_log),
-            ("npc.life = (npc.life as i32).saturating_sub(bullet.damage", hit),
+            (
+                "if npc.npc_flags.shootable() {\n                    npc.life = (npc.life as i32).saturating_sub(bullet.damage",
+                hit,
+            ),
         ]:
-            assert code.count(pos) == (2 if extra == hit else 1)
+            assert code.count(pos) == 1
             code = code.replace(pos, extra + pos, 1)
         file.write_text(code)
         subprocess.run(
@@ -69,9 +72,14 @@ def main():
         ]
         for k in ["ARC", "HIT"]
     }
-    print(result["HIT"])
-    Path("arctrace.json").write_text(json.dumps(result) + "\n")
+    return result
 
 
 if __name__ == "__main__":
-    main()
+    result = trace(
+        src,
+        code_log,
+        hit.replace("if npc.npc_type", "if npc.npc_flags.shootable() && npc.npc_type"),
+    )
+    print(result["HIT"])
+    Path("arctrace.json").write_text(json.dumps(result) + "\n")

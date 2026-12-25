@@ -19,16 +19,16 @@ def cell(v):
     return v // 512 * 2 + int(v % 512 != 0)
 
 
-def collide(x, y):
+def collide(x, y, terrain=grid):
     col, row = x // 32, y // 32
     ys = {y}
     for a, b in [(col, row), (col + 1, row), (col, row + 1), (col + 1, row + 1)]:
-        attr = tiles[grid[160 * b + a]] if b < 16 else 0
+        attr = tiles[terrain[160 * b + a]] if b < 16 else 0
         if attr in (0, 64, 66):
             continue
         dx = x - 32 * a
         cy = 32 * b
-        if attr == 65:
+        if attr in (5, 65, 67):
             if 10 < abs(dx) < 26:
                 inside = {abs(v - cy) < 24 for v in ys}
                 assert len(inside) == 1
@@ -40,15 +40,15 @@ def collide(x, y):
                     for v in ys
                 }
             continue
-        assert attr in (80, 81, 82, 83, 86)
+        assert attr in (80, 81, 82, 83, 84, 85, 86)
         if abs(dx) >= 16:
             continue
-        slope = 1 if attr in (82, 83) else -1
-        offset = {80: 12, 81: 4, 82: 4, 83: 12, 86: -4}[attr]
+        slope = 1 if attr in (82, 83, 84, 85) else -1
+        offset = {80: 12, 81: 4, 82: 4, 83: 12, 84: -12, 85: -4, 86: -4}[attr]
         ends = [cell((16 * b + offset) * 512 + slope * int(i / 2)) for i in bounds(dx)]
-        op = min if attr == 86 else max
+        op = min if attr >= 84 else max
         ys = {
-            op(v, k) if (v < cy + 32 if attr == 86 else v > cy - 32) else v
+            op(v, k) if (v < cy + 32 if attr >= 84 else v > cy - 32) else v
             for v in ys
             for k in range(min(ends), max(ends) + 1)
         }
