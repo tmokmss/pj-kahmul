@@ -484,6 +484,18 @@ python3 headclimb.py
 python3 headsave.py
 python3 headhop.py
 python3 headcheck.py
+python3 reserveeye.py
+python3 reserveface.py
+python3 reservelead.py
+python3 reservefall.py
+python3 reserveextra.py
+python3 reservelast.py
+python3 reservecheck.py
+python3 reservebullet.py
+python3 reserveextend.py
+python3 reservewarm.py
+python3 reservefour.py
+python3 confirm.py reservelast.txt
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F
