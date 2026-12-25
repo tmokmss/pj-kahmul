@@ -297,6 +297,31 @@ python3 shaftcheck.py
 python3 shaftlive.py
 python3 shaftpot.py
 python3 potcheck.py
+python3 eyeammo.py
+python3 bonusround.py
+python3 confirm.py bonusround.txt
+python3 firebank.py
+python3 confirm.py firebank.txt
+python3 eyesalvo.py
+python3 confirm.py eyesalvo.txt
+python3 salvocheck.py
+python3 openeye.py
+python3 openjoin.py
+python3 openalign.py
+python3 openfinish.py
+python3 confirm.py openfinish.txt
+python3 lastdash.py
+python3 confirm.py lastdash.txt
+python3 dashcheck.py
+python3 dualfuse.py
+python3 fusecross.py
+python3 fusejoin.py
+python3 confirm.py fusejoin.txt
+python3 fusecheck.py
+python3 gateline.py
+python3 farwall.py
+python3 capturn.py
+python3 capbridge.py
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
@@ -344,7 +369,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py shaftpress.txtを使う。録画する場合はmovie-setup.shの後でmovie.py shaftpress.txtを実行する。動画は.local/shaftpress.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py fusejoin.txtを使う。録画する場合はmovie-setup.shの後でmovie.py fusejoin.txtを実行する。動画は.local/fusejoin.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 

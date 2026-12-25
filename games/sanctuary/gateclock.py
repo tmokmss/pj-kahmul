@@ -6,7 +6,7 @@ import struct
 from run import Path, encode, root, rows, run
 
 
-def solve(trace, directional):
+def solve(trace, directional, through=None, muzzle=24):
     pxm = (root / "Hell3.pxm").read_bytes()
     w, h = struct.unpack("<HH", pxm[4:8])
     attr = (root / "Hell.pxa").read_bytes()
@@ -38,6 +38,32 @@ def solve(trace, directional):
         for x, y in free:
             dx, dy = abs(x * 3 - 16 * gx), abs(y * 3 - 16 * gy - 8)
             if max(dx, dy) <= 423 and (not directional or min(dx, dy) <= 51):
+                if through is not None:
+                    if min(dx, dy) > 27:
+                        continue
+                    if max(dx, dy) > through:
+                        horizontal = dx >= dy
+                        start_px, end_px = (
+                            (x * 3, gx * 16) if horizontal else (y * 3, gy * 16 + 8)
+                        )
+                        # 壁の中心までの距離に換算。壁の半幅8pxから区画内のずれ2pxを引く。
+                        margin = muzzle - 6
+                        lo, hi = (
+                            (start_px + margin, end_px - 24)
+                            if start_px < end_px
+                            else (end_px + 24, start_px - margin)
+                        )
+                        center = gy * 16 + 8 if horizontal else gx * 16
+                        if not any(
+                            all(
+                                ((i, j) if horizontal else (j, i)) not in walls
+                                for i in range(lo // 16 + 1, (hi + 15) // 16)
+                            )
+                            for j in range(
+                                (center - 24 + 15) // 16, (center + 24) // 16 + 1
+                            )
+                        ):
+                            continue
                 costs[x, y] = max(0, (max(dx, dy) - 51) // 10) if directional else 0
         targets[gx, gy] = costs
     history = []

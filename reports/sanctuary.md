@@ -1,4 +1,21 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分18.20秒。6,910tickで完走。5,999tickまであと911tick（18.22秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。通常進行での初期状態の再現は未実証のため暫定。入口前から11,506更新、入口から11,421更新。撃破時HP1。新規プロセス3回の記録は6,910、6,910、6,910。通常速度と無音録画でも正規記録確定まで全更新が一致した。
+
+| 変更 | 新規プロセス3回の記録 | 通常速度の実測 | 直前からの短縮 |
+|---|---:|---:|---:|
+| [目の破壊中に補給された1発を使用](../games/sanctuary/bonusround.txt) | [7,051tick](../games/sanctuary/bonusround.json) | [233.0322秒](../games/sanctuary/bonusround-normal.json) | 12tick |
+| [目を壊す射撃を減らして9発残す](../games/sanctuary/firebank.txt) | [6,974tick](../games/sanctuary/firebank.json) | [231.5092秒](../games/sanctuary/firebank-normal.json) | 77tick |
+| [最終形態の直前から11発を連射](../games/sanctuary/eyesalvo.txt) | [6,956tick](../games/sanctuary/eyesalvo.json) | [231.254秒](../games/sanctuary/eyesalvo-normal.json) | 18tick |
+| [第二形態の射撃を増やしHP1で完走](../games/sanctuary/openfinish.txt) | [6,924tick](../games/sanctuary/openfinish.json) | [230.4537秒](../games/sanctuary/openfinish-normal.json) | 32tick |
+| [無敵が切れる前に右に寄って攻撃](../games/sanctuary/lastdash.txt) | [6,917tick](../games/sanctuary/lastdash.json) | [230.4053秒](../games/sanctuary/lastdash-normal.json) | 7tick |
+| [地下3階で爆弾を壁越しに起動し退避を短縮](../games/sanctuary/fusejoin.txt) | [6,910tick](../games/sanctuary/fusejoin.json) | [230.2577秒](../games/sanctuary/fusejoin-normal.json) | 7tick |
+
+回転する目を1周で破壊できる範囲でミサイルを温存し、最終形態で攻撃が通る直前から連射。第二形態で38tick、最終形態で108tick短縮した。目を壊した時点でHP5でも棘から2ダメージずつ受けた後にHP1が残り、無敵54更新のうち51更新で敵のHPを0にした。地下3階は横864pxの壁が開く前に横672pxの爆弾にミサイルを2発当て、さらに7tick短縮した。
+
+[最終形態の操作3か所を各±2更新ずらした125件](../games/sanctuary/dashcheck.json)は全完走、第二形態と目の持ち替えは20完走。[地下3階の発射時刻2か所と切り返し](../games/sanctuary/fusecheck.json)は125件中3完走。未使用156001〜156128で新旧とも地下2階で125件、地下3階で3件死亡。人力の成功率は測っていない。
+
+[射線と爆弾の待ち時間を含む近似モデル](../games/sanctuary/gateline.json)で地下3階入口からヘヴィプレス出現までを1,483更新と見積もった。実測2,106tickとの差を全部削っても6,287tick。重力や敵を省き、各爆弾の最速起動を別々に計算しているため、厳密な下限ではない。壁の右からの遠射1,400件は全て不発。地下1階の経験値回収を一部省くと209件中77件が地下3階に到達したが全滅。次はミサイルのレベル低下をネメシスで補えるかを調べる。再開時は[実行手順](../games/sanctuary/README.md)に従い、ゲーム別のディレクトリで `python3 verify.py fusejoin.txt` を実行する。
+
 **2分21.26秒。7,063tickで完走。5,999tickまであと1,064tick（21.28秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。通常進行での初期状態の再現は未実証のため暫定。入口前から正規記録確定まで11,656更新、入口から11,571更新、撃破時HP8。新規プロセス3回、通常速度、無音録画で全更新が一致した。
 
 | 変更 | 新規プロセス3回の記録 | 通常速度の実測 |
