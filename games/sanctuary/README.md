@@ -642,6 +642,9 @@ python3 constraints.py
 python3 markerroute.py
 python3 snakesupply.py
 python3 supplycross.py
+python3 supplypush.py
+python3 needlepress.py
+python3 fullpress.py
 python3 confirm.py snackfall.txt
 python3 recordings.py
 python3 profile.py F

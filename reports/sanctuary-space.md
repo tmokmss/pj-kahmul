@@ -21,6 +21,16 @@
 
 [入室を合図に操作を切り替える試験](../games/sanctuary/supplycross.py)では、地下2階の途中からネメシスで落石に応じて移動し、地下3階に入った35更新後にスネークに戻した。[別の32シード](../games/sanctuary/supplycross.json)で更新3,851までに入室できたのは固定の分配入力で1件、適応操作で29件。後者の到達は1,844〜1,989tick。入室48更新後のスネークと259更新後のミサイルが両方レベル2だったのは12件。入力を既定キーで再生し、入室時または失敗時の先頭15列を照合した。射撃と持ち替えも変わるため、落石回避だけの効果は分離していない。固定乱数12345では1,902tickで入室し、両方レベル2。ここでは到達状態だけを検証した。
 
+**横672の爆弾を先に起動するのにレベル3は必須ではない。** [分配後の操作](../games/sanctuary/supplypush.py)では更新4,732で被弾と同時にネメシスからミサイルに持ち替え、4,733で戻す。HPは50から40になり、ミサイルはレベル2から1に落ちる。被弾の次の更新で現在の武器から経験値が減るため、この操作で経験値を失う武器を選べる。[処理順](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/scene/game_scene.rs)・[弾の判定サイズ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/engine_constants/mod.rs)
+
+- 起動済みの横864の爆弾の判定下端は縦196px、床の上辺は200px。レベル1は上下の壁判定が2px、レベル2は4px。更新4,834と4,874に左へ射撃すると横672の爆弾は3,082tickで起動。被弾時の持ち替え2入力だけを外すと3,291tickで起動し、後に死亡した。209tickはこの対照との差で、通し最速からの短縮量にはならない。[対照実験](../games/sanctuary/supplypush.json)
+- [射撃を各±5更新変えた121件](../games/sanctuary/needlewindow.json)中11件で更新4,930までに起動。2発目が成功したのはこの範囲では4,873と4,874のみ。固定したジャンプに依存するため現状はTAS向け。人による再現は未実証。
+- [固定入力](../games/sanctuary/needle.txt)で横368は3,448tick、横336は3,563tickで起動し、ヘヴィプレス戦に3,931tick、HP4で到達。6,400tick経路は3,786tick、HP31。乱数222001〜222032で同じ入力は横864を起動できず、[別の512シード](../games/sanctuary/needleseeds.json)でも更新4,930までに493件は地下2階で終了、19件は地下3階で横672のHPが1,000のままだった。入口からの再現性と、射撃位置に着いた場合の成功率は別である。
+
+**ヘヴィプレスの雷を受けずに戦える。** [分配経路](../games/sanctuary/needlepress.txt)では上射撃を続けて10更新ごとに移動とジャンプを選び、6,734件を比較した。HP4を保ったまま4,311tickで撃破し、4,705tickでボロス戦に到達。[新規プロセス3回](../games/sanctuary/needlepress.json)と無音録画で入室までのログが一致。最速経路の操作を続けると5,050tickで死亡した。
+
+[最速経路に合わせた探索](../games/sanctuary/fullpress.py)でも2,467件を比較し、HP31を維持して3,975tickで撃破。従来の3,935tickより40tick遅い。撃破後に5ダメージを受け、ボロス入室は4,369tick、HP26。従来は4,329tick、HP21。[この入力](../games/sanctuary/fullpress.txt)はボロス戦で死亡した。[探索ログ](../games/sanctuary/fullpress.json)の各段は候補数、生存条件を満たした数、採用状態。位置と速度を区切って上位12履歴を残すため、最速性の証明には使えない。被弾を強制せず、回避後のHP・弾数と時間の異なる候補を後続区間でも比較する。
+
 ## 除外条件の再評価
 
 |領域|従来の仮定と失う候補|今後の扱い|
@@ -53,7 +63,7 @@
 
 ## 監査の根拠と限界
 
-- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く548本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが490本、数値との比較が467本、スライスが537本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
+- [静的な行番号一覧](../games/sanctuary/constraints.json)は[検査プログラム](../games/sanctuary/constraints.py)自身を除く551本のPythonファイルが対象。候補範囲・乱択に関係する呼び出しが493本、数値との比較が470本、スライスが540本にあった。単位は該当ファイル数。検査や表示にも同じ構文がある。自動集計だけから枝刈りの件数や、暗黙の制約を全て発見したことは証明できない。
 - 一覧の各項目はファイル内の行番号。domainは範囲・列挙・乱択、conditionは分岐と表明、thresholdは数値比較、sliceは切り出し、selectionは選択・集約、writeは添字への代入、exitは早期終了を含む制御移動、encodingは入力生成など、replayは実行・検証呼び出し、artifactは保存データ名、timeは時間参照を示す。外部の実行時設定、引数経由の間接呼び出し、履歴にない人の選択は検出範囲外。
 - [転送一覧](../games/sanctuary/transitions.json)の各行は出発マップ、イベント、到着マップ、到着イベント、横・縦、出発イベント番号を持つ配置数、現行通しでの部屋間移動の有無。[解析対象](../games/sanctuary/transitions.py)の外の共有イベント、動的配置や呼び出し条件は別に確認が要る。
 - 判定根拠は固定したdoukutsu-rsの[入力](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/input/replay_player_controller.rs)、[既定キー](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/settings.rs)、[移動](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/player/mod.rs)、[インベントリ](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/inventory.rs)、[時計](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/components/nikumaru.rs)と日本語版1.0.0.6のローカルデータ。通常キーの試験も計測版のコントローラで実行した。OSのキー送信やハードウェアでの同時押しは測っていない。
