@@ -1,0 +1,106 @@
+{
+  "file": "stairfull.txt",
+  "fast": false,
+  "ticks": 7128,
+  "seconds": 142.56,
+  "passed": false,
+  "updates": 11682,
+  "from_entry": 11597,
+  "input_sha256": "a944eeb449561d0f3d638f7761cca20040a87c7d28b82fc5ae89dcd61a027087",
+  "trace_sha256": "e8ad05989e42babcfce438b6d89a66524eeeea31903f1bf210f0487b9dfe38f9",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      1708,
+      981,
+      50
+    ],
+    "hell3": [
+      3399,
+      1929,
+      45
+    ],
+    "heavy_press": [
+      6442,
+      4072,
+      35
+    ],
+    "press_defeated": [
+      6590,
+      4220,
+      25
+    ],
+    "hell42": [
+      6809,
+      4376,
+      25
+    ],
+    "passage": [
+      7419,
+      4476,
+      25
+    ],
+    "ballos": [
+      7989,
+      4674,
+      25
+    ],
+    "form1_defeated": [
+      9400,
+      5048,
+      22
+    ],
+    "form2_defeated": [
+      10116,
+      5764,
+      22
+    ],
+    "eyes": [
+      10366,
+      6014,
+      22
+    ],
+    "eyes_defeated": [
+      10677,
+      6325,
+      22
+    ],
+    "final": [
+      11321,
+      6969,
+      18
+    ],
+    "defeated": [
+      11481,
+      7128,
+      8
+    ],
+    "saved": [
+      11682,
+      7128,
+      8
+    ]
+  },
+  "wall_seconds": 233.7871,
+  "rec": [
+    7128,
+    7128,
+    7128,
+    7128
+  ],
+  "runs": [
+    [
+      7128,
+      233.7871
+    ]
+  ]
+}

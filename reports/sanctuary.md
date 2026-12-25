@@ -1,4 +1,17 @@
 # 洞窟物語・血塗られた聖域の入力探索
+**2分21.26秒。7,063tickで完走。5,999tickまであと1,064tick（21.28秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。通常進行での初期状態の再現は未実証のため暫定。入口前から正規記録確定まで11,656更新、入口から11,571更新、撃破時HP8。新規プロセス3回、通常速度、無音録画で全更新が一致した。
+
+| 変更 | 新規プロセス3回の記録 | 通常速度の実測 |
+|---|---:|---:|
+| [階段の会話前後で右噴射を2回ずつ使用](../games/sanctuary/stairfull.txt) | [7,128tick](../games/sanctuary/stairfull.json) | [233.7871秒](../games/sanctuary/stairfull-normal.json) |
+| [ボロス戦の会話後に横位置と速度を合わせる](../games/sanctuary/entrymatch.txt) | [7,094tick](../games/sanctuary/entrymatch.json) | [233.8896秒](../games/sanctuary/entrymatch-normal.json) |
+| [階段の扉に入る操作を早める](../games/sanctuary/earlydoor.txt) | [7,093tick](../games/sanctuary/earlydoor.json) | [233.8646秒](../games/sanctuary/earlydoor-normal.json) |
+| [地下3階で下噴射して折り返し、被弾後のジャンプと射撃を調整](../games/sanctuary/shaftpress.txt) | [7,063tick](../games/sanctuary/shaftpress.json) | [233.2803秒](../games/sanctuary/shaftpress-normal.json) |
+
+階段とボロス戦の入口で103tick、地下3階で30tick短縮。会話後は右31更新、解放3更新、右4更新で戦闘開始時の位置と速度を再現した。地下3階では縦穴で下噴射して左に折り返し、敵に押された後で足場の端から跳んでミサイルをレベル3にした。ヘヴィプレスの手前で48更新射撃を止め、ネメシスのレベル上昇を避けた。最後の調整1,500件で8完走。[被弾後のジャンプ時刻と射撃中断の開始・長さを各±2更新動かした125件](../games/sanctuary/shaftcheck.json)では18完走。全て同記録。人力での成功率は測っていない。
+
+乱数152001〜152128では固定入力で地下2階死亡123件、地下3階死亡4件、時間切れ1件。[落石と敵を見て操作](../games/sanctuary/shaftlive.json)すると地下3階に111件が到達した。そこで[ライフポットを入室時に使用](../games/sanctuary/shaftpot.json)すると、従来の回復操作直前に相当する地点で横900px以内かつ生存が1件から44件に増えた。[別の乱数153001〜153128](../games/sanctuary/potcheck.json)でも地下3階到達109件中1件から49件に増えた。その後は全滅したため、最速記録では復路の爆発待ちで回復する。
+
 **2分23.92秒。7,196tickで完走。5,999tickまであと1,197tick（23.94秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz。合成初期状態G、HP50、落石あり、スーパーミサイル30発、乱数12345。[通し入力](../games/sanctuary/risefree.txt)を[新規プロセス3回](../games/sanctuary/risefree.json)で再生し全て7,196tick。撃破時HP8。[通常速度](../games/sanctuary/risefree-normal.json)で実測234.0603秒。無音録画を含め全11,695更新が一致。通常進行での初期状態の再現、未改変版と原作Windows版での完走は実証していない。
 
 地下1階の被弾後、底まで降りずに上噴射し、縦穴でジャンプを離して経験値を回収。2,400件中189件完走。[操作時間をずらした125件](../games/sanctuary/risefree-check.json)は24完走、同記録2件。未使用149001〜149128では124件が地下2階、4件が地下3階で死亡。人力での成功率は測っていない。

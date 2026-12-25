@@ -275,6 +275,28 @@ python3 risefree_check.py
 python3 pressdoor.py
 python3 doorheight.py
 python3 gateclock.py
+python3 stairrun.py
+python3 ballentry.py
+python3 stairdoor.py
+python3 stairfull.py
+python3 confirm.py stairfull.txt
+python3 entryjoin.py
+python3 entrymatch.py
+python3 confirm.py entrymatch.txt
+python3 entrycheck.py
+python3 earlydoor.py
+python3 confirm.py earlydoor.txt
+python3 shaftdrop.py
+python3 shaftjoin.py
+python3 shaftreturn.py
+python3 shaftfire.py
+python3 shaftedge.py
+python3 shaftpress.py
+python3 confirm.py shaftpress.txt
+python3 shaftcheck.py
+python3 shaftlive.py
+python3 shaftpot.py
+python3 potcheck.py
 python3 recordings.py
 python3 profile.py F
 python3 verify.py cancel.txt
@@ -322,7 +344,7 @@ python3 movie.py recovered.txt
 python3 movie.py sanctuary.txt
 ```
 
-30発の入力の再生にはsetup.sh、profile.py G、verify.py risefree.txtを使う。録画する場合はmovie-setup.shの後でmovie.py risefree.txtを実行する。動画は.local/risefree.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
+30発の入力の再生にはsetup.sh、profile.py G、verify.py shaftpress.txtを使う。録画する場合はmovie-setup.shの後でmovie.py shaftpress.txtを実行する。動画は.local/shaftpress.txt.mp4。地下3階の回復時刻の比較はpython3 join_glide.pyを再実行すると、同じ候補・初期セーブ・実行ファイルで保存済みの組を除いて続行する。過去分も含めて録画がそろったらpython3 recordings.pyで検証し、.local/録画に一覧と連続再生リストを作る。sanctuary.txtは短縮前の比較用。
 
 lower.pyは地下3階の下段を探索する。rush.pyでボロス第一形態の入力を生成し、reconnect.pyで下段の入力と照合して後半を再探索する。再生成した.local/close-rebuiltをclose.txtと比較する。prefire.pyは爆弾の起動順を変える実験に使う。
 
