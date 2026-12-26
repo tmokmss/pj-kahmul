@@ -460,6 +460,12 @@ python3 curlyshort.py
 python3 curlywindow.py
 python3 curlycross.py
 python3 movie.py curlyseven.txt
+python3 curlyrapid.py
+python3 curlyrapidjoin.py
+python3 curlydevil.py
+python3 curlyeye.py
+python3 curlyeyeburst.py
+python3 curlyeyepair.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
