@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py ledgefast.txt
+python3 confirm.py pressbute.txt
 ```
 
-全編は`.local/ledgefast.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ledgefast.txt.repeat.mp4`。計時値と区間ごとの更新数は`ledgefast.json`、通常速度の実測値は`ledgefast-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/pressbute.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressbute.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressbute.json`、通常速度の実測値は`pressbute-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -648,6 +648,24 @@ python3 eyebend.py
 python3 eyeinterrupt.py
 python3 eyepierce.py
 python3 eyecontact.py
+python3 pressplunge.py
+python3 presselbow.py
+python3 confirm.py presselbow.txt
+python3 presselbowcheck.py
+python3 hallcoast.py
+python3 confirm.py hallcoast.txt
+python3 hallcoastcheck.py
+python3 pressweave.py
+python3 hallrise.py
+python3 confirm.py hallrise.txt
+python3 hallrisecheck.py
+python3 presscrossfire.py
+python3 confirm.py presscrossfire.txt
+python3 presscrosscheck.py
+python3 pressbute.py
+python3 confirm.py pressbute.txt
+python3 pressbutecheck.py
+python3 presscrosshits.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
