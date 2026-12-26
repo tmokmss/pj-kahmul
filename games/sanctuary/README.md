@@ -632,6 +632,10 @@ python3 shelflaunch.py
 python3 shelffuel.py
 python3 shelfhit.py
 python3 shelfarrow.py
+python3 shelfxp.py
+python3 shelfburst.py
+python3 shelffuse.py
+python3 shelfearly.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
