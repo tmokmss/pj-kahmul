@@ -34,16 +34,34 @@ def scan(q):
 def trial(r, selected):
     s, p = r[0], r[4][2]
     _, _, (d, n), b, start = selected
-    w = insert(to_press(r), p[0] - d, n)
+    approach = to_press(r)
+    w = insert(approach, p[0] - d, n)
     k = p[0] + start[0] - 8552
     v = w[: 2 * k] + keyboard(encode("ruf" + str(b) + " uf460"))
     assert keyboard(v) == v
     a = list(rows(run(v, seed=s)))
     press = next((t[:19] for t in a if t[1] == 82 and t[16] == 101), None)
-    assert press and press[0] == k
+    if not press or press[0] != k:
+        w, press = (v, press) if press else (approach, p)
+        k = press[0]
+        v = w[: 2 * k] + keyboard(encode("ruf" + str(b) + " uf460"))
+        a = list(rows(run(v, seed=s)))
+        assert a[k][:19] == press
     end = next((t[:19] for t in a[k:] if t[15] == 0), None)
     onward, keys, trace = to_ballos(s, v, end) if end else (None, v, a)
-    return [s, p, press, a[k + 30][:19], end, a[-1][:19], onward], keys, trace
+    return (
+        [
+            s,
+            p,
+            press,
+            a[k + 30][:19] if len(a) > k + 30 else None,
+            end,
+            a[-1][:19],
+            onward,
+        ],
+        keys,
+        trace,
+    )
 
 
 if __name__ == "__main__":

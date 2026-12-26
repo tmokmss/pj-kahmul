@@ -1,0 +1,114 @@
+{
+  "file": "crowntailfinish.txt",
+  "fast": true,
+  "ticks": 5807,
+  "seconds": 116.14,
+  "passed": true,
+  "updates": 16258,
+  "from_entry": 16173,
+  "input_sha256": "b6b5a8791a1a47ff9be777d9853dc0e0708e6ec59bf3bfbebafa36a7923a08b0",
+  "trace_sha256": "cbbe59741b490f46b6ccb248cc61ee6180d57f604a332ee6faf8a1ecf6bd01b6",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2236,
+      762,
+      50
+    ],
+    "hell3": [
+      6805,
+      1565,
+      40
+    ],
+    "heavy_press": [
+      10981,
+      3307,
+      34
+    ],
+    "press_defeated": [
+      11361,
+      3427,
+      24
+    ],
+    "hell42": [
+      11577,
+      3580,
+      24
+    ],
+    "passage": [
+      12138,
+      3629,
+      24
+    ],
+    "ballos": [
+      12695,
+      3817,
+      24
+    ],
+    "form1_defeated": [
+      14286,
+      4104,
+      21
+    ],
+    "form2_defeated": [
+      14878,
+      4696,
+      21
+    ],
+    "eyes": [
+      15128,
+      4946,
+      21
+    ],
+    "eyes_defeated": [
+      15311,
+      5129,
+      6
+    ],
+    "final": [
+      15957,
+      5773,
+      4
+    ],
+    "defeated": [
+      16058,
+      5807,
+      4
+    ],
+    "saved": [
+      16258,
+      5807,
+      4
+    ]
+  },
+  "wall_seconds": 0.1,
+  "rec": [
+    5807,
+    5807,
+    5807,
+    5807
+  ],
+  "runs": [
+    [
+      5807,
+      0.1
+    ],
+    [
+      5807,
+      0.1035
+    ],
+    [
+      5807,
+      0.1006
+    ]
+  ]
+}

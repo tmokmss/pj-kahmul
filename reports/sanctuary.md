@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,809tick、1分56.18秒。目標の5,737tickまで72tick（1.44秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crownstreamtail.txt)を[新規プロセスで3回](../games/sanctuary/crownstreamtail.json)再生し、全てHP4で完走。[通常速度](../games/sanctuary/crownstreamtail-normal.json)でも実測325.3638秒で記録4枠、区間タイム、ログが一致。無音の全編は16,260更新、325.20秒。再挑戦時に消える語り7か所のみ省いた版は14,505更新、290.10秒。
+**正規保存5,807tick、1分56.14秒。目標の5,737tickまで70tick（1.40秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crowntailfinish.txt)を[新規プロセスで3回](../games/sanctuary/crowntailfinish.json)再生し、全てHP4で完走。[通常速度](../games/sanctuary/crowntailfinish-normal.json)でも実測325.3257秒で記録4枠、区間タイム、ログが一致。無音の全編は16,258更新、325.16秒。再挑戦時に消える語り7か所のみ省いた版は14,503更新、290.06秒。
+
+- 第1形態を4,104tickで撃破。第2形態の出現位置が従来より221単位（約0.43px）左にずれ、後の壁への接触で上昇中に約4pxの差が生じた。[出現前の8更新](../games/sanctuary/crowntailalign.json)で右2、無入力1、右2、無入力1、右1、左1と操作すると、28件とも横64,262単位に一致した。
+- 第2形態を4,696tickで撃破。更新15,133でネメシスに戻し、[15,165から15,176までの武器切り替え](../games/sanctuary/crowntailxp.json)で経験値5をスネークに配分。ネメシスをレベル1に保ち、[15,241でミサイルに切り替える](../games/sanctuary/crowntailsave.json)と、最終形態で7発使えて先行した2tickを維持した。
+- [通常進行相当のセーブ](../games/sanctuary/crownaligncheck.json)は16,474更新で計時中の状態が一致。4か所の変更を元に戻す16通りで同着は全て維持した1件。持ち替え時刻を前後2更新ずらした625件で70完走、22件同着。[未使用乱数339001〜339064](../games/sanctuary/crownalignseed.json)は固定入力で全件地下2階で死亡。落石へ適応すると地下3階64件、ヘヴィプレス24件、ボロス11件。第2形態撃破は0件。乱数339048でヘヴィプレス直前の移動を変えると開戦しなかった。開戦を確認できた移動に戻して攻撃し、残りHP196で死亡。[従来の18件](../games/sanctuary/crownpresscheck.py)は結果が一致した。
 
 - [第1形態](../games/sanctuary/crownstreamshot.json)は更新14,195の射撃を省き、14,198から36更新の間にミサイルへ持ち替えてネメシスへ戻す。5,811tickの経路より12tick早い4,106で撃破、残弾は27から24に減少。[第2形態](../games/sanctuary/crownstreamsecond.json)でミサイルの使用時間を短くし、4,698で撃破。次に持ち替えた時の残弾は9発。最後にミサイルを表示した時点の10発には、持ち替えと同時に消費した1発が含まれる。
 - [更新15,047の水平射撃](../games/sanctuary/crownstreamorbit.json)と[15,293の上撃ち](../games/sanctuary/crownstreamlast.json)で回転する目を全て破壊。最終形態への移行は5,131で5tick先行。[地上で右に走り始める時刻と折り返し](../games/sanctuary/crownstreamwalk.json)を変え、残弾7発で攻撃開始。[最後の持ち物画面の開閉](../games/sanctuary/crownstreamtail-search.json)を4回延ばして撃破。最終攻撃で3tick失い、通しで2tick短縮した。
