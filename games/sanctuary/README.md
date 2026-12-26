@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py archpixel.txt
+python3 confirm.py dropcenter.txt
 ```
 
-全編は`.local/archpixel.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/archpixel.txt.repeat.mp4`。計時値と区間ごとの更新数は`archpixel.json`、通常速度の実測値は`archpixel-normal.json`にある。
+全編は`.local/dropcenter.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/dropcenter.txt.repeat.mp4`。計時値と区間ごとの更新数は`dropcenter.json`、通常速度の実測値は`dropcenter-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -167,6 +167,14 @@ python3 archhistory.py
 python3 archhidden.py
 python3 archreshoot.py
 python3 archshock.py
+python3 dropalign.py
+python3 dropshot.py
+python3 dropverify.py
+python3 dropdive.py
+python3 dropcenter.py
+python3 dropwell.py
+python3 dropcorner.py
+python3 dropbound.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
