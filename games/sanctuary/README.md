@@ -642,6 +642,12 @@ python3 eyeclimb.py
 python3 eyesingle.py
 python3 eyechain.py
 python3 eyeroom.py
+python3 eyehover.py
+python3 eyebrief.py
+python3 eyebend.py
+python3 eyeinterrupt.py
+python3 eyepierce.py
+python3 eyecontact.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
