@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pairfinish.txt
+python3 confirm.py gazeend.txt
 ```
 
-全編は`.local/pairfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pairfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`pairfinish.json`、通常速度の実測値は`pairfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/gazeend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/gazeend.txt.repeat.mp4`。計時値と区間ごとの更新数は`gazeend.json`、通常速度の実測値は`gazeend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -514,6 +514,15 @@ python3 pairearly.py
 python3 pairwait.py
 python3 pairturn.py
 python3 pairchoice.py
+python3 paireye.py
+python3 pairleave.py
+python3 paireyefire.py
+python3 gazecheck.py
+python3 gazeflight.py
+python3 gazespare.py
+python3 gazesecond.py
+python3 gazeclose.py
+python3 gazeorder.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
