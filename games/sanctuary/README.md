@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py curvejoin.txt
+python3 confirm.py delayrise.txt
 ```
 
-全編は`.local/curvejoin.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/curvejoin.txt.repeat.mp4`。計時値と区間ごとの更新数は`curvejoin.json`、通常速度の実測値は`curvejoin-normal.json`にある。
+全編は`.local/delayrise.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/delayrise.txt.repeat.mp4`。計時値と区間ごとの更新数は`delayrise.json`、通常速度の実測値は`delayrise-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -48,6 +48,14 @@ python3 shortexit.py
 python3 ledgecurve.py
 python3 curvejoin.py
 python3 curvecheck.py
+python3 delayedturn.py
+python3 delayrise.py
+python3 delaycheck.py
+python3 armroles.py
+python3 armreturn.py
+python3 bladetiming.py
+python3 bladerocket.py
+python3 armammo.py
 ```
 
 下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
