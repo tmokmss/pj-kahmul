@@ -19,7 +19,7 @@ from shaftadapt import (
 )
 
 
-def trial(job):
+def crossing(job):
     s, near, height = job
     start = None
 
@@ -50,7 +50,11 @@ def trial(job):
 
     keys, r = live(compact(fast[:4472]), choose, 5300, s)
     assert next(rows(run(encode(keys), False, seed=s)))[:15] == r[:15]
-    return [s, start, r[:15]]
+    return [s, start, r[:15]], encode(keys)
+
+
+def trial(job):
+    return crossing(job)[0]
 
 
 def compare(pool, seeds, params):

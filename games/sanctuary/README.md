@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py shaftrejoin.txt
+python3 confirm.py ridgecover.txt
 ```
 
-全編は`.local/shaftrejoin.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/shaftrejoin.txt.repeat.mp4`。計時値と区間ごとの更新数は`shaftrejoin.json`、通常速度の実測値は`shaftrejoin-normal.json`にある。
+全編は`.local/ridgecover.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ridgecover.txt.repeat.mp4`。計時値と区間ごとの更新数は`ridgecover.json`、通常速度の実測値は`ridgecover-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -229,6 +229,18 @@ python3 shaftxp.py
 python3 shaftwait.py
 python3 shaftadapt.py
 python3 shaftrock.py
+python3 ridgefirst.py
+python3 ridgeprime.py
+python3 ridgecaps.py
+python3 ridgeprior.py
+python3 ridgelast.py
+python3 ridgecover.py
+python3 ridgeitems.py
+python3 ridgecovercheck.py
+python3 ridgecrossing.py
+python3 ridgeempty.py
+python3 ridgeemptycheck.py
+python3 ridgebrace.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
