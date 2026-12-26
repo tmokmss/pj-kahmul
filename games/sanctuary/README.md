@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py curlyfinish.txt
+python3 confirm.py volleyfinish.txt
 ```
 
-全編は`.local/curlyfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/curlyfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`curlyfinish.json`、通常速度の実測値は`curlyfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/volleyfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/volleyfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`volleyfinish.json`、通常速度の実測値は`volleyfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -485,6 +485,16 @@ python3 curlyline.py
 python3 curlyreserve.py
 python3 curlystock.py
 python3 curlyfinishwindow.py
+python3 curlyvolley.py
+python3 curlyflight.py
+python3 curlyeighth.py
+python3 volleyfinishcheck.py
+python3 volleywindow.py
+python3 volleygate.py
+python3 volleyspread.py
+python3 volleylate.py
+python3 volleyspare.py
+python3 volleyheart.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

@@ -1,0 +1,106 @@
+{
+  "file": "volleyfinish.txt",
+  "fast": false,
+  "ticks": 5787,
+  "seconds": 115.74,
+  "passed": true,
+  "updates": 18073,
+  "from_entry": 17988,
+  "input_sha256": "1c88f5d143004764a9b93143e868985dabd47833aa710b73af4bc01ccc836769",
+  "trace_sha256": "ae2b1b44a37db7fdf65569adfe17b9bd50b5fee668bd33a8b1d9caa53a75e319",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      3740,
+      754,
+      50
+    ],
+    "hell3": [
+      8309,
+      1557,
+      40
+    ],
+    "heavy_press": [
+      12694,
+      3290,
+      22
+    ],
+    "press_defeated": [
+      13108,
+      3411,
+      22
+    ],
+    "hell42": [
+      13324,
+      3564,
+      22
+    ],
+    "passage": [
+      13885,
+      3613,
+      22
+    ],
+    "ballos": [
+      14442,
+      3801,
+      22
+    ],
+    "form1_defeated": [
+      16033,
+      4088,
+      19
+    ],
+    "form2_defeated": [
+      16693,
+      4676,
+      19
+    ],
+    "eyes": [
+      16943,
+      4926,
+      19
+    ],
+    "eyes_defeated": [
+      17128,
+      5111,
+      4
+    ],
+    "final": [
+      17774,
+      5755,
+      2
+    ],
+    "defeated": [
+      17871,
+      5787,
+      2
+    ],
+    "saved": [
+      18073,
+      5787,
+      2
+    ]
+  },
+  "wall_seconds": 361.6072,
+  "rec": [
+    5787,
+    5787,
+    5787,
+    5787
+  ],
+  "runs": [
+    [
+      5787,
+      361.6072
+    ]
+  ]
+}
