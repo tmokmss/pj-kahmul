@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py flarerest.txt
+python3 confirm.py salvosave.txt
 ```
 
-全編は`.local/flarerest.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/flarerest.txt.repeat.mp4`。計時値と区間ごとの更新数は`flarerest.json`、通常速度の実測値は`flarerest-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/salvosave.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/salvosave.txt.repeat.mp4`。計時値と区間ごとの更新数は`salvosave.json`、通常速度の実測値は`salvosave-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -295,6 +295,23 @@ python3 verify.py flareup.txt
 python3 movie.py flareup.txt
 python3 flarehold.py
 python3 flareeye.py
+python3 salvoarc.py
+python3 salvoledge.py
+python3 salvoslope.py
+python3 salvojump.py
+python3 salvowall.py
+python3 salvoback.py
+python3 salvoturn.py
+python3 salvoprime.py
+python3 salvohop.py
+python3 salvogem.py
+python3 salvopair.py
+python3 salvostop.py
+python3 salvosave.py
+python3 salvocontrol.py
+python3 salvodrop.py
+python3 salvoapply.py
+python3 salvolife.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
