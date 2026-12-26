@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py wallpass.txt
+python3 confirm.py wallend.txt
 ```
 
-全編は`.local/wallpass.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/wallpass.txt.repeat.mp4`。計時値と区間ごとの更新数は`wallpass.json`、通常速度の実測値は`wallpass-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/wallend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/wallend.txt.repeat.mp4`。計時値と区間ごとの更新数は`wallend.json`、通常速度の実測値は`wallend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -543,6 +543,17 @@ python3 dropjoin.py
 python3 wallcheck.py
 python3 wallpress.py
 python3 wallfuel.py
+python3 wallswap.py
+python3 wallwalk.py
+python3 wallfall.py
+python3 wallbend.py
+python3 wallendcheck.py
+python3 walljump.py
+python3 walllate.py
+python3 wallshot.py
+python3 wallreact.py
+python3 wallafter.py
+python3 wallreserve.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
