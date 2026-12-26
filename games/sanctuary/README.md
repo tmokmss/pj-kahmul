@@ -624,6 +624,12 @@ python3 ledgeverify.py
 python3 ledgearcshot.py
 python3 ledgeadapt.py
 python3 ledgecompare.py
+python3 shelfreach.py
+python3 shelfshot.py
+python3 shelfglide.py
+python3 shelfpulse.py
+python3 shelflaunch.py
+python3 shelffuel.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
