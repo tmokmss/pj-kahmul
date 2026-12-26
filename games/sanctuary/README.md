@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py delayrise.txt
+python3 confirm.py rocksplice.txt
 ```
 
-全編は`.local/delayrise.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/delayrise.txt.repeat.mp4`。計時値と区間ごとの更新数は`delayrise.json`、通常速度の実測値は`delayrise-normal.json`にある。
+全編は`.local/rocksplice.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/rocksplice.txt.repeat.mp4`。計時値と区間ごとの更新数は`rocksplice.json`、通常速度の実測値は`rocksplice-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -51,6 +51,20 @@ python3 curvecheck.py
 python3 delayedturn.py
 python3 delayrise.py
 python3 delaycheck.py
+python3 mesaline.py
+python3 pairedcoast.py
+python3 mesatwin.py
+python3 mesatwincheck.py
+python3 flatrock.py
+python3 rocksplice.py
+python3 rocksplicecheck.py
+python3 weaponroutes.py
+python3 floorarms.py
+python3 bubblepath.py
+python3 gunshaft.py
+python3 gunrecoil.py
+python3 gunburst.py
+python3 gunseeds.py
 python3 armroles.py
 python3 armreturn.py
 python3 bladetiming.py
@@ -904,7 +918,7 @@ capsule.pyはfinish.txtからライフカプセルを取る経路を探し、.lo
 
 tracking.pyはdual.txtを基準に全区間で状態を観測し、引数のゲーム乱数で走った入力を.local/trackに乱数を付けたファイルへ保存する。evaluate.pyは3更新の入力欠落と異なる初期乱数での成否をresponse.jsonに記録する。最終戦の入力欠落から生成された.local/recovered9547がrecovered.txtに対応する。robustness.pyは操作可能な更新から別の欠落位置を抽選する。生成された.local/recovered9546がfinish.txtに対応する。window.pyはボロスの最初の天井中央通過までを武器3種で探索する。gates.pyはスネークで2個目の爆弾を起動する入力を探す。reproduce()は退避と再合流を含めてdual.txtを復元し、爆弾の作動期間を比較する。
 
-条件Fはスネークとネメシス。条件Gは同じ構成でスーパーミサイル30発を持ち込む。先頭武器を変えて地下2階を比較するときはprofile.pyにC（スパー）またはE（ネメシス）を渡してroutes.pyを実行し、通し検証前にFに戻す。条件AとBは落石がないため採点対象外。
+条件Fはスネークとネメシス。条件Gは同じ構成でスーパーミサイル30発を持ち込む。先頭武器を変えて地下2階を比較するときはprofile.pyにC（シュプール）またはE（ネメシス）を渡してroutes.pyを実行し、通し検証前にFに戻す。条件AとBは落石がないため採点対象外。
 
 controls.pyで落石フラグの有無を比較し、evidence.pyで適応操作から通し入力を再生成して全キーを照合する。adaptive.pyは乱数を指定して地下2階だけ走行し、benchmark.pyは未使用の64シードで固定入力と適応操作を比較する。routes.pyの引数は試行数、秒上限、探索シード。combat.pyは先頭にボロスの形態番号を指定し、通し入力の対応する区間までを再生してから探索する。移動探索の出力は.local/cross、戦闘探索の出力は.local/fightに形態番号を付けたファイル。録画にはuv、CMake、ffmpegが必要。音声デバイスは開かず、仮想画面だけを.local/sanctuary.txt.mp4に保存する。
 

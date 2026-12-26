@@ -1,0 +1,106 @@
+{
+  "file": "pairedcoast.txt",
+  "fast": false,
+  "ticks": 5906,
+  "seconds": 118.12,
+  "passed": true,
+  "updates": 15905,
+  "from_entry": 15820,
+  "input_sha256": "8850eb9e6fa5d3eb42cae6e9ab839beed6e34b0b5fbea2cb931cbf654fa9cd37",
+  "trace_sha256": "c7dcddc1473f335337c9901077d8c5ee99e3b6b9d35f66dd80c1caeb3bfc7c99",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2247,
+      773,
+      50
+    ],
+    "hell3": [
+      6818,
+      1583,
+      40
+    ],
+    "heavy_press": [
+      10593,
+      3376,
+      34
+    ],
+    "press_defeated": [
+      11007,
+      3508,
+      24
+    ],
+    "hell42": [
+      11224,
+      3662,
+      24
+    ],
+    "passage": [
+      11785,
+      3711,
+      24
+    ],
+    "ballos": [
+      12346,
+      3900,
+      24
+    ],
+    "form1_defeated": [
+      13942,
+      4204,
+      21
+    ],
+    "form2_defeated": [
+      14531,
+      4793,
+      21
+    ],
+    "eyes": [
+      14781,
+      5043,
+      21
+    ],
+    "eyes_defeated": [
+      14970,
+      5232,
+      4
+    ],
+    "final": [
+      15616,
+      5876,
+      2
+    ],
+    "defeated": [
+      15701,
+      5906,
+      2
+    ],
+    "saved": [
+      15905,
+      5906,
+      2
+    ]
+  },
+  "wall_seconds": 318.2602,
+  "rec": [
+    5906,
+    5906,
+    5906,
+    5906
+  ],
+  "runs": [
+    [
+      5906,
+      318.2602
+    ]
+  ]
+}
