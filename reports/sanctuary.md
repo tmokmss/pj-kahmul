@@ -1,9 +1,13 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,816tick、1分56.32秒。目標の5,737tickまで79tick（1.58秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/salvosave.txt)を[新規プロセスで3回](../games/sanctuary/salvosave.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/salvosave-normal.json)でも実測325.4706秒で記録4枠、区間タイム、ログが一致。無音の全編は16,265更新、325.30秒。再挑戦時に消える語り7か所のみ省いた版は14,510更新、290.20秒。
+**正規保存5,814tick、1分56.28秒。目標の5,737tickまで77tick（1.54秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/arcfinish.txt)を[新規プロセスで3回](../games/sanctuary/arcfinish.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/arcfinish-normal.json)でも実測325.4243秒で記録4枠、区間タイム、ログが一致。無音の全編は16,263更新、325.26秒。再挑戦時に消える語り7か所のみ省いた版は14,508更新、290.16秒。
+
+- ヘヴィプレス戦の[上撃ちと下撃ちを入れ替える2,556件](../games/sanctuary/arcinvert.json)で更新11,326と11,341の2射だけを下に向けると、更新11,360の残りHPが16から0になった。片方だけでは12と16が残る。撃破は3,429から3,427tickへ短縮。更新11,359は武器の前後切り替えを同時に押し、ネメシスを維持。両方押さない場合も全行一致した。旧記録よりミサイルが1発多く残る。
+- [通常進行相当のセーブ](../games/sanctuary/arccontrol.json)では16,479更新で計時中の状態が一致。近傍212件の完走は上記の2件で、どちらも下撃ち2回の時刻は同じ。未使用乱数335001〜335064の固定入力は全て地下2階で死亡。適応操作でヘヴィプレスまで届いた9件のうち、上連射は3件で撃破し、新旧の固定戦闘入力は両方0件。
 
 - 地下3階で[爆弾の壁6か所](../games/sanctuary/breachmap.json)を個別に閉じた半ピクセル刻みの地形モデルでは、各軸最大7pxの移動でも壁の左側へ抜けられず、開放時は3pxで通過。各壁の右28px以内の局所探索で、実機での不可能性は証明していない。[入口の上方への噴射711件](../games/sanctuary/breachroof.json)も最高地点は縦7.72px。
 - [横672pxの爆弾を3tick早く起動](../games/sanctuary/breachwait.json)できた。帰りに横864pxの爆風でHPが47から35に減り、メニューを開くと無敵時間が消える。3更新待てば避けられるが短縮が消える。[横864pxを2tick早く起動](../games/sanctuary/breachlaunch.json)するとミサイルの経験値が58で止まり、[スネークへの持ち替え](../games/sanctuary/breachsnake.json)でも最大59。レベル3に必要な60に届かず、通し記録は変わらなかった。
+- [弾道を追跡した60本](../games/sanctuary/arcflight.json)は、観測用に追加した行を除くと通常計測版と全行一致。横672pxの爆弾が開く前の15通りでは、初弾は最遠でも横583.37pxまで。現在の通しでは横346px・縦168px付近のミサイルの爆風が横368pxと336pxの両方に当たり、6更新で各12ダメージ。[ネメシスを撃つ時間を延ばした2,482通り](../games/sanctuary/arcclear.json)で2,990tickまでに両方を起動した4件のうち、2件は5,816tickで完走。
 - 地下3階の横1,584pxの爆弾に向けて、スネークを落下中から下に撃つ。[発射開始と下噴射だけを変えた1,768件](../games/sanctuary/salvoledge.json)は最速2,105tick。斜面で右に10更新移動すると床が下がる。下噴射を1更新早めても最後の弾が空中で出て、[1,792件中3件で2,104tickに起動](../games/sanctuary/salvoslope.json)。帰り道はジャンプを追加してブロックを壊し、[爆発で被弾した直後](../games/sanctuary/salvohop.json)の座標・速度・HPが以前と同じになった。
 - [経験値回収前の射撃](../games/sanctuary/salvogem-search.json)を調整してミサイルをレベル3に戻し、[横672pxへの発射間隔と連射の終了時刻](../games/sanctuary/salvostop-search.json)を変更。[5,821tickで完走](../games/sanctuary/salvostop.json)したが最終形態で残弾が8発から7発になり、撃破に5tick余分にかかった。
 - [重複を除く713件](../games/sanctuary/salvosave-search.json)で203件完走、6件が5,816tick。採用入力はボロス第1形態の更新14,242で上を離し、左と武器切り替えを維持。第1形態の消費弾数は同じだが、第3形態で[ミサイル1発が横59px・縦146.75pxに出現](../games/sanctuary/salvodrop.json)し、上昇中に取得した。出現を記録した観測版は追加出力を除く全ログが計測版と一致。[別試行で武器を切り替えて確認](../games/sanctuary/salvocontrol.json)すると残弾が8→9となり、最終形態に8発残せた。敵ごとの乱数でアイテムを選ぶ処理は固定版の`src/game/npc/utils.rs`、補充は`src/game/player/player_hit.rs`にある。

@@ -327,6 +327,14 @@ python3 breachwait.py
 python3 breachsnake.py
 python3 breachfall.py
 python3 breachmix.py
+python3 arcflight.py
+python3 arcclear.py
+python3 arcinvert.py
+python3 arcfinish.py
+python3 confirm.py arcfinish.txt
+python3 arccontrol.py
+python3 arcsecond.py
+python3 arceye.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
