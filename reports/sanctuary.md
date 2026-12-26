@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,812tick、1分56.24秒。目標の5,737tickまで75tick（1.50秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/orbitfinishjet.txt)を[新規プロセスで3回](../games/sanctuary/orbitfinishjet.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/orbitfinishjet-normal.json)でも実測325.2899秒で記録4枠、区間タイム、ログが一致。無音の全編は16,257更新、325.14秒。再挑戦時に消える語り7か所のみ省いた版は14,502更新、290.04秒。
+**正規保存5,811tick、1分56.22秒。目標の5,737tickまで74tick（1.48秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crownstreamburst.txt)を[新規プロセスで3回](../games/sanctuary/crownstreamburst.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/crownstreamburst-normal.json)でも実測325.295秒で記録4枠、区間タイム、ログが一致。無音の全編は16,256更新、325.12秒。再挑戦時に消える語り7か所のみ省いた版は14,501更新、290.02秒。
+
+- [第1形態のミサイル連射](../games/sanctuary/crownstreamshot.json)で撃破を4,119から4,101tickに短縮できたが、残弾は27から22に減った。通しでは更新14,195の射撃を省き、14,198からミサイルを構え、[14,229でネメシスに戻す](../games/sanctuary/crownstreamstop.json)。4,118tickで倒し、残弾27。撃破を遅らせて下向き突進中に倒すと着地は22更新早まるが、Ballo1.tscのイベント900が撃破から350更新待つため、第2形態の開始は10更新遅れた。
+- [第2形態撃破後の水平射撃](../games/sanctuary/crownstreambat.json)を更新14,954に追加すると、回転する目を全て壊して5,136tickで最終形態に移行。更新15,947でミサイルに替え、16,035で最後の1発と同時にネメシスへ戻し、[16,044から持ち物画面の開閉を2回追加](../games/sanctuary/crownstreamburst-search.json)して撃破した。
+- [通常進行相当のセーブ](../games/sanctuary/crownstreamcheck.json)で16,472更新、計時中の状態はGと一致。4か所の操作をずらした225通りで完走13件、同着2件。[未使用乱数337001〜337064](../games/sanctuary/crownstreamseed.json)の固定入力では全件地下2階で死亡。落石に適応すると64件が地下3階、14件がヘヴィプレス、10件がボロス第1形態に到達。第1形態の開始に合わせて新旧の入力を比較し、第2形態の行動201以降まで進んだのは新3件、旧7件。第2形態撃破は両方0件。
 
 - [ボロス第2形態](../games/sanctuary/arcsecond.json)でミサイルに持ち替えてからネメシスに戻すまでの時間を59更新から62更新に延ばし、左右交互の射撃を4更新早めた。撃破は4,705から4,703tickに短縮。残弾は11発から10発に減った。
 - [第3形態の射撃](../games/sanctuary/orbitreload.json)で更新14,975に上撃ちを追加し、15,029の下撃ちを上撃ちに変更。15,132で10発、2発撃って15,143で8発、15,251で9発になった。ミサイルへの持ち替えを2更新早めて[再発射の間隔](../games/sanctuary/orbitcool.json)を調整し、15,251で射撃を押してもミサイルを消費しない。[最後の上噴射を1更新延ばし、右噴射を1更新遅らせる](../games/sanctuary/orbitlastjet.json)と、目を全て破壊して5,137tickで最終形態への移行が始まった。

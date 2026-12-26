@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py orbitfinishjet.txt
+python3 confirm.py crownstreamburst.txt
 ```
 
-全編は`.local/orbitfinishjet.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/orbitfinishjet.txt.repeat.mp4`。計時値と区間ごとの更新数は`orbitfinishjet.json`、通常速度の実測値は`orbitfinishjet-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/crownstreamburst.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/crownstreamburst.txt.repeat.mp4`。計時値と区間ごとの更新数は`crownstreamburst.json`、通常速度の実測値は`crownstreamburst-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -367,6 +367,24 @@ python3 orbitclimbmissile.py
 python3 orbitclimbcross.py
 python3 orbitclimbjet.py
 python3 orbitclimbjoin.py
+python3 orbitopening.py
+python3 orbitcoast.py
+python3 crowndive.py
+python3 crownstream.py
+python3 crownstreamshot.py
+python3 crownstreamstop.py
+python3 crownstreambat.py
+python3 crownstreamend.py
+python3 crownstreamshift.py
+python3 crownstreamburst.py
+python3 crownstreamcheck.py
+python3 crownstreamseed.py
+python3 crownstreampulse.py
+python3 crownstreamsecond.py
+python3 crownstreamorbit.py
+python3 crownstreamlast.py
+python3 crownstreamwalk.py
+python3 crownstreamtail.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
