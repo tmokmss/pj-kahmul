@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py stairgate.txt
+python3 confirm.py butelink.txt
 ```
 
-全編は`.local/stairgate.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/stairgate.txt.repeat.mp4`。計時値と区間ごとの更新数は`stairgate.json`、通常速度の実測値は`stairgate-normal.json`にある。
+全編は`.local/butelink.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/butelink.txt.repeat.mp4`。計時値と区間ごとの更新数は`butelink.json`、通常速度の実測値は`butelink-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -112,6 +112,19 @@ python3 mesatiming.py
 python3 mesaimpact.py
 python3 buteimpact.py
 python3 buteswitch.py
+python3 buteheight.py
+python3 buteangle.py
+python3 buterng.py
+python3 butepress.py
+python3 butelink.py
+python3 buteaim.py
+python3 buteadapt.py
+python3 buteretreat.py
+python3 butedodge.py
+python3 buteup.py
+python3 buteback.py
+python3 buteholdout.py
+python3 butehop.py
 python3 weaponroutes.py
 python3 floorarms.py
 python3 bubblepath.py

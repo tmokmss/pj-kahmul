@@ -1,0 +1,106 @@
+{
+  "file": "butelink.txt",
+  "fast": false,
+  "ticks": 5881,
+  "seconds": 117.62,
+  "passed": true,
+  "updates": 15880,
+  "from_entry": 15795,
+  "input_sha256": "adc57990ce4bffdfcda86c98ebf9e178b3fa7dc0813c64e2fa4f0ce516fc4470",
+  "trace_sha256": "40a9fde7b86853804898d4039f9fbff8a0ffdb67556a9f872f68a883aabfbb8b",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2244,
+      770,
+      50
+    ],
+    "hell3": [
+      6597,
+      1575,
+      40
+    ],
+    "heavy_press": [
+      10576,
+      3356,
+      34
+    ],
+    "press_defeated": [
+      10991,
+      3489,
+      24
+    ],
+    "hell42": [
+      11208,
+      3643,
+      24
+    ],
+    "passage": [
+      11769,
+      3692,
+      24
+    ],
+    "ballos": [
+      12326,
+      3880,
+      24
+    ],
+    "form1_defeated": [
+      13922,
+      4184,
+      21
+    ],
+    "form2_defeated": [
+      14511,
+      4773,
+      21
+    ],
+    "eyes": [
+      14761,
+      5023,
+      21
+    ],
+    "eyes_defeated": [
+      14945,
+      5207,
+      4
+    ],
+    "final": [
+      15591,
+      5851,
+      2
+    ],
+    "defeated": [
+      15676,
+      5881,
+      2
+    ],
+    "saved": [
+      15880,
+      5881,
+      2
+    ]
+  },
+  "wall_seconds": 317.7499,
+  "rec": [
+    5881,
+    5881,
+    5881,
+    5881
+  ],
+  "runs": [
+    [
+      5881,
+      317.7499
+    ]
+  ]
+}
