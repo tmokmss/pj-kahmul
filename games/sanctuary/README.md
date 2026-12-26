@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py hammerreturn.txt
+python3 confirm.py ledgeexit.txt
 ```
 
-全編は`.local/hammerreturn.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/hammerreturn.txt.repeat.mp4`。計時値と区間ごとの更新数は`hammerreturn.json`、通常速度の実測値は`hammerreturn-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
+全編は`.local/ledgeexit.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ledgeexit.txt.repeat.mp4`。計時値と区間ごとの更新数は`ledgeexit.json`、通常速度の実測値は`ledgeexit-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
 
 ```sh
 python3 orbitturn.py
@@ -43,6 +43,18 @@ python3 hammerfloat.py
 python3 hammerhang.py
 python3 hammerreturn.py
 python3 hammerreturncheck.py
+python3 gapcarry.py
+python3 gapfire.py
+python3 gaplink.py
+python3 gapalign.py
+python3 gaprise.py
+python3 gapjump.py
+python3 gapfall.py
+python3 gapfallcheck.py
+python3 ledgehop.py
+python3 ledgefly.py
+python3 ledgeexit.py
+python3 ledgeexitcheck.py
 python3 rockhandoff.py 256001 32 0 2 8 24
 python3 rockhandoff.py 257001 64 0 2
 python3 rockpaircheck.py
