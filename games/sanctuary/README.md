@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py ninefinish.txt
+python3 confirm.py stepfinish.txt
 ```
 
-全編は`.local/ninefinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ninefinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`ninefinish.json`、通常速度の実測値は`ninefinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/stepfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/stepfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`stepfinish.json`、通常速度の実測値は`stepfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -499,6 +499,9 @@ python3 volleyhall.py
 python3 volleynine.py
 python3 ninefinishcheck.py
 python3 ninestep.py
+python3 ninelink.py
+python3 stepfinishcheck.py
+python3 stepwalk.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
