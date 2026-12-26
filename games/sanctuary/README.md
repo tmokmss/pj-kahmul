@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py salvosave.txt
+python3 confirm.py orbitfinishjet.txt
 ```
 
-全編は`.local/salvosave.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/salvosave.txt.repeat.mp4`。計時値と区間ごとの更新数は`salvosave.json`、通常速度の実測値は`salvosave-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/orbitfinishjet.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/orbitfinishjet.txt.repeat.mp4`。計時値と区間ごとの更新数は`orbitfinishjet.json`、通常速度の実測値は`orbitfinishjet-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -339,6 +339,19 @@ python3 orbitbatshot.py
 python3 orbitbatlift.py
 python3 orbitbatend.py
 python3 orbitbatface.py
+python3 orbitreload.py
+python3 orbitjet.py
+python3 orbitpayload.py
+python3 orbitextra.py
+python3 orbitcool.py
+python3 orbitlastjet.py
+python3 orbitfinishjet.py
+python3 orbitjetcheck.py
+python3 orbitjetseed.py
+python3 orbitanchor.py
+python3 orbitwalltime.py
+python3 orbitthorn.py
+python3 orbitthornfire.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
