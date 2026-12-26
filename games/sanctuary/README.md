@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py coverend.txt
+python3 confirm.py exitfast.txt
 ```
 
-全編は`.local/coverend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/coverend.txt.repeat.mp4`。計時値と区間ごとの更新数は`coverend.json`、通常速度の実測値は`coverend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/exitfast.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/exitfast.txt.repeat.mp4`。計時値と区間ごとの更新数は`exitfast.json`、通常速度の実測値は`exitfast-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -579,6 +579,21 @@ python3 coverexit.py
 python3 coverflight.py
 python3 coverrock.py
 python3 coverdive.py
+python3 exitmesa.py
+python3 exitgate.py
+python3 exitshot.py
+python3 exitjoin.py
+python3 exitwait.py
+python3 exitwall.py
+python3 exitcheck.py
+python3 exitfuse.py
+python3 exitpair.py
+python3 exitfastcheck.py
+python3 exithit.py
+python3 exitair.py
+python3 exitarrow.py
+python3 exitline.py
+python3 exitdouble.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

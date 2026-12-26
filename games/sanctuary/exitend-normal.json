@@ -1,0 +1,106 @@
+{
+  "file": "exitend.txt",
+  "fast": false,
+  "ticks": 5770,
+  "seconds": 115.4,
+  "passed": true,
+  "updates": 18025,
+  "from_entry": 17940,
+  "input_sha256": "3b14f736ec35c8cdd97adbd208e4efdb0e03d35f5fd8e56fbbb5c4cabe8a130e",
+  "trace_sha256": "fe1f8225333932aef7f36e86c675e6d0e9a51d80e08c03b3a3959d6f130e51d1",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      3738,
+      752,
+      50
+    ],
+    "hell3": [
+      8307,
+      1555,
+      40
+    ],
+    "heavy_press": [
+      12686,
+      3282,
+      22
+    ],
+    "press_defeated": [
+      13063,
+      3401,
+      22
+    ],
+    "hell42": [
+      13279,
+      3554,
+      22
+    ],
+    "passage": [
+      13840,
+      3603,
+      22
+    ],
+    "ballos": [
+      14399,
+      3789,
+      22
+    ],
+    "form1_defeated": [
+      15989,
+      4075,
+      19
+    ],
+    "form2_defeated": [
+      16640,
+      4660,
+      19
+    ],
+    "eyes": [
+      16890,
+      4910,
+      19
+    ],
+    "eyes_defeated": [
+      17081,
+      5095,
+      4
+    ],
+    "final": [
+      17729,
+      5739,
+      2
+    ],
+    "defeated": [
+      17823,
+      5770,
+      2
+    ],
+    "saved": [
+      18025,
+      5770,
+      2
+    ]
+  },
+  "wall_seconds": 360.6327,
+  "rec": [
+    5770,
+    5770,
+    5770,
+    5770
+  ],
+  "runs": [
+    [
+      5770,
+      360.6327
+    ]
+  ]
+}

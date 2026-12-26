@@ -10,15 +10,8 @@ from landcheck import fast, new
 from landmatch import candidates, match
 from wallreserve import base
 
-if __name__ == "__main__":
-    os.environ["HAZARDS"] = "1"
-    cases = {
-        name: v[: 2 * 13068]
-        for name, v in zip(
-            ["landend", "wallend", "early", "pickup", "shift", "shift2"],
-            [fast, new, base, match((0, 11267, 46)), *candidates],
-        )
-    }
+
+def observe(cases):
     refs = {i: run.run(v) for i, v in cases.items()}
     with TemporaryDirectory(dir=".local") as tmp:
         folder = Path(tmp).resolve() / "engine"
@@ -85,4 +78,18 @@ if __name__ == "__main__":
                 out[i] = hits
         finally:
             run.exe = old
-        Path("landbolt.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")
+        return out
+
+
+if __name__ == "__main__":
+    os.environ["HAZARDS"] = "1"
+    cases = {
+        name: v[: 2 * 13068]
+        for name, v in zip(
+            ["landend", "wallend", "early", "pickup", "shift", "shift2"],
+            [fast, new, base, match((0, 11267, 46)), *candidates],
+        )
+    }
+    Path("landbolt.json").write_text(
+        json.dumps(observe(cases), separators=(",", ":")) + "\n"
+    )
