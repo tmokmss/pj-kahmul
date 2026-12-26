@@ -1,5 +1,13 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
+**1分59.60秒で完走。5,987tickから7tick短縮し、目標の5,737tickまで残り243tick（4.86秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。入口前の小屋、HP50、スーパーミサイル30発、乱数12345の合成初期状態Gでの暫定記録。[通し入力](../games/sanctuary/hammerdrum.txt)でボロス撃破時HP2。[新規プロセス3回](../games/sanctuary/hammerdrum.json)と[通常速度](../games/sanctuary/hammerdrum-normal.json)で正規保存し、記録の4枠は全て5,980tick。高速・通常速度・録画のログが一致した。
+
+地下3階で下噴射中にミサイルを3回撃ち、ネメシスで追撃して爆弾2個を早く起動した。宝箱の後で射撃を6更新休み、被弾の反動で縦穴を降りて[6tick短縮](../games/sanctuary/twinhammer.json)。ヘヴィプレス戦で持ち物画面を挟みながら23更新連続で上に撃ち、さらに1tick短縮した。[入力時刻を変えた125通り](../games/sanctuary/hammerdrumcheck.json)のうち同着は15件。未使用の乱数254001〜254064では全て地下2階で死亡した。
+
+入口前から15,330更新、聖域に入ってから15,245更新。持ち物操作などで旧記録より255更新長い。通常速度の実測306.7338秒。無音動画は全編306.60秒、再挑戦時に消える語り7か所だけを省いた版271.50秒。[再現手順](../games/sanctuary/README.md)・[試行記録](../games/sanctuary/experiments.md)
+
+## 前回の5,987tick
+
 **1分59.74秒で完走。正規記録は5,987tick、合格上限より12tick短い。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。入口前の小屋、HP50、スーパーミサイル30発、乱数12345の合成初期状態Gを使用した暫定記録。[通し入力](../games/sanctuary/trimsix.txt)の[新規プロセス3回](../games/sanctuary/trimsix.json)は全て5,987tickで正規保存。撃破時HP2。
 
 [通常速度の再生](../games/sanctuary/trimsix-normal.json)も5,987tick。実測301.6413秒。入口前から15,075更新、聖域に入ってから14,990更新。高速・通常速度・無音録画の全ログが一致し、記録ファイルの4枠も一致した。動画は計時外の演出や持ち物操作を含み、全編301.50秒、再挑戦時に消える語り7か所だけを省くと266.40秒。[再現手順](../games/sanctuary/README.md)・[試行記録](../games/sanctuary/experiments.md)

@@ -1,0 +1,106 @@
+{
+  "file": "twinhammer.txt",
+  "fast": false,
+  "ticks": 5981,
+  "seconds": 119.62,
+  "passed": true,
+  "updates": 15285,
+  "from_entry": 15200,
+  "input_sha256": "42b975c93954bd8eda8baafff4509f038d24a03cd1c5f5875ee34d884792c749",
+  "trace_sha256": "5fcbefe7c9f2a294ff16d6beefdadada7b2ab217c109059eea6ed92482d391ca",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2035,
+      781,
+      50
+    ],
+    "hell3": [
+      6606,
+      1591,
+      40
+    ],
+    "heavy_press": [
+      10222,
+      3441,
+      34
+    ],
+    "press_defeated": [
+      10384,
+      3583,
+      24
+    ],
+    "hell42": [
+      10601,
+      3737,
+      24
+    ],
+    "passage": [
+      11165,
+      3786,
+      24
+    ],
+    "ballos": [
+      11726,
+      3975,
+      24
+    ],
+    "form1_defeated": [
+      13322,
+      4279,
+      21
+    ],
+    "form2_defeated": [
+      13911,
+      4868,
+      21
+    ],
+    "eyes": [
+      14161,
+      5118,
+      21
+    ],
+    "eyes_defeated": [
+      14350,
+      5307,
+      4
+    ],
+    "final": [
+      14996,
+      5951,
+      2
+    ],
+    "defeated": [
+      15081,
+      5981,
+      2
+    ],
+    "saved": [
+      15285,
+      5981,
+      2
+    ]
+  },
+  "wall_seconds": 305.8307,
+  "rec": [
+    5981,
+    5981,
+    5981,
+    5981
+  ],
+  "runs": [
+    [
+      5981,
+      305.8307
+    ]
+  ]
+}

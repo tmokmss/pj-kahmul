@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py trimsix.txt
+python3 confirm.py hammerdrum.txt
 ```
 
-全編は`.local/trimsix.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/trimsix.txt.repeat.mp4`。計時値と区間ごとの更新数は`trimsix.json`、通常速度の実測値は`trimsix-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
+全編は`.local/hammerdrum.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/hammerdrum.txt.repeat.mp4`。計時値と区間ごとの更新数は`hammerdrum.json`、通常速度の実測値は`hammerdrum-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
 
 ```sh
 python3 orbitturn.py
@@ -27,6 +27,18 @@ python3 exitjumpcheck.py
 python3 trimroute.py
 python3 trimstack.py
 python3 trimsixcheck.py
+python3 twindive.py
+python3 twinloft.py
+python3 twindivefire.py
+python3 twinburst.py
+python3 twinfinishfire.py
+python3 twinland.py
+python3 twinfall.py
+python3 twinchest.py
+python3 twinhammer.py
+python3 twinhammercheck.py
+python3 hammerdrum.py
+python3 hammerdrumcheck.py
 ```
 
 以下は実験ごとの実行例。
