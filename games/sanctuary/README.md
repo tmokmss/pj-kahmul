@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py landend.txt
+python3 confirm.py coverend.txt
 ```
 
-全編は`.local/landend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/landend.txt.repeat.mp4`。計時値と区間ごとの更新数は`landend.json`、通常速度の実測値は`landend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/coverend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/coverend.txt.repeat.mp4`。計時値と区間ごとの更新数は`coverend.json`、通常速度の実測値は`coverend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -569,6 +569,11 @@ python3 landgain.py
 python3 landburst.py
 python3 landbrake.py
 python3 landalign.py
+python3 landmatch.py
+python3 landbolt.py
+python3 landslots.py
+python3 landcover.py
+python3 covercheck.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
