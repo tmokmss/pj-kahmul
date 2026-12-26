@@ -10,7 +10,13 @@ from run import Path, encode, root, rows, run
 
 
 def story_input(file):
-    return Path(file).stem in ("story5998", "story5941", "story5939", "story5938")
+    return Path(file).stem in (
+        "story5998",
+        "story5941",
+        "story5939",
+        "story5938",
+        "story5918",
+    )
 
 
 def profile_path(file):

@@ -104,6 +104,7 @@ if __name__ == "__main__":
         ("ledgeexit", 5941),
         ("centerhold", 5939),
         ("centerxp", 5938),
+        ("firstcoast", 5918),
     ]
     save, info = generate()
     assert save == (folder / "Profile.dat").read_bytes()
@@ -214,9 +215,9 @@ if __name__ == "__main__":
             outcomes.append(pair)
         return outcomes
 
-    seeds = range(260001, 260065)
+    seeds = range(261001, 261065)
     with ThreadPoolExecutor(4) as pool:
         results = dict(zip(seeds, pool.map(compare, seeds)))
-    Path("storyseeds.json").write_text(
+    Path("storyseeds5918.json").write_text(
         json.dumps({"cases": cases, "order": ["G", "story"], "seeds": results}) + "\n"
     )

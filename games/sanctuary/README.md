@@ -8,12 +8,12 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py centerxp.txt
+python3 confirm.py firstcoast.txt
 ```
 
-全編は`.local/centerxp.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/centerxp.txt.repeat.mp4`。計時値と区間ごとの更新数は`centerxp.json`、通常速度の実測値は`centerxp-normal.json`にある。
+全編は`.local/firstcoast.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/firstcoast.txt.repeat.mp4`。計時値と区間ごとの更新数は`firstcoast.json`、通常速度の実測値は`firstcoast-normal.json`にある。
 
-[通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる4本は小屋で保存した `.local/story/door.dat` を使用する。
+[通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる5本は小屋で保存した `.local/story/door.dat` を使用する。
 
 ```sh
 python3 storysave.py
@@ -22,9 +22,10 @@ python3 confirm.py story5998.txt
 python3 confirm.py story5941.txt
 python3 confirm.py story5939.txt
 python3 confirm.py story5938.txt
+python3 confirm.py story5918.txt
 ```
 
-地下1階のカプセル取得から地下3階の経験値配分を再探索する場合は、Gで次を実行する。
+地下1階のカプセル取得から地下3階の最初の爆弾の起動までを再探索する場合は、上記の小屋のセーブを生成してからGで次を実行する。
 
 ```sh
 python3 centersplice.py
@@ -32,6 +33,11 @@ python3 centerdash.py
 python3 centerhold.py
 python3 centerxp.py
 python3 centerxpcheck.py
+python3 firstcoast.py
+python3 earlycoast.py
+python3 coastjoin.py
+python3 coastcheck.py
+python3 coastcontrol.py
 ```
 
 下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。

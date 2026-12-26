@@ -47,13 +47,20 @@ def generate(events=route):
     for block in events.split():
         name, ids = block.split(":")
         path = (root.parent if name in ("Head", "ArmsItem") else root) / (name + ".tsc")
-        events = {e[:4]: e[4:] for e in script(path).split("#")[1:]}
+        scripts = {e[:4]: e[4:] for e in script(path).split("#")[1:]}
         for event in ids.split(","):
             no, _, stop = event.partition("/")
-            s = events[no.zfill(4)]
+            s = scripts[no.zfill(4)]
             if stop:
-                assert stop in s
-                s = s.split(stop)[0]
+                branch = re.search(r"<(FLJ|ITJ|YNJ)" + stop, s)
+                assert branch, (name, event)
+                if branch[1] == "FLJ":
+                    assert int(stop) in flags
+                if branch[1] == "ITJ":
+                    assert int(stop) in items
+                s = s[: branch.start()]
+            if name == "Head" and no in ("30", "31", "32"):
+                assert no == ("32" if 202 in flags else "31" if 201 in flags else "30")
             if (name, no) == ("Clock", "201"):
                 assert 1042 in flags
             if (name, no) == ("Cemet", "201"):
