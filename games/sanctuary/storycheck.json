@@ -1,0 +1,861 @@
+{
+  "door": {
+    "G": [
+      "Msg(120, 9, 5, 0)",
+      70
+    ],
+    "story": [
+      "WaitFade(121, 3)",
+      79
+    ],
+    "G_plus_1393": [
+      "WaitFade(121, 3)",
+      79
+    ],
+    "story_minus_1393": [
+      "Msg(120, 9, 5, 0)",
+      70
+    ]
+  },
+  "profile_sha256": "5d9caff59774a9d0e10a9151fd5847799fb3c6680d18cafc6c9955b9c2180069",
+  "exitjump": {
+    "original": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "cursor_only": {
+      "updates": 12237,
+      "stage": 82,
+      "tick": 5918,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "swap_only": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "extra_menus": {
+      "updates": 8101,
+      "stage": 82,
+      "tick": 2423,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "both": {
+      "updates": 15255,
+      "stage": 91,
+      "tick": 5998,
+      "hp": 2,
+      "weapon_keys": 136,
+      "booster_menus": 42,
+      "matched_ticks": 5998
+    },
+    "late_pot": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 80,
+      "tick": 66,
+      "hp": 0
+    },
+    "late_pot_cursor": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5998,
+      "hp": 2
+    },
+    "level3": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5998,
+      "hp": 2
+    },
+    "map": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 82,
+      "tick": 2534,
+      "hp": 0
+    },
+    "map_cursor": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5998,
+      "hp": 2
+    },
+    "bubbler": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        7,
+        12
+      ],
+      "stage": 82,
+      "tick": 3747,
+      "hp": 0
+    }
+  },
+  "ledgeexit": {
+    "original": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "cursor_only": {
+      "updates": 12893,
+      "stage": 82,
+      "tick": 6080,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "swap_only": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "extra_menus": {
+      "updates": 8099,
+      "stage": 82,
+      "tick": 2421,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "both": {
+      "updates": 15691,
+      "stage": 91,
+      "tick": 5941,
+      "hp": 2,
+      "weapon_keys": 132,
+      "booster_menus": 46,
+      "matched_ticks": 5941
+    },
+    "late_pot": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 80,
+      "tick": 66,
+      "hp": 0
+    },
+    "late_pot_cursor": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5941,
+      "hp": 2
+    },
+    "level3": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5941,
+      "hp": 2
+    },
+    "map": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 82,
+      "tick": 2573,
+      "hp": 0
+    },
+    "map_cursor": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5941,
+      "hp": 2
+    },
+    "bubbler": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        7,
+        12
+      ],
+      "stage": 82,
+      "tick": 3708,
+      "hp": 0
+    }
+  },
+  "centerhold": {
+    "original": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "cursor_only": {
+      "updates": 12895,
+      "stage": 82,
+      "tick": 6078,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "swap_only": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "extra_menus": {
+      "updates": 8101,
+      "stage": 82,
+      "tick": 2419,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "both": {
+      "updates": 15693,
+      "stage": 91,
+      "tick": 5939,
+      "hp": 2,
+      "weapon_keys": 132,
+      "booster_menus": 46,
+      "matched_ticks": 5939
+    },
+    "late_pot": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 80,
+      "tick": 66,
+      "hp": 0
+    },
+    "late_pot_cursor": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5939,
+      "hp": 2
+    },
+    "level3": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5939,
+      "hp": 2
+    },
+    "map": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 82,
+      "tick": 2571,
+      "hp": 0
+    },
+    "map_cursor": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5939,
+      "hp": 2
+    },
+    "bubbler": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        7,
+        12
+      ],
+      "stage": 82,
+      "tick": 3706,
+      "hp": 0
+    }
+  },
+  "centerxp": {
+    "original": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "cursor_only": {
+      "updates": 12894,
+      "stage": 82,
+      "tick": 6077,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "swap_only": {
+      "updates": 286,
+      "stage": 80,
+      "tick": 66,
+      "hp": 0,
+      "first_difference": 39
+    },
+    "extra_menus": {
+      "updates": 8106,
+      "stage": 82,
+      "tick": 2418,
+      "hp": 0,
+      "first_difference": 243
+    },
+    "both": {
+      "updates": 15692,
+      "stage": 91,
+      "tick": 5938,
+      "hp": 2,
+      "weapon_keys": 134,
+      "booster_menus": 46,
+      "matched_ticks": 5938
+    },
+    "late_pot": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 80,
+      "tick": 66,
+      "hp": 0
+    },
+    "late_pot_cursor": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23,
+        15
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5938,
+      "hp": 2
+    },
+    "level3": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5938,
+      "hp": 2
+    },
+    "map": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 82,
+      "tick": 2570,
+      "hp": 0
+    },
+    "map_cursor": {
+      "items": [
+        4,
+        2,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        12
+      ],
+      "stage": 91,
+      "tick": 5938,
+      "hp": 2
+    },
+    "bubbler": {
+      "items": [
+        4,
+        1,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        30,
+        21,
+        22,
+        25,
+        26,
+        33,
+        39,
+        23
+      ],
+      "weapons": [
+        1,
+        10,
+        7,
+        12
+      ],
+      "stage": 82,
+      "tick": 3705,
+      "hp": 0
+    }
+  }
+}

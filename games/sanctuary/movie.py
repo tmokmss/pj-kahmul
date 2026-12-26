@@ -1,6 +1,6 @@
 from dialogue import cut
 from run import Path, encode, exe, os, root, subprocess, sys
-from verify import inspect, verify
+from verify import inspect, profile_path, story_input, verify
 
 env = dict(
     os.environ,
@@ -33,7 +33,7 @@ def record(file):
         (p / "user").mkdir()
         import shutil
 
-        shutil.copy(root.parents[1] / "user/Profile.dat", p / "user")
+        shutil.copy(profile_path(file), p / "user" / "Profile.dat")
         env.update(CAVESTORY_DATA_DIR=str(p / "data"))
         pipe = p / "pipe"
         os.mkfifo(pipe)
@@ -93,6 +93,9 @@ def record(file):
 if __name__ == "__main__":
     file = sys.argv[1]
     keys, out = record(file)
-    assert inspect(out, keys)["trace_sha256"] == verify(file, True)["trace_sha256"]
+    assert (
+        inspect(out, keys, 52 if story_input(file) else 36)["trace_sha256"]
+        == verify(file, True)["trace_sha256"]
+    )
     print(file, len(keys) // 2, "updates match")
     cut(file)

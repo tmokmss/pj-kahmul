@@ -21,8 +21,8 @@ def dash(c):
 def test(c):
     b = dash(c)
     d = (len(b) - len(record)) // 2
-    p = next(rows(run(b[: 2 * (1400 + d)], False)))
-    if p[4] < 1300 * 512 or p[13] < 40 or p[14] < 28:
+    p = next(rows(run(b[: 2 * (1388 + d)], False)))
+    if p[4] < 1300 * 512 or p[11:13] != [10, 2] or p[13] < 40 or p[14] < 28:
         return
     q = next(rows(run(b, False)))
     return [-q[1], q[2], c, p[:15], q[:15]]

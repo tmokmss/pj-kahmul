@@ -9,14 +9,28 @@ import time
 from run import Path, encode, root, rows, run
 
 
-def inspect(out, keys):
+def story_input(file):
+    return Path(file).stem in ("story5998", "story5941", "story5939", "story5938")
+
+
+def profile_path(file):
+    if story_input(file):
+        from storysave import generate
+
+        saved = Path(".local/story/door.dat")
+        assert saved.read_bytes()[:1540] == generate()[0]
+        return saved
+    return root.parents[1] / "user/Profile.dat"
+
+
+def inspect(out, keys, equipment=36):
     a = list(rows(out))
     assert len(a) == len(keys) // 2 + 1 and all(
         r[0] == i and r[7] > 0 for i, r in enumerate(a)
     )
     stages = [r[1] for i, r in enumerate(a) if not i or a[i - 1][1] != r[1]]
     assert stages == [79, 80, 81, 82, 85, 88, 87, 91]
-    assert a[0][2] == 0 and a[0][21] == 36
+    assert a[0][2] == 0 and a[0][21] == equipment
     assert any(r[1] == 79 and "WaitFade(110," in r[-1] for r in a)
     assert any(r[1] == 80 and "Running(93," in r[-1] for r in a)
     enabled = next(r[0] for r in a if r[21] & 256)
@@ -74,7 +88,7 @@ def verify(file, fast):
         (p / "data").symlink_to(root.parent)
         u = p / "user"
         u.mkdir()
-        shutil.copy(root.parents[1] / "user/Profile.dat", u)
+        shutil.copy(profile_path(file), u / "Profile.dat")
         start = time.monotonic()
         out = run(keys, fast=fast, base=p / "data")
         elapsed = time.monotonic() - start
@@ -90,7 +104,7 @@ def verify(file, fast):
             )
             for i in range(4)
         ]
-    info = inspect(out, keys)
+    info = inspect(out, keys, 52 if story_input(file) else 36)
     assert scores == [info["ticks"]] * 4
     Path(".local/" + file + str(fast) + ".trace").write_text(out)
     return info | {"wall_seconds": round(elapsed, 4), "rec": scores}
