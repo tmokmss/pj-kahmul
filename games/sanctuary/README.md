@@ -636,6 +636,12 @@ python3 shelfxp.py
 python3 shelfburst.py
 python3 shelffuse.py
 python3 shelfearly.py
+python3 eyefront.py
+python3 eyeclose.py
+python3 eyeclimb.py
+python3 eyesingle.py
+python3 eyechain.py
+python3 eyeroom.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
