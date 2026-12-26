@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py ridgecover.txt
+python3 confirm.py pulsefinish.txt
 ```
 
-全編は`.local/ridgecover.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ridgecover.txt.repeat.mp4`。計時値と区間ごとの更新数は`ridgecover.json`、通常速度の実測値は`ridgecover-normal.json`にある。
+全編は`.local/pulsefinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pulsefinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`pulsefinish.json`、通常速度の実測値は`pulsefinish-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -241,6 +241,31 @@ python3 ridgecrossing.py
 python3 ridgeempty.py
 python3 ridgeemptycheck.py
 python3 ridgebrace.py
+python3 ridgeledge.py
+python3 ridgeglide.py
+python3 ridgelanding.py
+python3 ridgeguard.py
+python3 ridgeguardend.py
+python3 ridgepresscheck.py
+python3 ridgefight.py
+python3 ridgeescape.py
+python3 ridgefall.py
+python3 ridgefallcheck.py
+python3 ridgeballos.py
+python3 pulseface.py
+python3 pulsesync.py
+python3 pulseaim.py
+python3 pulseduo.py
+python3 pulseextra.py
+python3 pulselast.py
+python3 pulseend.py
+python3 pulsefinishcheck.py
+python3 pulseclimb.py
+python3 pulseclimbcheck.py
+python3 pulsewing.py
+python3 pulsewingcheck.py
+python3 pulsevolley.py
+python3 pulsevolleycheck.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

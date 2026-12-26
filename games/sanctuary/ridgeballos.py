@@ -2,20 +2,25 @@ from ridgeescape import best, compact, escape, rows, run
 from ridgefall import Path, ThreadPoolExecutor, json, slide
 
 
-def test(s):
+def route(s, suffix, fight):
     def resume(v, k):
         v = slide(v, k, (73, 112, 129))
         b = list(rows(run(v, seed=s)))
         stage = next((r for r in b if r[1] == 85), None)
         if stage:
-            v = v[: 2 * stage[0]] + best[2 * 11170 :]
+            v = v[: 2 * stage[0]] + suffix[2 * 11170 :]
             b = list(rows(run(v, seed=s)))
             assert b[stage[0]] == stage
-            if s == 317048:
+            v = fight(v, b)
+            if s == 317048 and __name__ == "__main__":
                 Path("ridgeballos.txt").write_text(compact(v))
         return v
 
     return escape(s, resume)
+
+
+def test(s):
+    return route(s, best, lambda v, b: v)
 
 
 if __name__ == "__main__":
