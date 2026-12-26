@@ -1,5 +1,13 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
+**1分59.42秒で完走。正規記録5,971tick、目標の5,737tickまで234tick（4.68秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。入口前の小屋、HP50、スーパーミサイル30発、乱数12345の合成初期状態Gによる暫定記録。[通し入力](../games/sanctuary/hammerreturn.txt)でボロス撃破時HP2。[新規プロセス3回](../games/sanctuary/hammerreturn.json)と[通常速度](../games/sanctuary/hammerreturn-normal.json)で正規保存し、4枠とも5,971tick。高速・通常速度・録画の全更新が一致した。
+
+ヘヴィプレス戦で上噴射直後にブースターを外し、慣性で上昇して再装備。弱点付近での噴射に燃料を残して[7tick短縮](../games/sanctuary/hammerfloat.json)。解除中にジャンプを押し直して上昇中の減速を抑え、撃破直前の武器切替を省くとさらに2tick短縮した。5,980tick経路と同じ3,441tickで戦闘開始、撃破は3,582から3,573tickへ。持ち物操作を含む動画は207更新長くなった。入口前から15,537更新、聖域に入ってから15,452更新。通常速度の実測310.9037秒。全編310.74秒、再挑戦時に消える語り7か所だけを省いた版275.64秒。いずれも無音。
+
+[装備操作の時刻を変えた95件](../games/sanctuary/hammerreturncheck.json)のうち20件が同着。未使用の乱数255001〜255064では地下2階で63件、地下3階で1件終了し、短縮した戦闘まで届かなかった。[別の64件で地下2階の適応操作を比較](../games/sanctuary/rockpaircheck.json)すると地下3階到達は固定0件、最初から適応53件、位置差2px超またはHP低下などで途中切替49件。両方で到達した39件では途中切替が中央値で24tick速い。後続を固定した完走は0件。[再現手順](../games/sanctuary/README.md)・[試行記録](../games/sanctuary/experiments.md)
+
+## 前回の5,980tick
+
 **1分59.60秒で完走。5,987tickから7tick短縮し、目標の5,737tickまで残り243tick（4.86秒）。** doukutsu-rs計測版da78c397、日本語版1.0.0.6、50Hz、落石あり。入口前の小屋、HP50、スーパーミサイル30発、乱数12345の合成初期状態Gでの暫定記録。[通し入力](../games/sanctuary/hammerdrum.txt)でボロス撃破時HP2。[新規プロセス3回](../games/sanctuary/hammerdrum.json)と[通常速度](../games/sanctuary/hammerdrum-normal.json)で正規保存し、記録の4枠は全て5,980tick。高速・通常速度・録画のログが一致した。
 
 地下3階で下噴射中にミサイルを3回撃ち、ネメシスで追撃して爆弾2個を早く起動した。宝箱の後で射撃を6更新休み、被弾の反動で縦穴を降りて[6tick短縮](../games/sanctuary/twinhammer.json)。ヘヴィプレス戦で持ち物画面を挟みながら23更新連続で上に撃ち、さらに1tick短縮した。[入力時刻を変えた125通り](../games/sanctuary/hammerdrumcheck.json)のうち同着は15件。未使用の乱数254001〜254064では全て地下2階で死亡した。

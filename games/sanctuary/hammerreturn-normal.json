@@ -1,0 +1,106 @@
+{
+  "file": "hammerreturn.txt",
+  "fast": false,
+  "ticks": 5971,
+  "seconds": 119.42,
+  "passed": true,
+  "updates": 15537,
+  "from_entry": 15452,
+  "input_sha256": "72610dc3614b3fbac60988dfeb6eb65cf94fd86bcaeef311851c028488ce3aea",
+  "trace_sha256": "80a6a7e4f7a07b1ede41438a1c060c8f9491fbe70408dd6dd1dcd23b0d09b97b",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2035,
+      781,
+      50
+    ],
+    "hell3": [
+      6606,
+      1591,
+      40
+    ],
+    "heavy_press": [
+      10222,
+      3441,
+      34
+    ],
+    "press_defeated": [
+      10636,
+      3573,
+      24
+    ],
+    "hell42": [
+      10853,
+      3727,
+      24
+    ],
+    "passage": [
+      11417,
+      3776,
+      24
+    ],
+    "ballos": [
+      11978,
+      3965,
+      24
+    ],
+    "form1_defeated": [
+      13574,
+      4269,
+      21
+    ],
+    "form2_defeated": [
+      14163,
+      4858,
+      21
+    ],
+    "eyes": [
+      14413,
+      5108,
+      21
+    ],
+    "eyes_defeated": [
+      14602,
+      5297,
+      4
+    ],
+    "final": [
+      15248,
+      5941,
+      2
+    ],
+    "defeated": [
+      15333,
+      5971,
+      2
+    ],
+    "saved": [
+      15537,
+      5971,
+      2
+    ]
+  },
+  "wall_seconds": 310.9037,
+  "rec": [
+    5971,
+    5971,
+    5971,
+    5971
+  ],
+  "runs": [
+    [
+      5971,
+      310.9037
+    ]
+  ]
+}
