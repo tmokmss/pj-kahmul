@@ -1,6 +1,16 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,807tick、1分56.14秒。目標の5,737tickまで70tick（1.40秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crowntailfinish.txt)を[新規プロセスで3回](../games/sanctuary/crowntailfinish.json)再生し、全てHP4で完走。[通常速度](../games/sanctuary/crowntailfinish-normal.json)でも実測325.3257秒で記録4枠、区間タイム、ログが一致。無音の全編は16,258更新、325.16秒。再挑戦時に消える語り7か所のみ省いた版は14,503更新、290.06秒。
+**正規保存5,799tick、1分55.98秒。目標の5,737tickまで62tick（1.24秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/mesahoverfast.txt)を[新規プロセスで3回](../games/sanctuary/mesahoverfast.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/mesahoverfast-normal.json)は実測330.1631秒で、記録4枠、区間タイム、ログが一致。無音録画は全編16,501更新（330.02秒）、再挑戦時に消える語り7か所のみ省いた版14,746更新（294.92秒）。
+
+- 地下3階でメサに接触して爆弾を先に起動し、ヘヴィプレス開戦を3,307から3,298tickに短縮した。HPは34から22に減る。従来のように上昇し続けると10ダメージを受け、ボロス戦で死亡する。[上噴射を2更新、続いて10更新間隔で1更新ずつ](../games/sanctuary/mesahover.json)入れると、ヘヴィプレスの下で接触せず攻撃できた。
+- [射撃方向](../games/sanctuary/mesahoveraim.json)を変え、[ビュートを横撃ちで倒し](../games/sanctuary/mesahoverguard.json)、[退避時刻を調整](../games/sanctuary/mesahoverexit.json)すると[5,804tickで完走](../games/sanctuary/mesahoverfinish.json)。さらに[更新11,193で上、11,327と11,493で下に射撃](../games/sanctuary/mesahoverearly.json)し、退避を5更新早めた。ヘヴィプレスの撃破演出開始は3,419tickで、5,807の経路より戦闘に1tick多くかかった。地下4階は3,572tick、HP22で入場し、8tickの先行を記録確定まで維持した。
+- [射撃と退避の組み合わせ1,342件](../games/sanctuary/mesahoversave.json)で246完走、うち2件が5,799tick。[通常進行相当のセーブ](../games/sanctuary/mesahoverfastcheck.json)は16,725更新で計時中の状態が一致。射撃3か所と退避を個別に戻す16通りのうち、5,799tickは4変更を全て維持した場合のみ。
+- 乱数342001〜342064では5,807と5,799の固定入力がともに全件地下2階で死亡。落石に応じて操作を変えると全件が地下3階に到達した。地下3階も適応操作を使うと14件でヘヴィプレス開戦。そこから固定入力での撃破はどちらも0件。5,799の撃破予定時に生存した8件で上射撃を続けると4件で撃破した。
+
+- [停止位置の補正](../games/sanctuary/mesahovercenter.json)は、開戦時に横位置84,979、横速度−678なら2更新目の右入力を左に変更する。乱数343001〜343064で開戦した17件は停止位置が横162.18pxから159.54pxに変わった。敵のHPが残る場合に上射撃を継続し、撃破に合わせて退避すると、[乱数344001〜344064](../games/sanctuary/mesahoverfollow.json)で開戦19件中の撃破が補正なし7件から補正あり9件、ボロス戦到達が0件から7件。[別の64件](../games/sanctuary/mesahoverrepeat.json)でも開戦13件中の撃破が4件から6件、ボロス戦到達が0件から4件。どちらも完走は0件。
+- [人力での再現性](../games/sanctuary/mesahoverwindow.json)は低い。3か所の射撃変更と退避開始を個別に前後2更新ずらした625通りで、残りの操作を固定すると完走は元の1件。射撃を1更新ずらした6件は全て地下3階で死亡した。退避だけ1更新早めるか遅らせた2件は地下4階で入力が尽きた。後続の操作を修正して復帰できる可能性は残る。
+
+前記録は5,807tick、1分56.14秒。 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crowntailfinish.txt)を[新規プロセスで3回](../games/sanctuary/crowntailfinish.json)再生し、全てHP4で完走。[通常速度](../games/sanctuary/crowntailfinish-normal.json)でも実測325.3257秒で記録4枠、区間タイム、ログが一致。無音の全編は16,258更新、325.16秒。再挑戦時に消える語り7か所のみ省いた版は14,503更新、290.06秒。
 
 - 地下3階でメニューを開いて被弾後の無敵を解除し、次のメサに接触すると、[横864の爆弾の起動](../games/sanctuary/mesahurtfire.json)が2,575→2,563tickに早まった。[ジャンプと再噴射](../games/sanctuary/mesahurtjump.json)でミサイルをレベル3に戻せたが、横672の起動は4tick遅れた。[待機を変えた609件](../games/sanctuary/mesahurtexit.json)では最速でも横640の通過が現記録と同じ2,918tick。HPが39から29に減り、以降の入力を維持すると3,704tickで死亡した。
 - [さらに前の射撃2,002通り](../games/sanctuary/mesahurtrng.json)のうち、更新8,186で左に1発撃つと追加ジャンプなしで2,568にレベル3になった。[横640を2,906で通過](../games/sanctuary/mesahurtrush.json)できるが横336の爆弾が起動しない。[ジャンプを1更新遅らせ、退避を2更新延ばす](../games/sanctuary/mesahurtpair.json)と横640を2,909で通過し、地下4階到達は3,571。9tick先行のままボロスの回転する目に当たり、5,092で死亡。直前のHPは8で、現記録の20より12少ない。[乱数12345で3回一致](../games/sanctuary/mesahurtseed.json)。未使用乱数340001〜340064では地下2階の適応入力で49件が地下3階に到達したが、そこから固定入力にすると両経路とも横864起動は0件。

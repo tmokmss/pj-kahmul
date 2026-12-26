@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py crowntailfinish.txt
+python3 confirm.py mesahoverfast.txt
 ```
 
-全編は`.local/crowntailfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/crowntailfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`crowntailfinish.json`、通常速度の実測値は`crowntailfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/mesahoverfast.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/mesahoverfast.txt.repeat.mp4`。計時値と区間ごとの更新数は`mesahoverfast.json`、通常速度の実測値は`mesahoverfast-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -421,6 +421,23 @@ python3 mesahurtpress.py
 python3 mesahurtbat.py
 python3 mesahurtlift.py
 python3 mesahurtseed.py
+python3 mesaride.py
+python3 mesaridehop.py
+python3 mesafloat.py
+python3 mesahover.py
+python3 mesahoveraim.py
+python3 mesahoverbeam.py
+python3 mesahoverguard.py
+python3 mesahoverexit.py
+python3 confirm.py mesahoverfinish.txt
+python3 mesahovercheck.py
+python3 mesahoverearly.py
+python3 mesahoversave.py
+python3 confirm.py mesahoverfast.txt
+python3 mesahoverfastcheck.py
+python3 mesahovercenter.py
+python3 mesahoverfollow.py
+python3 mesahoverwindow.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
