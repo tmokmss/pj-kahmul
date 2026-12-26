@@ -335,6 +335,10 @@ python3 confirm.py arcfinish.txt
 python3 arccontrol.py
 python3 arcsecond.py
 python3 arceye.py
+python3 orbitbatshot.py
+python3 orbitbatlift.py
+python3 orbitbatend.py
+python3 orbitbatface.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
