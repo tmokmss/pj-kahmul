@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py walkfinish.txt
+python3 confirm.py pairfinish.txt
 ```
 
-全編は`.local/walkfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/walkfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`walkfinish.json`、通常速度の実測値は`walkfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/pairfinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pairfinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`pairfinish.json`、通常速度の実測値は`pairfinish-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -503,6 +503,17 @@ python3 ninelink.py
 python3 stepfinishcheck.py
 python3 stepwalk.py
 python3 walkfinishcheck.py
+python3 walkjump.py
+python3 walkcapsule.py
+python3 walkdrift.py
+python3 walkalign.py
+python3 walkpair.py
+python3 pairfinishcheck.py
+python3 pairdrops.py
+python3 pairearly.py
+python3 pairwait.py
+python3 pairturn.py
+python3 pairchoice.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
