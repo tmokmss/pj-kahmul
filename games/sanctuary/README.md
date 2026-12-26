@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py ridgepulse.txt
+python3 confirm.py archpixel.txt
 ```
 
-全編は`.local/ridgepulse.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ridgepulse.txt.repeat.mp4`。計時値と区間ごとの更新数は`ridgepulse.json`、通常速度の実測値は`ridgepulse-normal.json`にある。
+全編は`.local/archpixel.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/archpixel.txt.repeat.mp4`。計時値と区間ごとの更新数は`archpixel.json`、通常速度の実測値は`archpixel-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -147,6 +147,26 @@ python3 eyedelta.py
 python3 eyeweave.py
 python3 eyeprime.py
 python3 eyecrossfire.py
+python3 archlaunch.py
+python3 archfire.py
+python3 archsync.py
+python3 archstatus.py
+python3 archammo.py
+python3 archverify.py
+python3 archreach.py
+python3 archrange.py
+python3 archskip.py
+python3 archfollow.py
+python3 archcheck.py
+python3 archdash.py
+python3 archfinish.py
+python3 archpixel.py
+python3 archwindow.py
+python3 archband.py
+python3 archhistory.py
+python3 archhidden.py
+python3 archreshoot.py
+python3 archshock.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
