@@ -9,6 +9,10 @@ import time
 from run import Path, encode, root, rows, run
 
 
+def replay_seed(file):
+    return 329030 if Path(file).stem == "flareup" else 12345
+
+
 def story_input(file):
     return Path(file).stem in (
         "story5998",
@@ -97,7 +101,7 @@ def verify(file, fast):
         u.mkdir()
         shutil.copy(profile_path(file), u / "Profile.dat")
         start = time.monotonic()
-        out = run(keys, fast=fast, base=p / "data")
+        out = run(keys, fast=fast, base=p / "data", seed=replay_seed(file))
         elapsed = time.monotonic() - start
         if not (u / "290.rec").exists():
             Path(".local", file + str(fast) + ".unsaved.trace").write_text(out)

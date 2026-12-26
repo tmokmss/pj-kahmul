@@ -11,7 +11,7 @@ python3 profile.py G
 python3 confirm.py flarerest.txt
 ```
 
-全編は`.local/flarerest.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/flarerest.txt.repeat.mp4`。計時値と区間ごとの更新数は`flarerest.json`、通常速度の実測値は`flarerest-normal.json`にある。
+全編は`.local/flarerest.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/flarerest.txt.repeat.mp4`。計時値と区間ごとの更新数は`flarerest.json`、通常速度の実測値は`flarerest-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -285,6 +285,16 @@ python3 flarerest.py
 python3 flarehalt.py
 python3 flarecheck.py
 python3 flarepass.py
+python3 flarewing.py
+python3 flarelift.py
+python3 flareloop.py
+python3 flareexit.py
+python3 flarecenter.py
+python3 flareup.py
+python3 verify.py flareup.txt
+python3 movie.py flareup.txt
+python3 flarehold.py
+python3 flareeye.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

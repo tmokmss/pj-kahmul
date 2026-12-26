@@ -1,11 +1,10 @@
 from dialogue import cut
 from run import Path, encode, exe, os, root, subprocess, sys
-from verify import inspect, profile_path, story_input, verify
+from verify import inspect, profile_path, replay_seed, story_input, verify
 
 env = dict(
     os.environ,
     CAVESTORY_DATA_DIR=str(root.parent),
-    SEED="12345",
     SDL_VIDEODRIVER="dummy",
     SDL_RENDER_DRIVER="software",
     SDL_AUDIODRIVER="dummy",
@@ -34,7 +33,7 @@ def record(file):
         import shutil
 
         shutil.copy(profile_path(file), p / "user" / "Profile.dat")
-        env.update(CAVESTORY_DATA_DIR=str(p / "data"))
+        env.update(CAVESTORY_DATA_DIR=str(p / "data"), SEED=str(replay_seed(file)))
         pipe = p / "pipe"
         os.mkfifo(pipe)
         env["MOVIE"] = str(pipe)

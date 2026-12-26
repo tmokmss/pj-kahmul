@@ -36,7 +36,7 @@ def test(r):
     end = next((p for p in a[press[0] :] if p[15] == 0), None)
     if end is None:
         return [s, a[-1][:19]]
-    return to_ballos(s, w, end)
+    return to_ballos(s, w, end)[0]
 
 
 def to_ballos(s, w, end):
@@ -45,12 +45,12 @@ def to_ballos(s, w, end):
     a = list(rows(run(v, seed=s)))
     stage = next((p for p in a if p[1] == 85), None)
     if stage is None:
-        return [s, end[:19], a[-1][:19]]
+        return [s, end[:19], a[-1][:19]], v, a
     v = v[: 2 * stage[0]] + fast[2 * 11386 :]
     assert keyboard(v) == v
     a = list(rows(run(v, seed=s)))
     ballos = next((p[:19] for p in a if p[1] == 87), None)
-    return [s, end[:19], stage[:19], ballos, a[-1][:19]]
+    return [s, end[:19], stage[:19], ballos, a[-1][:19]], v, a
 
 
 if __name__ == "__main__":

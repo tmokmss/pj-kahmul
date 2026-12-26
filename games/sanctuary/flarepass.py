@@ -31,9 +31,9 @@ def scan(q):
                 return [p[2], abs(x - 80821), q, b, p[:10]]
 
 
-def trial(r):
+def trial(r, selected):
     s, p = r[0], r[4][2]
-    _, _, (d, n), b, start = out[0]
+    _, _, (d, n), b, start = selected
     w = insert(to_press(r), p[0] - d, n)
     k = p[0] + start[0] - 8552
     v = w[: 2 * k] + keyboard(encode("ruf" + str(b) + " uf460"))
@@ -42,8 +42,8 @@ def trial(r):
     press = next((t[:19] for t in a if t[1] == 82 and t[16] == 101), None)
     assert press and press[0] == k
     end = next((t[:19] for t in a[k:] if t[15] == 0), None)
-    onward = to_ballos(s, v, end) if end else None
-    return [s, p, press, a[k + 30][:19], end, a[-1][:19], onward]
+    onward, keys, trace = to_ballos(s, v, end) if end else (None, v, a)
+    return [s, p, press, a[k + 30][:19], end, a[-1][:19], onward], keys, trace
 
 
 if __name__ == "__main__":
@@ -60,7 +60,7 @@ if __name__ == "__main__":
 
     jobs = [r for r in json.loads(Path("driftcarry.json").read_text()) if r[4][2]]
     with ThreadPoolExecutor(4) as pool:
-        result = list(pool.map(trial, jobs))
+        result = list(pool.map(lambda r: trial(r, out[0])[0], jobs))
     print(
         len(result),
         sum(bool(r[4]) for r in result),
