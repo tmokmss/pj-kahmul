@@ -357,6 +357,16 @@ python3 orbitclimbfuel.py
 python3 orbitclimbshot.py
 python3 orbitclimbrear.py
 python3 orbitclimbxp.py
+python3 orbitclimbpair.py
+python3 orbitclimbburst.py
+python3 orbitclimbside.py
+python3 orbitclimbline.py
+python3 orbitclimbjump.py
+python3 orbitclimbbelow.py
+python3 orbitclimbmissile.py
+python3 orbitclimbcross.py
+python3 orbitclimbjet.py
+python3 orbitclimbjoin.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
