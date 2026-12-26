@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pressapproach.txt
+python3 confirm.py stairgate.txt
 ```
 
-全編は`.local/pressapproach.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressapproach.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressapproach.json`、通常速度の実測値は`pressapproach-normal.json`にある。
+全編は`.local/stairgate.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/stairgate.txt.repeat.mp4`。計時値と区間ごとの更新数は`stairgate.json`、通常速度の実測値は`stairgate-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -88,6 +88,30 @@ python3 pressapproachcheck.py
 python3 pressadapt.py
 python3 pressbranch.py
 python3 pressenemy.py
+python3 crownpulse.py
+python3 crownspare.py
+python3 crownwing.py
+python3 wingeyes.py
+python3 winglift.py
+python3 wingfinal.py
+python3 wingstock.py
+python3 orbitlift.py
+python3 orbitentry.py
+python3 orbitsplash.py
+python3 splashstep.py
+python3 splashcheck.py
+python3 splashfour.py
+python3 splashland.py
+python3 splashface.py
+python3 stairtouch.py
+python3 stairgate.py
+python3 stairverify.py
+python3 mesarange.py
+python3 mesahandoff.py
+python3 mesatiming.py
+python3 mesaimpact.py
+python3 buteimpact.py
+python3 buteswitch.py
 python3 weaponroutes.py
 python3 floorarms.py
 python3 bubblepath.py

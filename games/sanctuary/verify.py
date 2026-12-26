@@ -99,6 +99,8 @@ def verify(file, fast):
         start = time.monotonic()
         out = run(keys, fast=fast, base=p / "data")
         elapsed = time.monotonic() - start
+        if not (u / "290.rec").exists():
+            Path(".local", file + str(fast) + ".unsaved.trace").write_text(out)
         rec = (u / "290.rec").read_bytes()
         scores = [
             int.from_bytes(

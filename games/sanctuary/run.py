@@ -23,7 +23,7 @@ def run(keys, trace=True, fast=True, seed=12345, base=None):
         input=keys,
         cwd=root.parents[1],
         env=env,
-        timeout=10 if fast else 420,
+        timeout=10 if fast else 1200,
     ).decode()
 
 

@@ -1,6 +1,26 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,886tick、1分57.72秒。目標の5,737tickまで149tick（2.98秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/pressapproach.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/pressapproach.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/pressapproach-normal.json)でも5,886tick、実測318.014秒。記録4枠と全編録画のログが一致した。入口前から15,888更新、入室後15,803更新。装備メニュー中は計時が止まるため、直前の記録よりカウンターは9tick短く、全編動画は207更新分（4.14秒）長い。
+**正規保存5,882tick、1分57.64秒。目標の5,737tickまで145tick（2.90秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/stairgate.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/stairgate.json)再生し、全てHP2、残弾1で完走。入口前から15,881更新、入室後15,796更新。[通常速度](../games/sanctuary/stairgate-normal.json)でも正規記録4枠は全て5,882tickで、全編の描画ログとも一致した。実測333.6334秒。録画は50fpsで317.62秒、再挑戦時に消える語り7か所を省いた版は282.52秒。
+
+- ボロス前の通路で、右噴射中に着地した更新11,849でジャンプを離し、直後に跳び直した。接地中に減速する時間が2更新短くなり、再ジャンプ時の横速度が1,331から1,433に上がった。会話開始は3,791から3,790tickに前進。[会話後の操作432件](../games/sanctuary/stairtouch-search.json)では扉で差を失ったが、[噴射と下入力1,760件](../games/sanctuary/stairgate-search.json)のうち4件でボロス部屋に3,881tickで入って完走。
+- [対照実験](../games/sanctuary/stairverify.json)では会話前と会話後の変更を片方ずつ戻すとどちらも扉を通れなかった。新旧のボロス入室後は座標、速度、HP、装備中の武器、ボスの状態、ゲーム乱数の比較列が全更新で一致。通常進行相当のセーブでもメニュー操作を調整し、16,081更新で5,882tick。会話後のジャンプ解放3時刻を各±2更新ずらすと125件中1完走。人力での成功率は不明。未使用乱数282001〜282064の固定入力は新旧とも全件地下2階で死亡した。
+
+- 地下3階で[射撃時刻を変え](../games/sanctuary/mesarange-search.json)、待機を1更新削ると、2,973tickに倒れたビュートにスーパーミサイルが当たった。[倒れた状態に変わる処理](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/ai/hell.rs#L129)から[被弾判定を消す処理](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/ai/hell.rs#L440)まで1更新のずれがある。[弾道ログ](../games/sanctuary/mesaimpact.json)では翌更新にその場で爆発。2,960〜3,030tickに横座標336の爆弾への爆風の接触が16回から0回に減った。他の弾道も変わっており、この衝突だけが原因とは断定できない。短縮には未利用。
+- [再現入力](../games/sanctuary/buteimpact.txt)を乱数12345で再生し、[待機と発射時刻を変えた36件](../games/sanctuary/buteimpact.json)中3件で同じ位置とHPのビュートに倒れた直後の被弾判定が残った。弾の衝突まで追跡したのは再現入力と比較対象の2件。未使用乱数283001〜283032では全件地下2階で死亡し、現象の発生地点に届かなかった。
+
+以前の記録は5,883tick、1分57.66秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/splashland.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/splashland.json)再生し、全てHP2、残弾1で完走。入口前から15,885更新、入室後15,800更新。[通常速度](../games/sanctuary/splashland-normal.json)は初回420秒でタイムアウトし、再試行で342.7661秒、全更新一致。
+
+- [目への追撃1,120通り](../games/sanctuary/splashfour-search.json)のうち8件で回転終了が1〜3tick早まった。[後半の移動3,456通り](../games/sanctuary/splashland-search.json)のうち6件が完走。採用例では更新14,939の右向き射撃を次の更新での左向き射撃に変更した。最後の目が更新14,946でHP900から892に減り、破壊が1tick早まった。
+- [方向、射撃、持ち替えを独立に変えた8通り](../games/sanctuary/splashface.json)で、方向と射撃を両方変更した2件だけが5,883tick。採用した入力にはミサイルへの持ち替えがあるが、省いても同じ記録になった。最終戦の射撃前の残弾は両方9発。通常進行相当でも16,085更新で同じ計時状態を再現。後半の移動3時刻を各±2更新ずらすと125件中4完走。未使用乱数281001〜281064で固定入力は全件地下2階で死亡。
+
+以前の記録は5,884tick、1分57.68秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/splashstep.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/splashstep.json)再生し、全てHP2、残弾1で完走。入口前から15,886更新、入室後15,801更新。[通常速度](../games/sanctuary/splashstep-normal.json)は初回420秒でタイムアウトし、次の試行では記録ファイルが生成されなかった。再試行で349.2028秒、全更新一致。
+
+- ボロスの回転する目はHP900未満で壊れる。以前の記録では更新14,945で4個目と5個目がともにHP900だった。[スーパーミサイルを挟んだ1,110通り](../games/sanctuary/orbitsplash-search.json)のうち31件で目の破壊が早まった。採用例は更新14,881で持ち替え、3更新後にネメシスへ戻す。5個目が先に壊れ、最後に残る4個目を14,947で破壊。次の形態への移行が14,953から14,951になり、ボロスが約3.66px左に止まった。
+- 移行後の待ち時間を2更新だけ削ると、上噴射が遅れて最終形態で死亡。[移動とジャンプ4,752通り](../games/sanctuary/splashstep-search.json)から3件が完走した。右へ1更新長く歩いてから待機し、最後のジャンプ、左への移動、噴射の解除を各1更新早めた。
+- [対照と再検証](../games/sanctuary/splashcheck.json)では持ち替えと照準だけを戻すと5,861tickで死亡。通常進行相当のセーブはメニュー操作を調整して16,086更新で5,884tick、計時中の比較対象が一致。歩行、ジャンプ、左移動を各±2更新ずらした125件で2完走。人力での成功率は不明。未使用乱数280001〜280064の固定入力は新旧とも全て地下2階で死亡した。
+- [第二形態を先に倒す別経路](../games/sanctuary/crownpulse-search.json)では2,200件中119件が先行し、最大5tick短縮。[緑の悪魔への接触](../games/sanctuary/crownwing-search.json)と[上噴射](../games/sanctuary/winglift-search.json)を調整して目を全破壊し、HP22を残せたが、最終戦でミサイルが足りず記録更新には至らなかった。
+
+以前の記録は5,886tick、1分57.72秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/pressapproach.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/pressapproach.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/pressapproach-normal.json)でも5,886tick、実測318.014秒。記録4枠と全編録画のログが一致した。入口前から15,888更新、入室後15,803更新。装備メニュー中は計時が止まるため、直前の記録よりカウンターは9tick短く、全編動画は207更新分（4.14秒）長い。
 
 - 地下3階で横1,648pxの爆弾が爆発する直前にジャンプし、左噴射を始めた瞬間にブースターを外す。再装備後も横の慣性で22更新進み、下噴射で斜面に着地する。[斜面への着地](../games/sanctuary/blastgrade-search.json)を判定する際、床の高さを固定すると有効な入力まで除外していた。接地フラグを使って調べ直し、[2経路で5,889tick](../games/sanctuary/blastarccheck.json)を確認。
 - さらに速い着地では最後の爆弾の起動が遅れた。ネメシスの射撃を13更新休み、ヘヴィプレス後の扉を調べる時刻を入室に合わせると[5,887tick](../games/sanctuary/blastarcdoor-normal.json)。[ボス直前の射撃1,386通り](../games/sanctuary/pressapproach-search.json)のうち44件で5,886tick。採用した入力は更新10,448の左上射撃を左下に変えた。横1,584pxの爆弾の起動は2,131から2,122tick、ヘヴィプレス撃破は3,490tick。
