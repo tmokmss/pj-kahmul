@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py driftbrake.txt
+python3 confirm.py flarerest.txt
 ```
 
-全編は`.local/driftbrake.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/driftbrake.txt.repeat.mp4`。計時値と区間ごとの更新数は`driftbrake.json`、通常速度の実測値は`driftbrake-normal.json`にある。
+全編は`.local/flarerest.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/flarerest.txt.repeat.mp4`。計時値と区間ごとの更新数は`flarerest.json`、通常速度の実測値は`flarerest-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -278,6 +278,13 @@ python3 driftretry.py
 python3 driftpair.py
 python3 driftcarry.py
 python3 driftpass.py
+python3 flareangle.py
+python3 flarecoast.py
+python3 flareland.py
+python3 flarerest.py
+python3 flarehalt.py
+python3 flarecheck.py
+python3 flarepass.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

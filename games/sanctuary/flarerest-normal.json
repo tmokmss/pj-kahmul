@@ -1,0 +1,106 @@
+{
+  "file": "flarerest.txt",
+  "fast": false,
+  "ticks": 5817,
+  "seconds": 116.34,
+  "passed": true,
+  "updates": 16266,
+  "from_entry": 16181,
+  "input_sha256": "8f9af0dbf4db67921b32f5622d8ddce6d890d6b849ed5f62ec9242aa1b7ba259",
+  "trace_sha256": "587a59ebd461070f5f7b97aada4670dacf67c184508ec60d7d096f0fcfd4cd1e",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2236,
+      762,
+      50
+    ],
+    "hell3": [
+      6805,
+      1565,
+      40
+    ],
+    "heavy_press": [
+      10982,
+      3308,
+      34
+    ],
+    "press_defeated": [
+      11368,
+      3430,
+      24
+    ],
+    "hell42": [
+      11584,
+      3583,
+      24
+    ],
+    "passage": [
+      12145,
+      3632,
+      24
+    ],
+    "ballos": [
+      12702,
+      3820,
+      24
+    ],
+    "form1_defeated": [
+      14308,
+      4122,
+      21
+    ],
+    "form2_defeated": [
+      14894,
+      4708,
+      21
+    ],
+    "eyes": [
+      15144,
+      4958,
+      21
+    ],
+    "eyes_defeated": [
+      15328,
+      5142,
+      4
+    ],
+    "final": [
+      15974,
+      5786,
+      2
+    ],
+    "defeated": [
+      16060,
+      5817,
+      2
+    ],
+    "saved": [
+      16266,
+      5817,
+      2
+    ]
+  },
+  "wall_seconds": 325.4702,
+  "rec": [
+    5817,
+    5817,
+    5817,
+    5817
+  ],
+  "runs": [
+    [
+      5817,
+      325.4702
+    ]
+  ]
+}

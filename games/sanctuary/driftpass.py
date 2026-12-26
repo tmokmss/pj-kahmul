@@ -14,8 +14,8 @@ from driftpair import encode, keyboard
 from ridgefall import slide
 
 
-def test(r):
-    s, starts, _, _, (state, _, press) = r
+def to_press(r):
+    s, starts, _, _, (state, _, _) = r
     d, v = crossing((s, 0, 11))
     z = v
     if d[2] != state:
@@ -25,12 +25,21 @@ def test(r):
                 break
         assert b[-1][:15] == state
     _, inputs = approach(s, [s, None, state], z)
-    w = inputs[2] + keyboard(encode("uf460"))
+    return inputs[2] + keyboard(encode("uf460"))
+
+
+def test(r):
+    s, press = r[0], r[4][2]
+    w = to_press(r)
     a = list(rows(run(w, seed=s)))
     assert a[press[0]][:19] == press
     end = next((p for p in a[press[0] :] if p[15] == 0), None)
     if end is None:
         return [s, a[-1][:19]]
+    return to_ballos(s, w, end)
+
+
+def to_ballos(s, w, end):
     i = end[0] + 1
     v = slide(w[: 2 * i] + fast[2 * 11170 :], i, (73, 112, 129))
     a = list(rows(run(v, seed=s)))
