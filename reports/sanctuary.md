@@ -1,6 +1,14 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,895tick、1分57.90秒。目標の5,737tickまで158tick（3.16秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/orbitshift.txt)を入口前から撃破後の記録確定まで再生し、[新規プロセス3回](../games/sanctuary/orbitshift.json)で全て5,895tick、HP2。入口前から15,681更新、入室後15,596更新。[通常速度](../games/sanctuary/orbitshift-normal.json)でも5,895tick、実測313.7787秒。正規記録4枠と全編録画のログが一致した。
+**正規保存5,886tick、1分57.72秒。目標の5,737tickまで149tick（2.98秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/pressapproach.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/pressapproach.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/pressapproach-normal.json)でも5,886tick、実測318.014秒。記録4枠と全編録画のログが一致した。入口前から15,888更新、入室後15,803更新。装備メニュー中は計時が止まるため、直前の記録よりカウンターは9tick短く、全編動画は207更新分（4.14秒）長い。
+
+- 地下3階で横1,648pxの爆弾が爆発する直前にジャンプし、左噴射を始めた瞬間にブースターを外す。再装備後も横の慣性で22更新進み、下噴射で斜面に着地する。[斜面への着地](../games/sanctuary/blastgrade-search.json)を判定する際、床の高さを固定すると有効な入力まで除外していた。接地フラグを使って調べ直し、[2経路で5,889tick](../games/sanctuary/blastarccheck.json)を確認。
+- さらに速い着地では最後の爆弾の起動が遅れた。ネメシスの射撃を13更新休み、ヘヴィプレス後の扉を調べる時刻を入室に合わせると[5,887tick](../games/sanctuary/blastarcdoor-normal.json)。[ボス直前の射撃1,386通り](../games/sanctuary/pressapproach-search.json)のうち44件で5,886tick。採用した入力は更新10,448の左上射撃を左下に変えた。横1,584pxの爆弾の起動は2,131から2,122tick、ヘヴィプレス撃破は3,490tick。
+- [通常進行相当のセーブ](../games/sanctuary/pressapproachcheck.json)でメニューと武器切替を調整すると、16,088更新で同じ5,886tick。計時中の比較対象は全て一致。射撃時刻と照準を変えた近傍136件のうち完走は2件。人力での成功率は不明。
+
+固定入力は未使用乱数276001〜276064で全て地下2階で死亡。落石に応じて操作し、入室HPから回復時刻を選ぶと、[経路をHPで分けた試験](../games/sanctuary/pressbranch.json)で3個目の爆弾を入室556tick以内に起動できたのは地下3階到達51件中38件。[別の64件](../games/sanctuary/pressenemy.json)では地下3階到達47件。入室463tick後に横1,552pxの弓兵が発射後の待機状態なら新経路を使うと、28件が547tick、16件が556tickで起動した。期限内の44件は旧経路と同数だが、5個目の起動は40件から36件に減り、完走はなかった。
+
+以前の記録は5,895tick、1分57.90秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/orbitshift.txt)を入口前から撃破後の記録確定まで再生し、[新規プロセス3回](../games/sanctuary/orbitshift.json)で全て5,895tick、HP2。入口前から15,681更新、入室後15,596更新。[通常速度](../games/sanctuary/orbitshift-normal.json)でも5,895tick、実測313.7787秒。正規記録4枠と全編録画のログが一致した。
 
 - 地下2階出口でネメシスで敵を倒し、減速を8更新遅らせて足場を飛び越えた。[1,539件中190完走](../games/sanctuary/shaftcross-search.json)。地下3階にHP40で1tick早く入り、[5,900tick](../games/sanctuary/shaftcross-normal.json)。
 - 地下1階の横304のカプセルを撃つ時刻を2更新遅らせて左へ1更新早く跳び、[5,899tick](../games/sanctuary/capsuleturn-normal.json)。左噴射を離してすぐ下噴射にすると、次の縦穴でミサイルの経験値が5不足した。横噴射の直前に左を1更新増やすと必要な経験値を取得でき、[5,897tick](../games/sanctuary/capsulecoast-normal.json)。

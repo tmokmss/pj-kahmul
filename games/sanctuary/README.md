@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py orbitshift.txt
+python3 confirm.py pressapproach.txt
 ```
 
-全編は`.local/orbitshift.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/orbitshift.txt.repeat.mp4`。計時値と区間ごとの更新数は`orbitshift.json`、通常速度の実測値は`orbitshift-normal.json`にある。
+全編は`.local/pressapproach.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressapproach.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressapproach.json`、通常速度の実測値は`pressapproach-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -71,6 +71,23 @@ python3 orbitshiftcheck.py
 python3 orbitadapt.py
 python3 orbitheal.py
 python3 curlyoffset.py
+python3 blastdrift.py
+python3 blastgrade.py
+python3 blastomit.py
+python3 blastarcjoin.py
+python3 blastarcfast.py
+python3 blastarccheck.py
+python3 liftmissiles.py
+python3 blastarcend.py
+python3 blastarcseed.py
+python3 blastarcdoor.py
+python3 blastdoorcheck.py
+python3 blastpressaim.py
+python3 pressapproach.py
+python3 pressapproachcheck.py
+python3 pressadapt.py
+python3 pressbranch.py
+python3 pressenemy.py
 python3 weaponroutes.py
 python3 floorarms.py
 python3 bubblepath.py
