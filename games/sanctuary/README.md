@@ -402,6 +402,17 @@ python3 crownalignseed.py
 python3 crownlongshot.py
 python3 crownlatepair.py
 python3 crowngroundpair.py
+python3 mesadive.py
+python3 mesahurtjet.py
+python3 mesahurtfire.py
+python3 mesahurtnext.py
+python3 mesahurtloot.py
+python3 mesahurtglide.py
+python3 mesahurtbrake.py
+python3 mesahurtshot.py
+python3 mesahurtjump.py
+python3 mesahurtchain.py
+python3 mesahurtexit.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
