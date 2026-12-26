@@ -352,6 +352,11 @@ python3 orbitanchor.py
 python3 orbitwalltime.py
 python3 orbitthorn.py
 python3 orbitthornfire.py
+python3 orbitclimbcut.py
+python3 orbitclimbfuel.py
+python3 orbitclimbshot.py
+python3 orbitclimbrear.py
+python3 orbitclimbxp.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
