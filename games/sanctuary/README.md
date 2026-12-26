@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py dropcenter.txt
+python3 confirm.py mesatandem.txt
 ```
 
-全編は`.local/dropcenter.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/dropcenter.txt.repeat.mp4`。計時値と区間ごとの更新数は`dropcenter.json`、通常速度の実測値は`dropcenter-normal.json`にある。
+全編は`.local/mesatandem.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/mesatandem.txt.repeat.mp4`。計時値と区間ごとの更新数は`mesatandem.json`、通常速度の実測値は`mesatandem-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -175,6 +175,26 @@ python3 dropcenter.py
 python3 dropwell.py
 python3 dropcorner.py
 python3 dropbound.py
+python3 mesafront.py
+python3 mesasecond.py
+python3 mesacarry.py
+python3 mesarelease.py
+python3 mesapickup.py
+python3 mesalow.py
+python3 mesaretreat.py
+python3 mesapause.py
+python3 mesafinish.py
+python3 mesabrake.py
+python3 mesaband.py
+python3 mesapress.py
+python3 mesavalidate.py
+python3 mesatandem.py
+python3 mesaeight.py
+python3 mesafinal.py
+python3 mesamenus.py
+python3 mesacross.py
+python3 mesalate.py
+python3 mesalatetest.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

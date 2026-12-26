@@ -1,0 +1,106 @@
+{
+  "file": "mesapress.txt",
+  "fast": false,
+  "ticks": 5858,
+  "seconds": 117.16,
+  "passed": true,
+  "updates": 15875,
+  "from_entry": 15790,
+  "input_sha256": "735416d452be518913f04d747912acd5c5a04475d9b93642a1621d12353e6c62",
+  "trace_sha256": "3cdd5023ba39c8d22c1076a747fcbdeadbfffbbf1cd9af0d9830e4ffc2becfb3",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2239,
+      765,
+      50
+    ],
+    "hell3": [
+      6592,
+      1570,
+      40
+    ],
+    "heavy_press": [
+      10572,
+      3334,
+      34
+    ],
+    "press_defeated": [
+      10987,
+      3467,
+      24
+    ],
+    "hell42": [
+      11203,
+      3620,
+      24
+    ],
+    "passage": [
+      11764,
+      3669,
+      24
+    ],
+    "ballos": [
+      12321,
+      3857,
+      24
+    ],
+    "form1_defeated": [
+      13917,
+      4161,
+      21
+    ],
+    "form2_defeated": [
+      14506,
+      4750,
+      21
+    ],
+    "eyes": [
+      14756,
+      5000,
+      21
+    ],
+    "eyes_defeated": [
+      14940,
+      5184,
+      4
+    ],
+    "final": [
+      15586,
+      5828,
+      2
+    ],
+    "defeated": [
+      15671,
+      5858,
+      2
+    ],
+    "saved": [
+      15875,
+      5858,
+      2
+    ]
+  },
+  "wall_seconds": 317.636,
+  "rec": [
+    5858,
+    5858,
+    5858,
+    5858
+  ],
+  "runs": [
+    [
+      5858,
+      317.636
+    ]
+  ]
+}
