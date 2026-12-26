@@ -1,6 +1,10 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,811tick、1分56.22秒。目標の5,737tickまで74tick（1.48秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crownstreamburst.txt)を[新規プロセスで3回](../games/sanctuary/crownstreamburst.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/crownstreamburst-normal.json)でも実測325.295秒で記録4枠、区間タイム、ログが一致。無音の全編は16,256更新、325.12秒。再挑戦時に消える語り7か所のみ省いた版は14,501更新、290.02秒。
+**正規保存5,809tick、1分56.18秒。目標の5,737tickまで72tick（1.44秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/crownstreamtail.txt)を[新規プロセスで3回](../games/sanctuary/crownstreamtail.json)再生し、全てHP4で完走。[通常速度](../games/sanctuary/crownstreamtail-normal.json)でも実測325.3638秒で記録4枠、区間タイム、ログが一致。無音の全編は16,260更新、325.20秒。再挑戦時に消える語り7か所のみ省いた版は14,505更新、290.10秒。
+
+- [第1形態](../games/sanctuary/crownstreamshot.json)は更新14,195の射撃を省き、14,198から36更新の間にミサイルへ持ち替えてネメシスへ戻す。5,811tickの経路より12tick早い4,106で撃破、残弾は27から24に減少。[第2形態](../games/sanctuary/crownstreamsecond.json)でミサイルの使用時間を短くし、4,698で撃破。次に持ち替えた時の残弾は9発。最後にミサイルを表示した時点の10発には、持ち替えと同時に消費した1発が含まれる。
+- [更新15,047の水平射撃](../games/sanctuary/crownstreamorbit.json)と[15,293の上撃ち](../games/sanctuary/crownstreamlast.json)で回転する目を全て破壊。最終形態への移行は5,131で5tick先行。[地上で右に走り始める時刻と折り返し](../games/sanctuary/crownstreamwalk.json)を変え、残弾7発で攻撃開始。[最後の持ち物画面の開閉](../games/sanctuary/crownstreamtail-search.json)を4回延ばして撃破。最終攻撃で3tick失い、通しで2tick短縮した。
+- [通常進行相当のセーブ](../games/sanctuary/crowntailcheck.json)は16,476更新で計時中の状態が一致。4か所の入力と前後2更新以内の入力を交換した625件で完走30件、同着6件。[未使用乱数338001〜338064](../games/sanctuary/crowntailseed.json)の固定入力は全件地下2階で死亡。落石へ適応すると地下3階63件、ヘヴィプレス15件、ボロス第1形態4件。新旧の第1形態入力で第2形態撃破は両方0件。乱数338045で装備操作中に死亡した際、適応再生だけが死亡後も進んだため、[死亡時に入力を終了するテスト](../games/sanctuary/driftdeath.py)で通常再生と同じ更新4,055で終了することを確認した。
 
 - [第1形態のミサイル連射](../games/sanctuary/crownstreamshot.json)で撃破を4,119から4,101tickに短縮できたが、残弾は27から22に減った。通しでは更新14,195の射撃を省き、14,198からミサイルを構え、[14,229でネメシスに戻す](../games/sanctuary/crownstreamstop.json)。4,118tickで倒し、残弾27。撃破を遅らせて下向き突進中に倒すと着地は22更新早まるが、Ballo1.tscのイベント900が撃破から350更新待つため、第2形態の開始は10更新遅れた。
 - [第2形態撃破後の水平射撃](../games/sanctuary/crownstreambat.json)を更新14,954に追加すると、回転する目を全て壊して5,136tickで最終形態に移行。更新15,947でミサイルに替え、16,035で最後の1発と同時にネメシスへ戻し、[16,044から持ち物画面の開閉を2回追加](../games/sanctuary/crownstreamburst-search.json)して撃破した。

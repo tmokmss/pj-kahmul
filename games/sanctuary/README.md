@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py crownstreamburst.txt
+python3 confirm.py crownstreamtail.txt
 ```
 
-全編は`.local/crownstreamburst.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/crownstreamburst.txt.repeat.mp4`。計時値と区間ごとの更新数は`crownstreamburst.json`、通常速度の実測値は`crownstreamburst-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/crownstreamtail.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/crownstreamtail.txt.repeat.mp4`。計時値と区間ごとの更新数は`crownstreamtail.json`、通常速度の実測値は`crownstreamtail-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -385,6 +385,13 @@ python3 crownstreamorbit.py
 python3 crownstreamlast.py
 python3 crownstreamwalk.py
 python3 crownstreamtail.py
+python3 crowntailcheck.py
+python3 crowntailseed.py
+python3 driftdeath.py
+python3 crowntailammo.py
+python3 crowntailcarry.py
+python3 crowntailsecond.py
+python3 crowntailodd.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

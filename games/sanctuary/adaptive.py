@@ -44,11 +44,16 @@ def live(prefix, choose, limit, seed=12345):
             if not line.startswith(b"@ "):
                 continue
             r = next(rows(line.decode()))
+            if not r[7]:
+                p.stdin.close()
+                if r[0] < start:
+                    prefix = pack(unpack(data[: 2 * r[0]]))
+                break
             if r[0] < start:
                 p.stdin.write(data[2 * r[0] : 2 * r[0] + 2])
                 p.stdin.flush()
                 continue
-            if not r[7] or len(actions) >= limit or not (k := choose(r, actions)):
+            if len(actions) >= limit or not (k := choose(r, actions)):
                 p.stdin.close()
                 break
             actions.append(k)

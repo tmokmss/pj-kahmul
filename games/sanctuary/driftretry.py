@@ -53,7 +53,8 @@ def retry(s, v, at):
     keys, end = live(compact(w), choose, 3900, s)
     z = encode(keys)
     a = list(rows(run(z, seed=s)))
-    assert keyboard(z) == z and a[-1][:15] == end[:15]
+    assert keyboard(z) == z, (s, at)
+    assert a[-1][:15] == end[:15], (s, at, len(z) // 2, a[-1][:15], end[:15])
     return z, a
 
 
@@ -63,7 +64,9 @@ def trial(s):
     record = [s, d[2]]
     for k, hit, x in switches(a, v):
         _w, b = retry(s, v, k)
-        record.append([k, hit, x, b[k + 219][:15], b[-1][:15]])
+        record.append(
+            [k, hit, x, b[k + 219][:15] if len(b) > k + 219 else None, b[-1][:15]]
+        )
     return record
 
 

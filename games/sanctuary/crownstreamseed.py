@@ -5,14 +5,14 @@ from pathlib import Path
 
 from driftcarry import trial as carry
 from flarewing import data, trial
-from orbitjetcheck import best as new
+from orbitjetcheck import best as previous
 from run import encode, rows, run
 
 v = encode(Path("crownstreamburst.txt").read_text())
 
 
-def compare(s):
-    fixed = [next(rows(run(w, False, seed=s)))[:17] for w in (new, v)]
+def compare(s, old=previous, target=v):
+    fixed = [next(rows(run(w, False, seed=s)))[:17] for w in (old, target)]
     r = carry(s)
     entry, _, press = r[4]
     out = [s, fixed, entry, press]
@@ -24,7 +24,7 @@ def compare(s):
     if not start:
         return out
     aligned = []
-    for w in (new, v):
+    for w in (old, target):
         z = keys[: 2 * start[0]] + w[2 * 14092 :]
         b = list(rows(run(z, seed=s)))
         assert b[start[0]] == start
