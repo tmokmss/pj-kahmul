@@ -413,6 +413,14 @@ python3 mesahurtshot.py
 python3 mesahurtjump.py
 python3 mesahurtchain.py
 python3 mesahurtexit.py
+python3 mesahurtrng.py
+python3 mesahurtrush.py
+python3 mesahurtpair.py
+python3 mesahurteye.py
+python3 mesahurtpress.py
+python3 mesahurtbat.py
+python3 mesahurtlift.py
+python3 mesahurtseed.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
