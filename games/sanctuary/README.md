@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py exitjump.txt
+python3 confirm.py trimsix.txt
 ```
 
-全編は`.local/exitjump.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/exitjump.txt.repeat.mp4`。計時値と区間ごとの更新数は`exitjump.json`、通常速度の実測値は`exitjump-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
+全編は`.local/trimsix.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/trimsix.txt.repeat.mp4`。計時値と区間ごとの更新数は`trimsix.json`、通常速度の実測値は`trimsix-normal.json`にある。下記は保存したボロス戦の入力からの再探索と、時刻・乱数を変えた比較。
 
 ```sh
 python3 orbitturn.py
@@ -24,6 +24,9 @@ python3 orbitreturncheck.py
 python3 exitfall.py
 python3 exitjump.py
 python3 exitjumpcheck.py
+python3 trimroute.py
+python3 trimstack.py
+python3 trimsixcheck.py
 ```
 
 以下は実験ごとの実行例。
