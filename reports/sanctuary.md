@@ -1,6 +1,14 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,901tick、1分58.02秒。目標の5,737tickまで164tick（3.28秒）。** 合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/rocksplice.txt)を[新規プロセス3回](../games/sanctuary/rocksplice.json)と[通常速度](../games/sanctuary/rocksplice-normal.json)で検証。入口前から15,900更新、入室後15,815更新、撃破時HP2。全編と再挑戦時の語り7か所だけを省いた録画を保存した。
+**正規保存5,895tick、1分57.90秒。目標の5,737tickまで158tick（3.16秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/orbitshift.txt)を入口前から撃破後の記録確定まで再生し、[新規プロセス3回](../games/sanctuary/orbitshift.json)で全て5,895tick、HP2。入口前から15,681更新、入室後15,596更新。[通常速度](../games/sanctuary/orbitshift-normal.json)でも5,895tick、実測313.7787秒。正規記録4枠と全編録画のログが一致した。
+
+- 地下2階出口でネメシスで敵を倒し、減速を8更新遅らせて足場を飛び越えた。[1,539件中190完走](../games/sanctuary/shaftcross-search.json)。地下3階にHP40で1tick早く入り、[5,900tick](../games/sanctuary/shaftcross-normal.json)。
+- 地下1階の横304のカプセルを撃つ時刻を2更新遅らせて左へ1更新早く跳び、[5,899tick](../games/sanctuary/capsuleturn-normal.json)。左噴射を離してすぐ下噴射にすると、次の縦穴でミサイルの経験値が5不足した。横噴射の直前に左を1更新増やすと必要な経験値を取得でき、[5,897tick](../games/sanctuary/capsulecoast-normal.json)。
+- ボロス戦で[照準1,470件](../games/sanctuary/orbitfront-search.json)を比較。撃っていない更新14,589だけ上入力を外すと、更新14,600の目のHPが948から944になった。破壊条件の900未満になる時刻が2更新早まり、ボロスが約3.66px左で停止。[最終戦の移動2,520件](../games/sanctuary/orbitshift-search.json)から8完走。[対照実験](../games/sanctuary/orbitshiftcheck.json)では上入力だけを戻すと撃破前に死亡。通常進行相当のセーブでも持ち替えとメニューを調整すると計時中の状態が一致した。
+
+未使用乱数270001〜270064で固定入力は全件地下2階で死亡。別に、基準からの位置差が12pxを超えるかHP30未満になったら落石と足場を見て操作する方式を[32件で選択](../games/sanctuary/orbitadapt-271001.json)。[新しい32件](../games/sanctuary/orbitadapt-272001.json)のうち29件で地下3階に到達し、最初の爆弾を起動した。[回復を入室HPで前倒しした別の32件](../games/sanctuary/orbitheal.json)は地下3階に入った24件のうち23件で生存時間が延びたが、完走はなかった。
+
+以前の記録は5,901tick、1分58.02秒。 合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/rocksplice.txt)を[新規プロセス3回](../games/sanctuary/rocksplice.json)と[通常速度](../games/sanctuary/rocksplice-normal.json)で検証。入口前から15,900更新、入室後15,815更新、撃破時HP2。全編と再挑戦時の語り7か所だけを省いた録画を保存した。
 
 地下3階で噴射開始と武器切り替えを調整して爆弾を早く起動し、待機を2更新削って[5,906tick](../games/sanctuary/pairedcoast-normal.json)。さらに終盤の2発を調整し、待機を計3更新削って[5,905tick](../games/sanctuary/mesatwin-normal.json)。この入力を基準に[別の武器構成](#武器と区間記録)を比較した。
 

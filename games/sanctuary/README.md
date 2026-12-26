@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py rocksplice.txt
+python3 confirm.py orbitshift.txt
 ```
 
-全編は`.local/rocksplice.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/rocksplice.txt.repeat.mp4`。計時値と区間ごとの更新数は`rocksplice.json`、通常速度の実測値は`rocksplice-normal.json`にある。
+全編は`.local/orbitshift.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/orbitshift.txt.repeat.mp4`。計時値と区間ごとの更新数は`orbitshift.json`、通常速度の実測値は`orbitshift-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -58,6 +58,19 @@ python3 mesatwincheck.py
 python3 flatrock.py
 python3 rocksplice.py
 python3 rocksplicecheck.py
+python3 shaftcross.py
+python3 shaftcrosscheck.py
+python3 capsuleturn.py
+python3 capsulecatch.py
+python3 capsulecoast.py
+python3 capsulecoastcheck.py
+python3 orbitrear.py
+python3 orbitfront.py
+python3 orbittrim.py
+python3 orbitshiftcheck.py
+python3 orbitadapt.py
+python3 orbitheal.py
+python3 curlyoffset.py
 python3 weaponroutes.py
 python3 floorarms.py
 python3 bubblepath.py
