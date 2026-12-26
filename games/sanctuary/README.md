@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pulsefinish.txt
+python3 confirm.py driftbrake.txt
 ```
 
-全編は`.local/pulsefinish.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pulsefinish.txt.repeat.mp4`。計時値と区間ごとの更新数は`pulsefinish.json`、通常速度の実測値は`pulsefinish-normal.json`にある。
+全編は`.local/driftbrake.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/driftbrake.txt.repeat.mp4`。計時値と区間ごとの更新数は`driftbrake.json`、通常速度の実測値は`driftbrake-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -266,6 +266,18 @@ python3 pulsewing.py
 python3 pulsewingcheck.py
 python3 pulsevolley.py
 python3 pulsevolleycheck.py
+python3 driftlift.py
+python3 driftrock.py
+python3 driftrockjoin.py
+python3 driftrockcheck.py
+python3 drifttolerance.py
+python3 driftvault.py
+python3 driftbrake.py
+python3 driftbrakecheck.py
+python3 driftretry.py
+python3 driftpair.py
+python3 driftcarry.py
+python3 driftpass.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

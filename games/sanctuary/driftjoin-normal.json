@@ -1,0 +1,106 @@
+{
+  "file": "driftjoin.txt",
+  "fast": false,
+  "ticks": 5836,
+  "seconds": 116.72,
+  "passed": true,
+  "updates": 16064,
+  "from_entry": 15979,
+  "input_sha256": "ae209155457e2ca0fe13ded7f29cf33542eaf2f2a5e7489bf296ed19cf24fbe7",
+  "trace_sha256": "ad68a5f323a8c8ff451ad32af9ceb67c78ab9d1659e3b1150a6aa87e45437f26",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2236,
+      762,
+      50
+    ],
+    "hell3": [
+      6801,
+      1566,
+      40
+    ],
+    "heavy_press": [
+      10780,
+      3327,
+      34
+    ],
+    "press_defeated": [
+      11166,
+      3449,
+      24
+    ],
+    "hell42": [
+      11382,
+      3602,
+      24
+    ],
+    "passage": [
+      11943,
+      3651,
+      24
+    ],
+    "ballos": [
+      12500,
+      3839,
+      24
+    ],
+    "form1_defeated": [
+      14106,
+      4141,
+      21
+    ],
+    "form2_defeated": [
+      14692,
+      4727,
+      21
+    ],
+    "eyes": [
+      14942,
+      4977,
+      21
+    ],
+    "eyes_defeated": [
+      15126,
+      5161,
+      4
+    ],
+    "final": [
+      15772,
+      5805,
+      2
+    ],
+    "defeated": [
+      15858,
+      5836,
+      2
+    ],
+    "saved": [
+      16064,
+      5836,
+      2
+    ]
+  },
+  "wall_seconds": 321.4338,
+  "rec": [
+    5836,
+    5836,
+    5836,
+    5836
+  ],
+  "runs": [
+    [
+      5836,
+      321.4338
+    ]
+  ]
+}

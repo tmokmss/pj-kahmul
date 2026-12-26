@@ -18,6 +18,10 @@ from select_run import compact
 
 def prepare(s):
     d, keys = crossing((s, 0, 11))
+    return approach(s, d, keys)
+
+
+def approach(s, d, keys):
     if d[2][1] != 82:
         return d, None
     z = keys + adapt(d[2], (36, 1, 1, 8))
