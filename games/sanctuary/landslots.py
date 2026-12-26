@@ -20,6 +20,11 @@ if __name__ == "__main__":
         )
     }
     cases["coverend"] = run.encode(Path("coverend.txt").read_text())[: 2 * 13068]
+    rooms = {
+        name: run.encode(Path(name + ".txt").read_text())
+        for name in ("coverend", "landend", "wallend", "volleyfinish")
+    }
+    cases.update({"room_" + name: v for name, v in rooms.items()})
     refs = {i: run.run(v) for i, v in cases.items()}
     with TemporaryDirectory(dir=".local") as tmp:
         folder = Path(tmp).resolve() / "engine"
@@ -47,6 +52,10 @@ if __name__ == "__main__":
             s.replace(
                 key,
                 """
+        if matches!(npc.npc_type,342|346|348) {
+            let free=|end:usize|self.npcs[min_id as usize..end].iter().filter(|slot|slot.0.try_borrow().is_ok_and(|n|!n.cond.alive())).count();
+            println!("ROOM {} {} {} {}",npc.npc_type,min_id,free(npc_len),free(256.max(min_id as usize)));
+        }
         if npc.npc_type==325 {
             let mut counts=std::collections::BTreeMap::new();
             let (mut free,mut occupied,mut borrowed)=(0,0,0);
@@ -80,13 +89,26 @@ if __name__ == "__main__":
         old = run.exe
         run.exe = folder / "target/release/doukutsu-rs"
         out = {}
+        logs = {}
         try:
             for i, v in cases.items():
                 lines = run.run(v).splitlines(True)
                 assert (
-                    "".join(l for l in lines if not l.startswith(("SPACE ", "SLOTS ")))
+                    "".join(
+                        l
+                        for l in lines
+                        if not l.startswith(("SPACE ", "SLOTS ", "ROOM "))
+                    )
                     == refs[i]
                 )
+                if i.startswith("room_"):
+                    logs[i[5:]] = [
+                        list(map(int, line.split()[1:]))
+                        for line in lines
+                        if line.startswith("ROOM ")
+                    ]
+                    assert sum(r[0] == 342 for r in logs[i[5:]]) == 8
+                    continue
                 (line,) = [l for l in lines if l.startswith("SLOTS ")]
                 import ast
 
@@ -105,4 +127,5 @@ if __name__ == "__main__":
                 print(i, ok, sum(out[i][1].values()), flush=True)
         finally:
             run.exe = old
+        Path("coverslots.json").write_text(json.dumps(logs) + "\n")
         Path("landslots.json").write_text(json.dumps(out, separators=(",", ":")) + "\n")

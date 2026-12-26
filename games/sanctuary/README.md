@@ -574,6 +574,11 @@ python3 landbolt.py
 python3 landslots.py
 python3 landcover.py
 python3 covercheck.py
+python3 coverburst.py
+python3 coverexit.py
+python3 coverflight.py
+python3 coverrock.py
+python3 coverdive.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
