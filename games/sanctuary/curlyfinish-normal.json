@@ -1,0 +1,106 @@
+{
+  "file": "curlyfinish.txt",
+  "fast": false,
+  "ticks": 5790,
+  "seconds": 115.8,
+  "passed": true,
+  "updates": 18077,
+  "from_entry": 17992,
+  "input_sha256": "f2ed2ece23a48963c65ef73e6fa9b835a0716f20ae20cf212663cb6ec59cc97c",
+  "trace_sha256": "50e9688f177cbebd5135d2ededca8a72e3d629e9acab30466e17cc4dec422bfc",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      3740,
+      754,
+      50
+    ],
+    "hell3": [
+      8309,
+      1557,
+      40
+    ],
+    "heavy_press": [
+      12694,
+      3290,
+      22
+    ],
+    "press_defeated": [
+      13108,
+      3411,
+      22
+    ],
+    "hell42": [
+      13324,
+      3564,
+      22
+    ],
+    "passage": [
+      13885,
+      3613,
+      22
+    ],
+    "ballos": [
+      14442,
+      3801,
+      22
+    ],
+    "form1_defeated": [
+      16033,
+      4088,
+      19
+    ],
+    "form2_defeated": [
+      16693,
+      4676,
+      19
+    ],
+    "eyes": [
+      16943,
+      4926,
+      19
+    ],
+    "eyes_defeated": [
+      17128,
+      5111,
+      4
+    ],
+    "final": [
+      17774,
+      5755,
+      2
+    ],
+    "defeated": [
+      17876,
+      5790,
+      2
+    ],
+    "saved": [
+      18077,
+      5790,
+      2
+    ]
+  },
+  "wall_seconds": 362.0576,
+  "rec": [
+    5790,
+    5790,
+    5790,
+    5790
+  ],
+  "runs": [
+    [
+      5790,
+      362.0576
+    ]
+  ]
+}

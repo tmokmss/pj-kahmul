@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,791tick、1分55.82秒。目標の5,737tickまで54tick（1.08秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/curlypulse.txt)を[新規プロセスで3回](../games/sanctuary/curlypulse.json)再生し、全てHP2で完走。[通常進行相当のセーブ](../games/sanctuary/curlypulsecheck.json)でも同記録。[通常速度](../games/sanctuary/curlypulse-normal.json)は実測360.2529秒で、記録4枠が全て5,791。高速再生と通常速度と録画のログが一致した。
+**正規保存5,790tick、1分55.80秒。目標の5,737tickまで53tick（1.06秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/curlyfinish.txt)を[新規プロセスで3回](../games/sanctuary/curlyfinish.json)再生し全てHP2で正規保存。[通常進行相当のセーブ](../games/sanctuary/curlyfinishcheck.json)も同記録。[通常速度](../games/sanctuary/curlyfinish-normal.json)の実測は362.0576秒。記録4枠が一致し、高速・通常速度・録画のログも一致した。無音の全編は361.90秒、再挑戦時の語り7か所だけを除いた版は326.80秒。
+
+- 第2形態で持ち物画面の開閉を挟み、左右の向きを変えながら連射すると4tick先行した。回転する目が出る前に[30更新だけ射撃を止めた](../games/sanctuary/curlyspawn.json)ところ、グリーンデビルに触れて無敵になった直後にHPが16から18に回復した。回復と無敵が両立したのは1,237件中1件。ボロスとの接触で14ダメージを受けてもHP4が残る。
+- [上噴射中の照準と右噴射の開始を調整](../games/sanctuary/curlyturn.json)し、回転する目を5,111tickで破壊。ここで先行は2tick。最終形態に入る前に[右へ5更新入力](../games/sanctuary/curlyrange.json)して射撃位置を合わせ、1tickの先行を維持して完走した。実時間は前記録より動画で1.80秒長い。
+- [射撃休止の開始、上噴射の開始、最後の右入力を各±2更新](../games/sanctuary/curlyfinishwindow.json)動かした125通り中10完走、同記録は4件。全て上噴射の開始は同じで、人力での再現は難しい。乱数351001〜351064の固定入力は新旧とも全件地下2階で死亡。既存の適応操作でヘヴィプレス開戦20件、ボロス戦の操作を合わせられた11件中、第2形態撃破は新旧とも0件。別乱数での短縮は確認できなかった。
+
+**前記録5,791tick、1分55.82秒。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/curlypulse.txt)を[新規プロセスで3回](../games/sanctuary/curlypulse.json)再生し、全てHP2で完走。[通常進行相当のセーブ](../games/sanctuary/curlypulsecheck.json)でも同記録。[通常速度](../games/sanctuary/curlypulse-normal.json)は実測360.2529秒で、記録4枠が全て5,791。高速再生と通常速度と録画のログが一致した。
 
 - 地下1階の最後の縦穴で、段差に着地して燃料を補給する操作を省いた。右噴射を1更新だけ行い、そのまま持ち物を開いてブースターを外すと、右の速度が毎更新約3pxのまま落下する。[着脱1回](../games/sanctuary/curlyfall.json)では90件全滅。燃料11から計8回着脱し、再装備後4更新ごとに右噴射して落下速度を0に戻すと棘を越えられた。着地後に左を1更新押し、カーリーを拾って地下2階に762→754tickで入った。[296通り中6件](../games/sanctuary/curlypulse-search.json)が5,791tick。
 - メニュー中は計時が止まる。全編は18,005更新（360.10秒）で従来より30.08秒長い。再挑戦で消える語り7か所だけを省くと16,250更新（325秒）。[着脱7回の入力](../games/sanctuary/curlyseven.txt)なら同記録でさらに216更新短い。[操作を1か所ずつ変更](../games/sanctuary/curlywindow.json)すると7回版は31件中0件、8回版は35件中14件が完走した。初回の噴射を1更新早めるとどちらも死亡し、人力での実用性は低い。
