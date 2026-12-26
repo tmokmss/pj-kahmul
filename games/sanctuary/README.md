@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pressstock.txt
+python3 confirm.py shaftrejoin.txt
 ```
 
-全編は`.local/pressstock.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressstock.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressstock.json`、通常速度の実測値は`pressstock-normal.json`にある。
+全編は`.local/shaftrejoin.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/shaftrejoin.txt.repeat.mp4`。計時値と区間ごとの更新数は`shaftrejoin.json`、通常速度の実測値は`shaftrejoin-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -209,6 +209,26 @@ python3 mesahold.py
 python3 mesabrace.py
 python3 mesaholdcheck.py
 python3 mesahp.py
+python3 crownside.py
+python3 crownpause.py
+python3 crownpausecheck.py
+python3 crownburst.py
+python3 crowncast.py
+python3 crowneye.py
+python3 crownearly.py
+python3 crownfour.py
+python3 crownfourcheck.py
+python3 crownshort.py
+python3 crownshortcheck.py
+python3 crownshaft.py
+python3 shaftcatch.py
+python3 shaftair.py
+python3 shaftrejoin.py
+python3 shaftrejoincheck.py
+python3 shaftxp.py
+python3 shaftwait.py
+python3 shaftadapt.py
+python3 shaftrock.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

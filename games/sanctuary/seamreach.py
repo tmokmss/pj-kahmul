@@ -23,7 +23,7 @@ def collide(x, y, terrain=grid):
     col, row = x // 32, y // 32
     ys = {y}
     for a, b in [(col, row), (col + 1, row), (col, row + 1), (col + 1, row + 1)]:
-        attr = tiles[terrain[160 * b + a]] if b < 16 else 0
+        attr = tiles[terrain[160 * b + a]] if b < len(terrain) // 160 else 0
         if attr in (0, 64, 66):
             continue
         dx = x - 32 * a
