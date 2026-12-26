@@ -1,0 +1,106 @@
+{
+  "file": "ledgefast.txt",
+  "fast": false,
+  "ticks": 5761,
+  "seconds": 115.22,
+  "passed": true,
+  "updates": 18019,
+  "from_entry": 17934,
+  "input_sha256": "05a91b2f43ecb0e1e0917cf6e733ab553e6ffcc7222f4ff8651c290a30abbe65",
+  "trace_sha256": "806e663ba6c5da9ffe2a6630eda040a51b0da06add72abe95dde300c0d0f1e57",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      3735,
+      747,
+      50
+    ],
+    "hell3": [
+      8303,
+      1548,
+      40
+    ],
+    "heavy_press": [
+      12680,
+      3273,
+      22
+    ],
+    "press_defeated": [
+      13057,
+      3392,
+      22
+    ],
+    "hell42": [
+      13273,
+      3545,
+      22
+    ],
+    "passage": [
+      13834,
+      3594,
+      22
+    ],
+    "ballos": [
+      14393,
+      3780,
+      22
+    ],
+    "form1_defeated": [
+      15983,
+      4066,
+      19
+    ],
+    "form2_defeated": [
+      16634,
+      4651,
+      19
+    ],
+    "eyes": [
+      16884,
+      4901,
+      19
+    ],
+    "eyes_defeated": [
+      17075,
+      5086,
+      4
+    ],
+    "final": [
+      17723,
+      5730,
+      2
+    ],
+    "defeated": [
+      17817,
+      5761,
+      2
+    ],
+    "saved": [
+      18019,
+      5761,
+      2
+    ]
+  },
+  "wall_seconds": 360.5265,
+  "rec": [
+    5761,
+    5761,
+    5761,
+    5761
+  ],
+  "runs": [
+    [
+      5761,
+      360.5265
+    ]
+  ]
+}
