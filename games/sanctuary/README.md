@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pressglide.txt
+python3 confirm.py turnearly.txt
 ```
 
-全編は`.local/pressglide.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressglide.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressglide.json`、通常速度の実測値は`pressglide-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/turnearly.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/turnearly.txt.repeat.mp4`。計時値と区間ごとの更新数は`turnearly.json`、通常速度の実測値は`turnearly-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -681,6 +681,15 @@ python3 gatephase.py
 python3 gatedip.py
 python3 gateaudit.py
 python3 gatecrest.py
+python3 turnpulse.py
+python3 turndive.py
+python3 turnearly.py
+python3 confirm.py turnearly.txt
+python3 turnearlycheck.py
+python3 cornerdrive.py
+python3 shaftkick.py
+python3 turnlimits.py
+python3 turnadapt.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py

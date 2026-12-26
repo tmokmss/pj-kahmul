@@ -7,6 +7,8 @@ from ledgestone import Path, ThreadPoolExecutor, json, keyboard, rows, run
 
 
 def crossing(seed, near, v, ref, buttons):
+    entry = next(p[0] for p in ref if p[1] == 81)
+    exit_frame = next(p[0] for p in ref if p[1] == 82)
     start = None
 
     def choose(p, actions):
@@ -28,22 +30,22 @@ def crossing(seed, near, v, ref, buttons):
             and p[-1].startswith("Ended")
             and (
                 danger
-                or i >= 8303
+                or i >= exit_frame
                 or p[7] < 30
                 or max(abs(p[j] - ref[i][j]) for j in [3, 4]) > 6144
             )
         ):
             start = i
-        if start is None and i < 8303:
+        if start is None and i < exit_frame:
             return buttons[i]
         return unpack(keyboard(encode(cross(p, actions))))[0]
 
-    keys, r = live(compact(v[:7470]), choose, 6000, seed)
+    keys, r = live(compact(v[: 2 * entry]), choose, 6000, seed)
     w = encode(keys)
     assert keyboard(w) == w
     assert next(rows(run(w, False, seed=seed)))[:15] == r[:15]
-    if seed == 12345:
-        assert start is None and w == v[:16606]
+    if seed == 12345 and near == 0:
+        assert start is None and w == v[: 2 * exit_frame]
     return start, w, r
 
 
@@ -53,7 +55,8 @@ def trial(seed, near, paths):
         start, w, r = crossing(seed, near, v, ref, buttons)
         end = None
         if r[1] == 82:
-            end = next(rows(run(w + v[16606:], False, seed=seed)))[:17]
+            exit_frame = next(p[0] for p in ref if p[1] == 82)
+            end = next(rows(run(w + v[2 * exit_frame :], False, seed=seed)))[:17]
         result.append([start, r[:15], end])
     return [seed, result]
 
