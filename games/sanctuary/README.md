@@ -675,6 +675,12 @@ python3 pressglidecheck.py
 python3 eyebridge.py
 python3 pressglidehits.py
 python3 pressbend.py
+python3 gatevolley.py
+python3 gateburst.py
+python3 gatephase.py
+python3 gatedip.py
+python3 gateaudit.py
+python3 gatecrest.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
