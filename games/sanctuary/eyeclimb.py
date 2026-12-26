@@ -1,4 +1,4 @@
-from eyeclose import (
+from eyevolley import (
     Path,
     ThreadPoolExecutor,
     close,
@@ -11,7 +11,7 @@ from eyeclose import (
 )
 
 paths = {}
-for _, _, t, ammo, q, p, _ in json.loads(Path("eyeclose.json").read_text()):
+for _, _, t, ammo, q, p, _ in json.loads(Path("eyevolley.json").read_text()):
     if ammo == -10 and t not in paths:
         paths[t] = close(q)[: 2 * p[0]] + fast[33266:]
 

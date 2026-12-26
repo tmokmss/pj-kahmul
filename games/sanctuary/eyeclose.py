@@ -1,48 +1,51 @@
-from eyefront import (
-    Path,
-    ThreadPoolExecutor,
-    fast,
-    front,
-    json,
-    keyboard,
-    product,
-    rows,
-    run,
-)
+import json
+from concurrent.futures import ThreadPoolExecutor
+from itertools import product
+from pathlib import Path
 
-base = front((16488, 2, 2, 16496))
+from keymap import keyboard
+from pulseverify import winner
+from run import rows, run
+from select_run import compact
 
 
-def close(q):
-    swap, mask = q
-    w = bytearray(base)
-    w[2 * 16617 + 1] &= 253
-    w[2 * swap + 1] |= 2
-    for j in range(7):
-        w[2 * (16605 + 3 * j)] = 161 + (mask >> j & 1)
-    assert keyboard(w) == w
-    return w
+def change(q):
+    swap, n, d, i = q
+    z = bytearray(winner)
+    z[2 * 14481 + 1] &= 253
+    z[2 * swap + 1] |= 2
+    for k in range(i, i + n):
+        z[2 * k] = (z[2 * k] & 192) | d
+    assert keyboard(z) == z
+    return bytes(z)
 
 
 def test(q):
-    w = close(q)
-    r = next(rows(run(w[: 2 * 16630], False)))
-    if r[16] != 222 and r[15] != 0:
+    z = change(q)
+    r = next(rows(run(z[:29060], False)))
+    if r[16] != 222:
         return
-    a = list(rows(run(w[: 2 * 16631])))
-    t = next((p for p in a[16533:] if p[-1].startswith("Running(1000,")), None)
-    if not t or t[11] != 12:
-        return
-    ammo = next(p[14] for p in reversed(a[: t[0] + 1]) if p[11] == 10)
-    v = w[: 2 * t[0]] + fast[2 * 16633 :]
-    assert keyboard(v) == v
-    p = next(rows(run(v, False)))
-    return [p[1] != 91, p[2], t[2], -ammo, q, t[:17], p[:17]]
+    result = []
+    if r[15] < 1184:
+        a = list(rows(run(z).split("@ 14440 ", 1)[1]))
+        start = next(k for k, t in enumerate(a) if t[16] == 222)
+        result = [a[start][2], [t[15] for t in a[start : start + 5]], a[-1][:16]]
+    return [r[15], q, result]
 
 
 if __name__ == "__main__":
-    jobs = list(product(range(16602, 16624, 3), range(128)))
-    with ThreadPoolExecutor(5) as pool:
+    assert change((14481, 0, 0, 14490)) == winner
+    jobs = list(
+        product(
+            range(14475, 14490, 2), [2, 5, 10, 18], [1, 2, 4, 8], range(14484, 14502, 3)
+        )
+    )
+    with ThreadPoolExecutor(2) as pool:
         out = sorted(filter(None, pool.map(test, jobs)))
-    print(len(jobs), len(out), sum(not r[0] for r in out), out[:1])
-    Path("eyeclose.json").write_text(json.dumps(out) + "\n")
+    print(len(jobs), len(out), sum(bool(x[2]) for x in out), out[:1])
+    Path("eyeclose-search.json").write_text(json.dumps(out) + "\n")
+    full = [x for x in out if x[2] and x[2][-1][1] == 91 and x[2][-1][2] < 5872]
+    if full:
+        Path("eyeclose.txt").write_text(
+            compact(change(min(full, key=lambda x: x[2][-1][2])[1]))
+        )
