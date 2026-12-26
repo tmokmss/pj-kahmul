@@ -137,6 +137,16 @@ python3 eyeclose.py
 python3 eyelinger.py
 python3 eyeproof.py
 python3 eyealign.py
+python3 eyeascent.py
+python3 eyedevil.py
+python3 eyelevel.py
+python3 eyesave.py
+python3 verify.py eyesave20.txt
+python3 verify.py eyesave24.txt
+python3 eyedelta.py
+python3 eyeweave.py
+python3 eyeprime.py
+python3 eyecrossfire.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
