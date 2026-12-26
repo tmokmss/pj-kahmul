@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py orderend.txt
+python3 confirm.py wallpass.txt
 ```
 
-全編は`.local/orderend.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/orderend.txt.repeat.mp4`。計時値と区間ごとの更新数は`orderend.json`、通常速度の実測値は`orderend-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/wallpass.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/wallpass.txt.repeat.mp4`。計時値と区間ごとの更新数は`wallpass.json`、通常速度の実測値は`wallpass-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -526,6 +526,23 @@ python3 gazeorder.py
 python3 ordercontrol.py
 python3 ordercheck.py
 python3 orderroom.py
+python3 orderarc.py
+python3 orderflight.py
+python3 orderdouble.py
+python3 orderheight.py
+python3 orderspeed.py
+python3 orderoffset.py
+python3 ordertriple.py
+python3 orderangle.py
+python3 orderdrop.py
+python3 dropcheck.py
+python3 dropwallalign.py
+python3 dropevade.py
+python3 dropturn.py
+python3 dropjoin.py
+python3 wallcheck.py
+python3 wallpress.py
+python3 wallfuel.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
