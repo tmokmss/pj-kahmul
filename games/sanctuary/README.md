@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py pressbute.txt
+python3 confirm.py pressglide.txt
 ```
 
-全編は`.local/pressbute.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressbute.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressbute.json`、通常速度の実測値は`pressbute-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
+全編は`.local/pressglide.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/pressglide.txt.repeat.mp4`。計時値と区間ごとの更新数は`pressglide.json`、通常速度の実測値は`pressglide-normal.json`にある。別乱数での再走には`flareup.txt`を使う。検証と録画はこの入力だけ乱数329030、それ以外は12345で実行する。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -666,6 +666,15 @@ python3 pressbute.py
 python3 confirm.py pressbute.txt
 python3 pressbutecheck.py
 python3 presscrosshits.py
+python3 presslift.py
+python3 presspivot.py
+python3 pressfloat.py
+python3 pressglide.py
+python3 confirm.py pressglide.txt
+python3 pressglidecheck.py
+python3 eyebridge.py
+python3 pressglidehits.py
+python3 pressbend.py
 python3 ridgeadapt.py
 python3 ridgefuel.py
 python3 weaponroutes.py
