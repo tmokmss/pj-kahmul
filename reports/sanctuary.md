@@ -1,6 +1,20 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,881tick、1分57.62秒。目標の5,737tickまで144tick（2.88秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/butelink.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/butelink.json)再生し、全てHP2、残弾1で完走。入口前から15,880更新、入室後15,795更新。[通常速度](../games/sanctuary/butelink-normal.json)でも4枠全て5,881tick、実測317.7499秒。全編の描画ログが一致。無音録画は50fpsで317.60秒、再挑戦時の語り7か所を省いた版は282.50秒。
+**正規保存5,872tick、1分57.44秒。目標の5,737tickまで135tick（2.70秒）。** doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/ridgepulse.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/ridgepulse.json)再生し、3回とも5,872tick、HP2、残弾1で完走。入口前から15,871更新、入室後15,786更新。[通常速度](../games/sanctuary/ridgepulse-normal.json)でも正規保存4枠全て5,872tick、実測317.5828秒。全編の描画ログと一致。無音録画は50fpsで317.42秒、再挑戦時に消える語り7か所のみ省いた版は282.32秒。
+
+- 地下1階で操作開始直後に下噴射し、左噴射を早める。[下噴射を長く保つ6,968件](../games/sanctuary/ridgedrop-search.json)は途中条件を満たした34件が全て失敗。燃料が22まで減った例では上昇中に燃料が尽きた。[早く離す2,288件](../games/sanctuary/ridgepulse-search.json)では途中条件を緩め、44件を通して33件が完走。更新219から2更新だけ下噴射すると、離しても縦速度1,535を維持し、左噴射と装備解除後も燃料が44残る。地下2階への入室は770→765tick。
+- [対照実験](../games/sanctuary/pulseverify.json)で下噴射を省く、または左噴射を元の時刻に戻すといずれも地下1階で死亡。地下2階の入室後から記録確定まで、5更新ずらして比較した座標・速度・HP・装備中の武器・ボス状態・ゲーム乱数は一致した。通常進行相当のセーブでもメニューを調整し16,071更新で同タイム。下噴射の開始位置、長さ、左噴射開始を各5通りに変えると125件中4件完走。人力の成功率は不明。未使用乱数288001〜288064の固定入力は新旧とも全件地下2階で死亡した。
+
+- 地下2階で位置・HPに応じて操作し、地下3階の入室時に燃料が14以上なら着地を省く。[分岐を決めた64件](../games/sanctuary/ridgeadapt.json)とは別の[未使用乱数290001〜290064](../games/sanctuary/ridgefuel.json)で比較した。地下3階に進んだ50件のうち、3個目の爆弾を入室から547tick以内に起動したのは着地あり34件、常に着地省略10件、燃料で分岐34件。分岐した場合の34件中9件が543tickで起動。区間比較に限り、14が最低限の燃料とは断定できない。
+- ボロスは第二形態でHP0になった直後に[HPが1,200に戻る](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/boss/ballos.rs#L1632)。[目が閉じ始めてから2更新](https://github.com/doukutsu-rs/doukutsu-rs/blob/da78c397a384647d42bf2040ccb217b2bb1c4a83/src/game/npc/boss/ballos.rs#L2036)は攻撃が通る。[持ち替え・照準768件](../games/sanctuary/eyeclose-search.json)で観測した最低HPは1,184。[直前の連射に持ち物画面を挟む540件](../games/sanctuary/eyelinger-search.json)では2件でHP1,176まで削れた。[再現入力](../games/sanctuary/eyeproof.txt)と[比較ログ](../games/sanctuary/eyeproof.json)ではHP0→1,188→1,176となり、回転開始まで維持。5,178tickで死亡したため最速入力には含めていない。
+
+以前の記録は5,877tick、1分57.54秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/ridgepair.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/ridgepair.json)再生し、全てHP2、残弾1で完走。入口前から15,876更新、入室後15,791更新。[通常速度](../games/sanctuary/ridgepair-normal.json)でも全更新一致、実測317.6541秒。無音録画は全編317.52秒、語りのみ省略282.42秒。
+
+- [上噴射とミサイル射撃1,368件](../games/sanctuary/ridgefire-search.json)では地下3階最初の爆弾の起動は従来の1,798tickが最速だった。地下3階の操作開始時には前の階から燃料が35残り、まだ空中にいる。着地後に跳び直す4更新を省き、すぐ左に噴射すると1,794tickで起動した。
+- 着地を省くだけでは5個目の起動が1tick遅れた。[手前の射撃336件](../games/sanctuary/ridgeentry-search.json)と[次の連射とミサイル864件](../games/sanctuary/ridgepair-search.json)から、従来の入力位置9,132と9,366の射撃だけを省いた。爆弾7個全ての起動が4tick早まり、ヘヴィプレス撃破は3,485tick、ボロス部屋への入室は3,876tick。
+- [8通りの対照実験](../games/sanctuary/ridgeverify.json)では着地を省いた4件のうち、射撃も2回省いた1件だけが完走。通常進行相当のセーブでもメニューを調整し16,076更新で同タイム。着地前の左噴射と射撃を休む2か所を各±2更新ずらすと125件中1完走。人力での成功率は不明。未使用乱数287001〜287064では新旧の固定入力とも全件地下2階で死亡した。
+
+以前の記録は5,881tick、1分57.62秒。 doukutsu-rsの50Hz計測版で合成初期状態G、乱数12345、落石あり。[通し入力](../games/sanctuary/butelink.txt)を入口前から記録確定まで[新規プロセスで3回](../games/sanctuary/butelink.json)再生し、全てHP2、残弾1で完走。入口前から15,880更新、入室後15,795更新。[通常速度](../games/sanctuary/butelink-normal.json)でも4枠全て5,881tick、実測317.7499秒。全編の描画ログが一致。無音録画は50fpsで317.60秒、再挑戦時の語り7か所を省いた版は282.50秒。
 
 - 地下3階でネメシスからスーパーミサイルへの切替と2射の時刻を変更。横864、672の爆弾をそれぞれ1、3tick早く起動し、待機を2更新削った。次の爆弾2個は[高さを変えた900件](../games/sanctuary/buteheight-search.json)で奥が起動せず、[高さと射撃を変えた960件](../games/sanctuary/buteangle-search.json)では4件起動したが、最速でも従来より4tick遅れた。
 - [手前の連射を休む1,200件](../games/sanctuary/buterng-search.json)のうち、従来の入力位置9,718から4更新休み、9,765と9,785で撃つと、横368と336の起動は3,010→3,009、3,022→3,021tick。休止だけを戻すと奥は3,278tick。[ヘヴィプレス前の連射を変えた592件](../games/sanctuary/butepress-search.json)から24更新休む入力を選び、撃破後に無入力を1更新追加。撃破は3,490→3,489tickで、ボロス入室も3,881→3,880tick。

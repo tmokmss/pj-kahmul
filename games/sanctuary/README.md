@@ -8,10 +8,10 @@
 sh setup.sh
 sh movie-setup.sh
 python3 profile.py G
-python3 confirm.py butelink.txt
+python3 confirm.py ridgepulse.txt
 ```
 
-全編は`.local/butelink.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/butelink.txt.repeat.mp4`。計時値と区間ごとの更新数は`butelink.json`、通常速度の実測値は`butelink-normal.json`にある。
+全編は`.local/ridgepulse.txt.mp4`、再挑戦時に消える語り7か所のみ省いた版は`.local/ridgepulse.txt.repeat.mp4`。計時値と区間ごとの更新数は`ridgepulse.json`、通常速度の実測値は`ridgepulse-normal.json`にある。
 
 [通常進行相当のセーブの検証](../../reports/sanctuary-start.md)は、原作データから所持品とフラグを生成し、小屋の扉から通常入力でセーブする。次のコマンドはGを上書きしない。storyで始まる入力は小屋で保存した `.local/story/door.dat` を使用する。
 
@@ -125,6 +125,20 @@ python3 buteup.py
 python3 buteback.py
 python3 buteholdout.py
 python3 butehop.py
+python3 ridgefire.py
+python3 ridgeentry.py
+python3 ridgeshot.py
+python3 ridgepair.py
+python3 ridgeverify.py
+python3 ridgedrop.py
+python3 ridgepulse.py
+python3 pulseverify.py
+python3 eyeclose.py
+python3 eyelinger.py
+python3 eyeproof.py
+python3 eyealign.py
+python3 ridgeadapt.py
+python3 ridgefuel.py
 python3 weaponroutes.py
 python3 floorarms.py
 python3 bubblepath.py
