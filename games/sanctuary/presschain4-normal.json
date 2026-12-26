@@ -1,0 +1,106 @@
+{
+  "file": "presschain4.txt",
+  "fast": false,
+  "ticks": 5852,
+  "seconds": 117.04,
+  "passed": true,
+  "updates": 15865,
+  "from_entry": 15780,
+  "input_sha256": "e5c1e5cdf5a0c5390fc85e28b54e0761a0942bf5d333668b5f2b9b4ddbbaf5cb",
+  "trace_sha256": "29a7c49decdfb00924ef3a361deef7c61c4039d209576d0b5ef88d798a83e301",
+  "splits": {
+    "entry": [
+      85,
+      0,
+      50
+    ],
+    "start": [
+      216,
+      1,
+      50
+    ],
+    "hell2": [
+      2239,
+      765,
+      50
+    ],
+    "hell3": [
+      6592,
+      1570,
+      40
+    ],
+    "heavy_press": [
+      10570,
+      3332,
+      34
+    ],
+    "press_defeated": [
+      10977,
+      3461,
+      24
+    ],
+    "hell42": [
+      11193,
+      3614,
+      24
+    ],
+    "passage": [
+      11754,
+      3663,
+      24
+    ],
+    "ballos": [
+      12311,
+      3851,
+      24
+    ],
+    "form1_defeated": [
+      13907,
+      4155,
+      21
+    ],
+    "form2_defeated": [
+      14496,
+      4744,
+      21
+    ],
+    "eyes": [
+      14746,
+      4994,
+      21
+    ],
+    "eyes_defeated": [
+      14930,
+      5178,
+      4
+    ],
+    "final": [
+      15576,
+      5822,
+      2
+    ],
+    "defeated": [
+      15661,
+      5852,
+      2
+    ],
+    "saved": [
+      15865,
+      5852,
+      2
+    ]
+  },
+  "wall_seconds": 317.4777,
+  "rec": [
+    5852,
+    5852,
+    5852,
+    5852
+  ],
+  "runs": [
+    [
+      5852,
+      317.4777
+    ]
+  ]
+}
