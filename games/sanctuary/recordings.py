@@ -209,6 +209,15 @@ labels = {
     "flareup": "乱数329030で床からボロスの目を撃って完走",
     "salvostop": "斜面で右に移動して爆弾を早く起動し最終形態で弾切れ",
     "salvosave": "ボロス第1形態の照準変更で第3形態でミサイルを回収",
+    "arcfinish": "ヘヴィプレスで下撃ちの時刻を2回変更",
+    "orbitfinishjet": "上噴射から右噴射で回転する目を破壊",
+    "crownstreamburst": "第2形態撃破直後に水平射撃を追加",
+    "crownstreamtail": "最後の持ち物画面の開閉を4回追加",
+    "crowntailfinish": "回転する目の前でスネークに経験値を配分",
+    "mesahoverfinish": "メサとの接触で先行しヘヴィプレスを無傷で撃破",
+    "mesahoverfast": "ヘヴィプレスからの退避を5更新早める",
+    "curlypulse": "地下1階で燃料補給を省いて空中で8回着脱",
+    "curlyseven": "地下1階で初回噴射を延ばして着脱を7回に削減",
 }
 
 

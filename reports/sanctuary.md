@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,799tick、1分55.98秒。目標の5,737tickまで62tick（1.24秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/mesahoverfast.txt)を[新規プロセスで3回](../games/sanctuary/mesahoverfast.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/mesahoverfast-normal.json)は実測330.1631秒で、記録4枠、区間タイム、ログが一致。無音録画は全編16,501更新（330.02秒）、再挑戦時に消える語り7か所のみ省いた版14,746更新（294.92秒）。
+**正規保存5,791tick、1分55.82秒。目標の5,737tickまで54tick（1.08秒）。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/curlypulse.txt)を[新規プロセスで3回](../games/sanctuary/curlypulse.json)再生し、全てHP2で完走。[通常進行相当のセーブ](../games/sanctuary/curlypulsecheck.json)でも同記録。[通常速度](../games/sanctuary/curlypulse-normal.json)は実測360.2529秒で、記録4枠が全て5,791。高速再生と通常速度と録画のログが一致した。
+
+- 地下1階の最後の縦穴で、段差に着地して燃料を補給する操作を省いた。右噴射を1更新だけ行い、そのまま持ち物を開いてブースターを外すと、右の速度が毎更新約3pxのまま落下する。[着脱1回](../games/sanctuary/curlyfall.json)では90件全滅。燃料11から計8回着脱し、再装備後4更新ごとに右噴射して落下速度を0に戻すと棘を越えられた。着地後に左を1更新押し、カーリーを拾って地下2階に762→754tickで入った。[296通り中6件](../games/sanctuary/curlypulse-search.json)が5,791tick。
+- メニュー中は計時が止まる。全編は18,005更新（360.10秒）で従来より30.08秒長い。再挑戦で消える語り7か所だけを省くと16,250更新（325秒）。[着脱7回の入力](../games/sanctuary/curlyseven.txt)なら同記録でさらに216更新短い。[操作を1か所ずつ変更](../games/sanctuary/curlywindow.json)すると7回版は31件中0件、8回版は35件中14件が完走した。初回の噴射を1更新早めるとどちらも死亡し、人力での実用性は低い。
+- 乱数349001〜349064では全件で8tick早く地下2階に入ったが、固定入力だと新旧とも全件そこで死亡した。別の乱数350001〜350064で[落石に応じた入力](../games/sanctuary/curlycross.json)を使うと、着脱7回と8回の両方で48件が地下3階まで8tick先行した。地下2階のゲーム乱数と敵の計測値は従来と一致した。
+
+**前記録5,799tick、1分55.98秒。** 合成初期状態G、乱数12345、落石あり、50Hz。[通し入力](../games/sanctuary/mesahoverfast.txt)を[新規プロセスで3回](../games/sanctuary/mesahoverfast.json)再生し、全てHP2で完走。[通常速度](../games/sanctuary/mesahoverfast-normal.json)は実測330.1631秒で、記録4枠、区間タイム、ログが一致。無音録画は全編16,501更新（330.02秒）、再挑戦時に消える語り7か所のみ省いた版14,746更新（294.92秒）。
 
 - 地下3階でメサに接触して爆弾を先に起動し、ヘヴィプレス開戦を3,307から3,298tickに短縮した。HPは34から22に減る。従来のように上昇し続けると10ダメージを受け、ボロス戦で死亡する。[上噴射を2更新、続いて10更新間隔で1更新ずつ](../games/sanctuary/mesahover.json)入れると、ヘヴィプレスの下で接触せず攻撃できた。
 - [射撃方向](../games/sanctuary/mesahoveraim.json)を変え、[ビュートを横撃ちで倒し](../games/sanctuary/mesahoverguard.json)、[退避時刻を調整](../games/sanctuary/mesahoverexit.json)すると[5,804tickで完走](../games/sanctuary/mesahoverfinish.json)。さらに[更新11,193で上、11,327と11,493で下に射撃](../games/sanctuary/mesahoverearly.json)し、退避を5更新早めた。ヘヴィプレスの撃破演出開始は3,419tickで、5,807の経路より戦闘に1tick多くかかった。地下4階は3,572tick、HP22で入場し、8tickの先行を記録確定まで維持した。
