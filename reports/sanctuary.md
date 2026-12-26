@@ -1,6 +1,12 @@
 # 洞窟物語・血塗られた聖域の入力探索
 
-**正規保存5,918tick、1分58.36秒。目標の5,737tickまで181tick（3.62秒）。** 合成初期状態G、乱数12345、落石あり。地下3階で上噴射を1回にまとめ、左を押しながら上昇し、左向きにミサイルを2発撃つ。[通し入力](../games/sanctuary/firstcoast.txt)では左噴射中にブースターを着脱し、着地時に左速度1,535と燃料12を残した。最初の爆弾が起動したのは1,832から1,812tick、次の2個は1,929から1,909tickと2,168から2,148tick。ヘヴィプレス出現時点での20tick差を最後まで維持した。
+**正規保存5,910tick、1分58.20秒。目標の5,737tickまで173tick（3.46秒）。** 合成初期状態G、乱数12345、落石あり。入口前から[通し入力](../games/sanctuary/curvejoin.txt)を再生し、[新規プロセス3回](../games/sanctuary/curvejoin.json)と[通常速度](../games/sanctuary/curvejoin-normal.json)で全て5,910tick、撃破時HP2。入口前から15,909更新、入室後15,824更新、実測318.3291秒。記録4枠は5,910で一致し、全編録画も全更新が一致。[通常進行相当のセーブ](sanctuary-start.md)でも同記録。
+
+- 地下3階の横1,584pxの爆弾を狙う際、斜面の右側へ落下し、床に近い位置から下撃ちした。[2,992件](../games/sanctuary/rightfall-search.json)中254件で起動が早まり、最速は2,148から2,145tick。[帰りの右噴射](../games/sanctuary/shortjoin-search.json)を変えた1,836件は完走0。先行すると横1,200pxのメサを倒し切れず、頭に着地して軌道が変わる。接近前に12更新射撃を休むと撃破できた。[1,820件中8完走](../games/sanctuary/shortmesa-search.json)。ヘヴィプレス戦も1tick短くなり、会話後の右入力を4更新省いてすぐに跳ぶと[5,914tick](../games/sanctuary/shortexit.json)。[通常速度](../games/sanctuary/shortexit-normal.json)は314.0687秒。
+- 地下1階で更新839から左噴射と同時にブースターを外し、左速度を保って落下。縦穴前で再び左噴射した。[3,978件](../games/sanctuary/ledgecurve-search.json)から縦穴への[接続1,764件](../games/sanctuary/curvejoin-search.json)を試し19完走。縦620px到達が400から396tickに短縮。持ち物操作で216更新増えたので、ゲーム内の計時は4tick短くても録画は4.24秒長くなる。
+- [5,914用の操作変更](../games/sanctuary/shortexit-check.json)は125件中4完走。[5,910用の操作変更](../games/sanctuary/curvecheck.json)は675件中19完走、同記録5件。選定後に各64個の未使用乱数で再生すると全て地下2階で死亡した。固定入力での人力再現性や乱数への適応は示していない。
+
+以前の記録は5,918tick、1分58.36秒。 合成初期状態G、乱数12345、落石あり。地下3階で上噴射を1回にまとめ、左を押しながら上昇し、左向きにミサイルを2発撃つ。[通し入力](../games/sanctuary/firstcoast.txt)では左噴射中にブースターを着脱し、着地時に左速度1,535と燃料12を残した。最初の爆弾が起動したのは1,832から1,812tick、次の2個は1,929から1,909tickと2,168から2,148tick。ヘヴィプレス出現時点での20tick差を最後まで維持した。
 
 [上昇と射撃の探索](../games/sanctuary/firstcoast-search.json)は1,920件中1,108件が爆弾起動と着地に成功。[後半への接続](../games/sanctuary/coastjoin-search.json)は1,120件中35件が完走、うち6件が最速。完走した全件で、地下1階から1tick遅い5,939用の入力を使い、ミサイルの経験値を確保した。[上噴射の開始をさらに早める方向](../games/sanctuary/earlycoast-search.json)も1,520件試したが、最初の爆弾の起動は早まらなかった。
 

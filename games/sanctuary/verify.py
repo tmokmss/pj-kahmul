@@ -16,6 +16,7 @@ def story_input(file):
         "story5939",
         "story5938",
         "story5918",
+        "story5910",
     )
 
 
